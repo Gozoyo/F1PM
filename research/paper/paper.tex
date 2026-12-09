@@ -7,7 +7,9 @@
 \setlist{itemsep=1pt,topsep=3pt}
 \newcommand{\pp}{\,\mathrm{pp}}
 \title{Racing the Market: Local Forecasting and Decision Models\\for Formula~1 Winner Contracts on Kalshi}
-\author{[MISSING: author names and affiliation] \\ \small IDS598 course project, draft of December 2026}
+\author{[MISSING: author names] \\ \small IDS598 Final Project, December 2026 \\[2pt]
+\small Code, data and one-command reproduction: \url{https://github.com/Gozoyo/F1PM} \\
+\small AI conversation link: [ADD LINK] \quad (AI use is disclosed in Appendix~\ref{app:ai})}
 \date{}
 \begin{document}
 \maketitle
@@ -51,6 +53,27 @@ Formula~1 (F1) is an unusual sports market for three reasons:
 \item Market-microstructure evidence: a favourite--longshot bias both pre-race and in-race, risk--return maps over race progress and price, and a price-change-rate ablation (Sections~\ref{sec:market}--\ref{sec:disc}).
 \end{enumerate}
 We report null and negative results alongside the positive ones. Every number in this paper traces to a results file listed in Appendix~\ref{app:repro}.
+
+\paragraph{Benchmarks: what counts as an improvement.} We fix the benchmarks before reporting any result, and every comparison in the paper is made against one of them.
+\begin{itemize}
+\item \textbf{Forecasts, primary benchmark: the market.} The Kalshi price after additive de-vigging (Section~\ref{sec:data}). A model improves on it only if its out-of-sample log loss is lower, with a race-bootstrap confidence interval.
+\item \textbf{Forecasts, secondary benchmark: qualifying only.} A Plackett--Luce model on grid and qualifying gap ($B_0$). This is the benchmark our Assignment~2 model failed to beat (Section~\ref{sec:hw2}).
+\item \textbf{Trading.} Benchmarks are not trading (\$0) and buying the market favourite every race. All P\&L is net of Kalshi's fee and uses quotes that were available at decision time.
+\end{itemize}
+
+\begin{table}[h]\centering\small
+\caption{Where each assessment criterion is addressed.}\label{tab:criteria}
+\begin{tabular}{>{\raggedright\arraybackslash}p{5.2cm}>{\raggedright\arraybackslash}p{9.6cm}}\toprule
+Criterion & Section \\\midrule
+Analytical framework & 6+1 agent pipeline and data contract (Sec.~\ref{sec:data}); evaluation protocol (Sec.~\ref{sec:protocol}) \\
+Rationale for modelling choices & DF4 and forgetting, the second learner, the declared pool weights (Sec.~\ref{sec:pre}); four survival views and phase fusion (Sec.~\ref{sec:in}) \\
+Improvement over a clear benchmark & Benchmarks above; Tables~\ref{tab:inrace} and~\ref{tab:gates}; Fig.~\ref{fig:premodels}; improvement over Assignment~2 (Sec.~\ref{sec:hw2}) \\
+Performance and evaluation & Rolling out-of-sample scores with bootstrap CIs and Holm correction (Secs.~\ref{sec:pre}--\ref{sec:in}) \\
+Analysis and interpretation & Favourite--longshot bias, time $\times$ price risk--return (Sec.~\ref{sec:market}); ablations, season effects, threats to validity (Sec.~\ref{sec:disc}) \\
+Backtest / forward test & Walk-forward backtests of two decision models (Secs.~\ref{sec:dec}--\ref{sec:risk}); forward test planned (Sec.~\ref{sec:future}) \\
+AI disclosure and conversation link & Title page and Appendix~\ref{app:ai} \\\bottomrule
+\end{tabular}
+\end{table}
 
 \section{Market, data and the 6+1 agent pipeline}
 \label{sec:data}
@@ -109,6 +132,8 @@ All models are local, and every number we report is out-of-sample in time.
 \end{itemize}
 
 \paragraph{Scoring.} Forecasts are scored with log loss. For pre-race forecasts this is the winner log loss $-\log \hat\pi_{w}$. For in-race forecasts it is the binary log loss of ``the current leader wins'', averaged over leader lap rows within a race and then over races. Uncertainty comes from a race-level bootstrap (10{,}000 resamples, seed 598), because lap rows within a race are strongly dependent. Families of comparisons are Holm-adjusted \citep{holm1979}.
+
+\paragraph{Backtest, not forward test.} All trading results are \emph{walk-forward backtests}. At each race the model and its decision parameters see only earlier races, and fills use the quotes that were on the screen at decision time. No live orders were placed, and no race was forecast before it happened. A forward test on the 2027 season is planned (Section~\ref{sec:future}).
 
 We label analyses as follows. \emph{Pre-declared}: the pool weights, the within-season design, and the decision grid. \emph{Exploratory}: the gate and Kelly comparisons, the forgetting-factor sweep, and the risk--return maps.
 
@@ -495,6 +520,27 @@ The 2026 regulation change (new power units, active aerodynamics \citep{f1rules2
 \item \textbf{Keeping two pre-race learners.} DF4 and the random forest trade places across seasons. Equal weights are the minimum-regret choice.
 \end{itemize}
 
+\subsection{Improvement over Assignment 2}
+\label{sec:hw2}
+This project grew out of our Assignment~2 (HW2). HW2 built an auditable pre-race process: six LLM ``specialist'' agents and a final manager exchanged free-text hand-offs, behind cutoff and release gates. It ended with a negative result. On 7 rolling folds of the 2026 season, its full model had a winner log loss of $1.436$, against $1.284$ for a grid-only baseline. It lost in 6 of the 7 folds, and no market prices were available, so betting was not authorised. HW2 closed by asking for a new version that beats the qualifying-only baseline. Table~\ref{tab:hw2} shows what changed.
+
+\begin{table}[h]\centering\small
+\caption{Assignment 2 vs this project.}\label{tab:hw2}
+\begin{tabular}{>{\raggedright\arraybackslash}p{2.6cm}>{\raggedright\arraybackslash}p{5.6cm}>{\raggedright\arraybackslash}p{6.6cm}}\toprule
+& Assignment 2 & This project \\\midrule
+Agents & 6 LLM specialists + manager; free-text hand-offs with untraceable numbers & 6+1 \emph{data} agents with a written contract; the A4 gate blocks late or misaligned data \\
+Data & 12 races of 2026; no practice, tyre or market data & 92 races 2023--26; laps, stints, pits, race control; Kalshi $T_1$ quotes (46 races) and 1-minute candles (38 races) \\
+Pre-race model & Penalised finishing order, DNS/DNF split, static Monte Carlo & DF4 Plackett--Luce with forgotten driver form, random forest, geometric pool with the market \\
+Result vs benchmark & Worse than grid-only: $+0.152$ log loss & DF4 vs qualifying-only $-0.109$ $[-0.211,-0.010]$ (82 races); pool vs Kalshi $-0.101$ $[-0.184,-0.023]$ (46 races) \\
+Monte Carlo & Pathology: $P(\text{win})=P(\text{podium})=P(\text{top 5})$ & Lap-by-lap simulator (tyres, pits, SC/VSC, held-up cars), recomputed causally every lap \\
+In-race & None & Four survival views, phase fusion, phase experts (Sec.~\ref{sec:in}) \\
+Decisions & Betting not authorised & Two walk-forward decision models net of fees; Kelly sizing, gates, drawdown (Secs.~\ref{sec:dec}--\ref{sec:risk}) \\
+Validation & 7 folds & 82 rolling races; 28 within-season in-race tests; race bootstrap; Holm \\\bottomrule
+\end{tabular}
+\end{table}
+
+\noindent We kept HW2's role separation (each HW2 specialist became a data agent), its strict cutoff discipline, and its practice of reporting negative results. We dropped LLM prose as a model input and narrative modifiers such as car-upgrade effects, because they carried numbers without a source.
+
 \subsection{Threats to validity}
 \begin{itemize}
 \item \textbf{Small samples.} With 28--36 test races, one upset can change a conclusion. No decision rule survives a family-wide correction except the exploratory MC gate, which was chosen after seeing earlier rounds.
@@ -506,6 +552,7 @@ The 2026 regulation change (new power units, active aerodynamics \citep{f1rules2
 \end{itemize}
 
 \section{Future directions}
+\label{sec:future}
 \begin{enumerate}
 \item \textbf{More data per race.} Use Polymarket prices for the same events as a second noisy observation of the same latent probability, and record order-book depth.
 \item \textbf{A hierarchical model across seasons.} Driver and team effects that drift within a season and partially reset at regulation changes, estimated jointly with the market's bias.
@@ -523,7 +570,7 @@ The market for F1 race winners is good but not perfect.
 \end{itemize}
 All of these conclusions rest on a few dozen races and should be tested prospectively.
 
-\paragraph{AI disclosure.} The analysis code, figures and this draft were produced with the assistance of an AI model (Claude) under the authors' direction. The authors are responsible for the content and must verify every claim and reference before submission. The division of work between the authors and the AI is recorded in \texttt{paper/AI\_Collaboration.md}.
+\paragraph{AI disclosure.} This project used an AI assistant (Claude, Anthropic). Appendix~\ref{app:ai} describes what it did and gives the conversation link.
 
 \small
 \begin{thebibliography}{99}
@@ -583,4 +630,39 @@ Figures & \texttt{paper/make\_figs.py} & \texttt{paper/figs/} \\\bottomrule
 \end{table}
 
 A claim ledger is in \texttt{paper/CLAIMS.md}.
+
+\section{Human--AI collaboration and disclosure}
+\label{app:ai}
+\paragraph{Tool and conversation.} We used Claude (Anthropic) in the Claude desktop app, working in a project thread on the student's own computer.
+\begin{itemize}
+\item \textbf{Conversation link:} [ADD LINK].
+\item \textbf{Period:} early December 2026, covering research rounds 2--12, the paper and the repository.
+\end{itemize}
+Assignment~2 had used LLM specialist agents to write evidence hand-offs. In this project the AI did not produce model inputs; it acted as programmer and analyst under our direction.
+
+\paragraph{What the human decided.} We set:
+\begin{itemize}
+\item the research questions and scope: beat Kalshi before and during the race, public data only, no real trading;
+\item the choice of local, within-season models;
+\item the in-race structure: Monte Carlo, race survival, market survival and additive de-vig, each owning the race phase it is best at, with ridge shrinkage towards the market and MC kept as an auxiliary reference.
+\end{itemize}
+We questioned the logistic recalibration as the final in-race forecast, which led to the phase fusion and phase experts. We asked to keep the price-change-rate ablation and the heat maps. We raised the small-sample problem, which led to the remedies in Section~\ref{sec:risk}. We wrote the outline of this paper, requested the forgetting, gate and Kelly, and time $\times$ price analyses, and reviewed and revised the figures.
+
+\paragraph{What the AI did.} Under that direction the AI:
+\begin{itemize}
+\item wrote and ran all code: data pulls from public endpoints, models, bootstrap evaluation, experiments, figures and the reproduction script;
+\item proposed technical options for us to review: additive de-vig, race-block bootstrap with Holm correction, the landmark hazard, cloglog fusion, exponential-weights experts, the liquidity gate and the one-SE rule;
+\item drafted the round reports and this paper.
+\end{itemize}
+
+\paragraph{Safeguards.}
+\begin{itemize}
+\item Every number is traced to a results file in a claim ledger. Before submission, unsupported sentences were removed and one wrong claim was corrected.
+\item No reference was invented.
+\item Every fit uses earlier races only. Several study protocols were written before their results were computed, and post hoc analyses are labelled exploratory.
+\item Every script can write only inside its own folder.
+\item \texttt{run\_final.py} reruns the whole chain and reproduces the headline numbers exactly.
+\end{itemize}
+
+\paragraph{Student verification.} [ADD: in your own words, what you checked, re-ran and changed.]
 \end{document}
