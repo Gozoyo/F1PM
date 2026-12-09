@@ -1,0 +1,23 @@
+acr,position,gap,team
+RUS,1,0.0,Mercedes
+ANT,2,0.128,Mercedes
+NOR,3,0.48,McLaren
+PIA,4,0.55,McLaren
+HAD,5,0.596,Red Bull Racing
+VER,6,0.637,Red Bull Racing
+LEC,7,1.26,Ferrari
+LIN,8,1.337,RB
+HAM,9,1.413,Ferrari
+LAW,10,1.439,RB
+BEA,11,1.288,Haas F1 Team
+GAS,12,1.489,Alpine
+BOR,13,1.575,SAU
+COL,14,1.58,Alpine
+CAM,15,1.784,Haas F1 Team
+HUL,16,1.82,SAU
+SAI,17,1.813,Williams
+ALB,18,1.995,Williams
+ALO,19,2.153,Aston Martin
+STR,20,2.693,Aston Martin
+BOT,21,2.806,Cadillac
+PER,22,3.242,Cadillac

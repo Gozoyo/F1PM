@@ -1,0 +1,20 @@
+SPA ['Practice 1', 'Practice 2', 'Practice 3', 'Qualifying', 'Race']
+FAIL 404 https://api.openf1.org/v1/pit?session_key=11363 b'{"detail":"No results found."}'
+AZE ['Practice 1', 'Practice 2', 'Practice 3', 'Qualifying', 'Race']
+FAIL 404 https://api.openf1.org/v1/pit?session_key=11371 b'{"detail":"No results found."}'
+BAH ['Practice 1', 'Practice 2', 'Practice 3', 'Qualifying', 'Race']
+FAIL 404 https://api.openf1.org/v1/pit?session_key=11728 b'{"detail":"No results found."}'
+SIN ['Practice 1', 'Sprint Qualifying', 'Sprint', 'Qualifying', 'Race']
+FAIL 404 https://api.openf1.org/v1/pit?session_key=11378 b'{"detail":"No results found."}'
+UNIS ['Practice 1', 'Practice 2', 'Practice 3', 'Qualifying', 'Race']
+FAIL 404 https://api.openf1.org/v1/pit?session_key=11389 b'{"detail":"No results found."}'
+FAIL 404 https://api.openf1.org/v1/pit?session_key=11390 b'{"detail":"No results found."}'
+FAIL 404 https://api.openf1.org/v1/pit?session_key=11391 b'{"detail":"No results found."}'
+FAIL 404 https://api.openf1.org/v1/pit?session_key=11392 b'{"detail":"No results found."}'
+2026 done
+FAIL 404 https://api.openf1.org/v1/pit?session_key=9212 b'{"detail":"No results found."}'
+FAIL 404 https://api.openf1.org/v1/pit?session_key=9616 b'{"detail":"No results found."}'
+h done
+FAIL 404 https://api.openf1.org/v1/starting_grid?session_key=9082 b'{"detail":"No results found."}'
+FAIL 404 https://api.openf1.org/v1/session_result?session_key=9086 b'{"detail":"No results found."}'
+ALL DONE

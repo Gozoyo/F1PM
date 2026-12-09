@@ -1,0 +1,59 @@
+trunc 0.0 load 0
+1 GBR JAP {'max_depth': 2, 'min_child_weight': 100} 50 124
+2 GBR MIA {'max_depth': 1, 'min_child_weight': 100} 25 124
+3 GBR CHI {'max_depth': 2, 'min_child_weight': 100} 100 125
+4 GBR AUS {'max_depth': 2, 'min_child_weight': 100} 50 126
+5 GBR MON {'max_depth': 3, 'min_child_weight': 100} 100 237
+6 GBR BAR {'max_depth': 1, 'min_child_weight': 100} 50 239
+7 GBR AUT {'max_depth': 2, 'min_child_weight': 100} 100 240
+8 GBR BRI {'max_depth': 1, 'min_child_weight': 100} 100 241
+9 GBR BEL {'max_depth': 2, 'min_child_weight': 100} 100 354
+10 GBR DUT {'max_depth': 1, 'min_child_weight': 100} 100 355
+11 GBR HUN {'max_depth': 1, 'min_child_weight': 100} 100 355
+12 GBR ITA {'max_depth': 1, 'min_child_weight': 20} 200 357
+13 GBR AZE {'max_depth': 1, 'min_child_weight': 100} 25 471
+14 GBR SIN {'max_depth': 1, 'min_child_weight': 100} 25 471
+15 GBR SPA {'max_depth': 1, 'min_child_weight': 100} 25 472
+16 GBR MEX {'max_depth': 2, 'min_child_weight': 100} 200 473
+17 GBR LASV {'max_depth': 1, 'min_child_weight': 100} 25 588
+18 GBR QATA {'max_depth': 1, 'min_child_weight': 100} 25 589
+19 GBR_noA3 AUS {'max_depth': 1, 'min_child_weight': 20} 50 589
+20 GBR_noA3 CHI {'max_depth': 2, 'min_child_weight': 20} 50 590
+21 GBR_noA3 MON {'max_depth': 2, 'min_child_weight': 20} 50 704
+22 GBR_noA3 JAP {'max_depth': 2, 'min_child_weight': 100} 25 705
+23 GBR_noA3 MIA {'max_depth': 1, 'min_child_weight': 20} 0 706
+24 GBR_noA3 BAR {'max_depth': 2, 'min_child_weight': 100} 25 708
+25 GBR_noA3 AUT {'max_depth': 2, 'min_child_weight': 20} 50 823
+26 GBR_noA3 BRI {'max_depth': 2, 'min_child_weight': 20} 50 824
+27 GBR_noA3 BEL {'max_depth': 2, 'min_child_weight': 20} 50 824
+28 GBR_noA3 HUN {'max_depth': 2, 'min_child_weight': 20} 50 825
+29 GBR_noA3 DUT {'max_depth': 2, 'min_child_weight': 20} 50 939
+30 GBR_noA3 ITA {'max_depth': 2, 'min_child_weight': 20} 50 939
+31 GBR_noA3 AZE {'max_depth': 1, 'min_child_weight': 20} 0 942
+32 GBR_noA3 SPA {'max_depth': 1, 'min_child_weight': 20} 0 942
+33 GBR_noA3 MEX {'max_depth': 1, 'min_child_weight': 20} 0 1056
+34 GBR_noA3 SIN {'max_depth': 1, 'min_child_weight': 20} 0 1057
+35 GBR_noA3 QATA {'max_depth': 1, 'min_child_weight': 20} 0 1060
+36 GBR_noA3 LASV {'max_depth': 1, 'min_child_weight': 20} 0 1061
+37 GBR_pre CHI {'max_depth': 2, 'min_child_weight': 100} 100 1174
+38 GBR_pre AUS {'max_depth': 1, 'min_child_weight': 100} 400 1174
+39 GBR_pre JAP {'max_depth': 1, 'min_child_weight': 100} 200 1176
+40 GBR_pre MIA {'max_depth': 1, 'min_child_weight': 100} 200 1177
+41 GBR_pre MON {'max_depth': 1, 'min_child_weight': 100} 400 1289
+42 GBR_pre BAR {'max_depth': 1, 'min_child_weight': 100} 200 1291
+43 GBR_pre AUT {'max_depth': 3, 'min_child_weight': 100} 100 1291
+44 GBR_pre BRI {'max_depth': 1, 'min_child_weight': 100} 200 1296
+45 GBR_pre DUT {'max_depth': 2, 'min_child_weight': 100} 50 1406
+46 GBR_pre BEL {'max_depth': 3, 'min_child_weight': 100} 100 1407
+47 GBR_pre HUN {'max_depth': 3, 'min_child_weight': 100} 100 1408
+48 GBR_pre ITA {'max_depth': 3, 'min_child_weight': 20} 50 1411
+49 GBR_pre SPA {'max_depth': 2, 'min_child_weight': 100} 50 1523
+50 GBR_pre AZE {'max_depth': 3, 'min_child_weight': 100} 50 1523
+51 GBR_pre SIN {'max_depth': 3, 'min_child_weight': 100} 50 1524
+52 GBR_pre MEX {'max_depth': 2, 'min_child_weight': 100} 50 1524
+53 GBR_pre QATA {'max_depth': 2, 'min_child_weight': 100} 50 1594
+54 GBR_pre LASV {'max_depth': 3, 'min_child_weight': 100} 50 1594
+done 1594
+GBR {'AUS': (2, 100, 50), 'CHI': (2, 100, 100), 'JAP': (2, 100, 50), 'MIA': (1, 100, 25), 'MON': (3, 100, 100), 'BAR': (1, 100, 50), 'AUT': (2, 100, 100), 'BRI': (1, 100, 100), 'BEL': (2, 100, 100), 'HUN': (1, 100, 100), 'DUT': (1, 100, 100), 'ITA': (1, 20, 200), 'SPA': (1, 100, 25), 'AZE': (1, 100, 25), 'SIN': (1, 100, 25), 'MEX': (2, 100, 200), 'LASV': (1, 100, 25), 'QATA': (1, 100, 25)}
+GBR_noA3 {'AUS': (1, 20, 50), 'CHI': (2, 20, 50), 'JAP': (2, 100, 25), 'MIA': (1, 20, 0), 'MON': (2, 20, 50), 'BAR': (2, 100, 25), 'AUT': (2, 20, 50), 'BRI': (2, 20, 50), 'BEL': (2, 20, 50), 'HUN': (2, 20, 50), 'DUT': (2, 20, 50), 'ITA': (2, 20, 50), 'SPA': (1, 20, 0), 'AZE': (1, 20, 0), 'SIN': (1, 20, 0), 'MEX': (1, 20, 0), 'LASV': (1, 20, 0), 'QATA': (1, 20, 0)}
+GBR_pre {'AUS': (1, 100, 400), 'CHI': (2, 100, 100), 'JAP': (1, 100, 200), 'MIA': (1, 100, 200), 'MON': (1, 100, 400), 'BAR': (1, 100, 200), 'AUT': (3, 100, 100), 'BRI': (1, 100, 200), 'BEL': (3, 100, 100), 'HUN': (3, 100, 100), 'DUT': (2, 100, 50), 'ITA': (3, 20, 50), 'SPA': (2, 100, 50), 'AZE': (3, 100, 50), 'SIN': (3, 100, 50), 'MEX': (2, 100, 50), 'LASV': (3, 100, 50), 'QATA': (2, 100, 50)}

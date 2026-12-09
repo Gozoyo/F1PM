@@ -1,0 +1,23 @@
+﻿
+
+=== QATA T1 template  (bankroll 1000; 1/4 Kelly, cap 5% per race, fee 0.07c(1-c), min edge 0.02; shrink λ=0.4 info only
+) ===
+Kalshi overround (sum of mids) = 1.105;  Kelly scale applied = 1.000;  total stake = 0.00
+ slot drv   gap   DF4  mkt_add  pool  shrink  bid  ask  edge_yes  edge_no  stake_yes  n_yes  stake_no  n_no maker_bid
+    1 RUS 0.000 0.328    0.435 0.398   0.509 0.43 0.45    -0.069    0.014        0.0      0       0.0     0      None
+    2 ANT 0.128 0.302    0.370 0.353   0.296 0.36 0.39    -0.054   -0.009        0.0      0       0.0     0      None
+    3 NOR 0.480 0.126    0.070 0.099   0.073 0.07 0.08     0.014   -0.034        0.0      0       0.0     0      None
+    4 PIA 0.550 0.047    0.010 0.023   0.028 0.01 0.02     0.002   -0.014        0.0      0       0.0     0      None
+    5 HAD 0.596 0.029    0.020 0.025   0.017 0.02 0.03    -0.007   -0.007        0.0      0       0.0     0      None
+    6 VER 0.637 0.073    0.090 0.085   0.057 0.09 0.10    -0.021   -0.001        0.0      0       0.0     0      None
+    7 LEC 1.260 0.034    0.000 0.003   0.003 0.00 0.01    -0.008      NaN        0.0      0       0.0     0      None
+    8 LIN 1.337 0.005    0.000 0.001   0.003 0.00 0.01    -0.010      NaN        0.0      0       0.0     0      None
+    9 HAM 1.413 0.026    0.000 0.003   0.003 0.00 0.01    -0.008      NaN        0.0      0       0.0     0      None
+   10 LAW 1.439 0.010    0.000 0.002   0.003 0.00 0.01    -0.009      NaN        0.0      0       0.0     0      None
+decision prob = pool (0.5/0.5 log pool of DF4 and mkt_add). maker_bid = highest cent limit < ask with pool - L - fee >=
+ 0.03 and >= current bid (YES side only).
+NO ORDERS ARE PLACED BY THIS SCRIPT.
+[dry run only] actual winner: ANT
+check vs round2 rolling DF4 for QATA: max |diff| = 0.00e+00
+
+

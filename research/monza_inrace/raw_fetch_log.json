@@ -1,0 +1,473 @@
+[
+ {
+  "file": "raw/sessions.json",
+  "url": "https://api.openf1.org/v1/sessions?meeting_key=1293",
+  "status": 200,
+  "retrieved_utc": "2026-12-01T00:15:46Z",
+  "sha256": "9af7aabaa7ee823af2318b9bd4fc5de1f88ddf5c582bb0e90a2679927b54e042",
+  "bytes": 1783
+ },
+ {
+  "file": "raw/laps.json",
+  "url": "https://api.openf1.org/v1/laps?session_key=11361",
+  "status": 200,
+  "retrieved_utc": "2026-12-01T00:15:49Z",
+  "sha256": "3ae8bdde4303ee80ebdf2596ff0b88b86aaa5be8fe1fc9da6c2d6211f6c861ea",
+  "bytes": 495884
+ },
+ {
+  "file": "raw/stints.json",
+  "url": "https://api.openf1.org/v1/stints?session_key=11361",
+  "status": 200,
+  "retrieved_utc": "2026-12-01T00:15:50Z",
+  "sha256": "58b9c424115d6c1166062f5e83b1e0f87ffdb95ee1edb6dbb5350ef76cd05562",
+  "bytes": 7511
+ },
+ {
+  "file": "raw/pit.json",
+  "url": "https://api.openf1.org/v1/pit?session_key=11361",
+  "status": 200,
+  "retrieved_utc": "2026-12-01T00:15:52Z",
+  "sha256": "743e5ac9b506e91b44fbb062b5db672b3c1b72c63d44a9cde6ef694738d210ee",
+  "bytes": 5483
+ },
+ {
+  "file": "raw/race_control.json",
+  "url": "https://api.openf1.org/v1/race_control?session_key=11361",
+  "status": 200,
+  "retrieved_utc": "2026-12-01T00:15:55Z",
+  "sha256": "d8e35de449972bdbb69d844b24565427a9241fd2e50f1cf69de94228422135b0",
+  "bytes": 40291
+ },
+ {
+  "file": "raw/position.json",
+  "url": "https://api.openf1.org/v1/position?session_key=11361",
+  "status": 200,
+  "retrieved_utc": "2026-12-01T00:15:57Z",
+  "sha256": "893dc1a4c86b3f6e93caf60252b90ef1d3add8f8a12e32fa2e3b522d06e88e9e",
+  "bytes": 78290
+ },
+ {
+  "file": "raw/intervals.json",
+  "url": "https://api.openf1.org/v1/intervals?session_key=11361",
+  "status": 200,
+  "retrieved_utc": "2026-12-01T00:16:01Z",
+  "sha256": "89edc3a28b9b6c18366fd49f6748300ca16486bae3299a0df35f9d87fe660c07",
+  "bytes": 3108577
+ },
+ {
+  "file": "raw/drivers.json",
+  "url": "https://api.openf1.org/v1/drivers?session_key=11361",
+  "status": 200,
+  "retrieved_utc": "2026-12-01T00:16:02Z",
+  "sha256": "3439c4fad6782cd94fc261a842cf5e9502a01b1de8fda736a34155fd1ab01ede",
+  "bytes": 9022
+ },
+ {
+  "file": "raw/weather.json",
+  "url": "https://api.openf1.org/v1/weather?session_key=11361",
+  "status": 200,
+  "retrieved_utc": "2026-12-01T00:16:04Z",
+  "sha256": "ed037bd90072089f8dbc60d7711a0c59d01e7e9e519a83a579d74d60b535c949",
+  "bytes": 37983
+ },
+ {
+  "file": "raw/session_result.json",
+  "url": "https://api.openf1.org/v1/session_result?session_key=11361",
+  "status": 200,
+  "retrieved_utc": "2026-12-01T00:16:06Z",
+  "sha256": "5e9835b222d73ef2ae586b2d0aeeb845c53c10de42f0ceb195a0f70d8d3c65e9",
+  "bytes": 4056
+ },
+ {
+  "file": "raw/overtakes.json",
+  "url": "https://api.openf1.org/v1/overtakes?session_key=11361",
+  "status": 200,
+  "retrieved_utc": "2026-12-01T00:16:09Z",
+  "sha256": "64ed762297ef5806539659c528409df3c735d1520adb4581023d285237e680c5",
+  "bytes": 51869
+ },
+ {
+  "file": "raw/starting_grid.json",
+  "url": "https://api.openf1.org/v1/starting_grid?session_key=11361",
+  "status": 404,
+  "retrieved_utc": "2026-12-01T00:16:10Z",
+  "error": "{\"detail\":\"No results found.\"}"
+ },
+ {
+  "file": "raw/starting_grid_q11357.json",
+  "url": "https://api.openf1.org/v1/starting_grid?session_key=11357",
+  "status": 200,
+  "retrieved_utc": "2026-12-01T00:16:12Z",
+  "sha256": "6d11ef500a736a6fc86394d9fb26d8ea58ba2488e63a9118dc40300eed8edb18",
+  "bytes": 2098
+ },
+ {
+  "file": "raw/kalshi/markets_KXF1RACE-ITAGP26_p0.json",
+  "url": "https://api.elections.kalshi.com/trade-api/v2/historical/markets?event_ticker=KXF1RACE-ITAGP26&limit=200",
+  "status": 200,
+  "retrieved_utc": "2026-12-01T00:16:13Z",
+  "sha256": "4483053bb2358e675b83d14104c8d97d2a0eb00534a6314b3246ae6297c67472",
+  "bytes": 43227
+ },
+ {
+  "file": "raw/kalshi/candles1m_KXF1RACE-ITAGP26-ALB.json",
+  "url": "https://api.elections.kalshi.com/trade-api/v2/historical/markets/KXF1RACE-ITAGP26-ALB/candlesticks?start_ts=1788696000&end_ts=1788710400&period_interval=1",
+  "status": 200,
+  "retrieved_utc": "2026-12-01T00:16:13Z",
+  "sha256": "be202991dbf73d57ae1af960ff212ca5f74b1f694026f856d5388599cf4f7160",
+  "bytes": 34354
+ },
+ {
+  "file": "raw/kalshi/candles1m_KXF1RACE-ITAGP26-ALO.json",
+  "url": "https://api.elections.kalshi.com/trade-api/v2/historical/markets/KXF1RACE-ITAGP26-ALO/candlesticks?start_ts=1788696000&end_ts=1788710400&period_interval=1",
+  "status": 200,
+  "retrieved_utc": "2026-12-01T00:16:13Z",
+  "sha256": "2b1d2ebdd57dad3b5d407538cc9ba649dbcb090b9e8760900af3515bfa06b0db",
+  "bytes": 27578
+ },
+ {
+  "file": "raw/kalshi/candles1m_KXF1RACE-ITAGP26-ANT.json",
+  "url": "https://api.elections.kalshi.com/trade-api/v2/historical/markets/KXF1RACE-ITAGP26-ANT/candlesticks?start_ts=1788696000&end_ts=1788710400&period_interval=1",
+  "status": 200,
+  "retrieved_utc": "2026-12-01T00:16:14Z",
+  "sha256": "68bccb52e1476698e47f814f32a45d38f2b9f997af1bf27e8e399fb6e86dab87",
+  "bytes": 75344
+ },
+ {
+  "file": "raw/kalshi/candles1m_KXF1RACE-ITAGP26-BEA.json",
+  "url": "https://api.elections.kalshi.com/trade-api/v2/historical/markets/KXF1RACE-ITAGP26-BEA/candlesticks?start_ts=1788696000&end_ts=1788710400&period_interval=1",
+  "status": 200,
+  "retrieved_utc": "2026-12-01T00:16:14Z",
+  "sha256": "8d11729f96050d92dbeb2bb00e2e472a061a3a3e15645e194117f71a38c020f1",
+  "bytes": 30335
+ },
+ {
+  "file": "raw/kalshi/candles1m_KXF1RACE-ITAGP26-BOR.json",
+  "url": "https://api.elections.kalshi.com/trade-api/v2/historical/markets/KXF1RACE-ITAGP26-BOR/candlesticks?start_ts=1788696000&end_ts=1788710400&period_interval=1",
+  "status": 200,
+  "retrieved_utc": "2026-12-01T00:16:14Z",
+  "sha256": "a66c6898938d8bd0a9c9a96a104a44d4ac437d794f36f42ae3591c6af7a82911",
+  "bytes": 26613
+ },
+ {
+  "file": "raw/kalshi/candles1m_KXF1RACE-ITAGP26-BOT.json",
+  "url": "https://api.elections.kalshi.com/trade-api/v2/historical/markets/KXF1RACE-ITAGP26-BOT/candlesticks?start_ts=1788696000&end_ts=1788710400&period_interval=1",
+  "status": 200,
+  "retrieved_utc": "2026-12-01T00:16:15Z",
+  "sha256": "a6c275e6e1e90ce275730b8c480ad2c36665632e0731dcc123eda057107945c1",
+  "bytes": 30581
+ },
+ {
+  "file": "raw/kalshi/candles1m_KXF1RACE-ITAGP26-COL.json",
+  "url": "https://api.elections.kalshi.com/trade-api/v2/historical/markets/KXF1RACE-ITAGP26-COL/candlesticks?start_ts=1788696000&end_ts=1788710400&period_interval=1",
+  "status": 200,
+  "retrieved_utc": "2026-12-01T00:16:15Z",
+  "sha256": "d4638d7e4ca15ff08a09b214c35512fdcb5a58609b7127575d9fb3ab12a210b4",
+  "bytes": 38275
+ },
+ {
+  "file": "raw/kalshi/candles1m_KXF1RACE-ITAGP26-GAS.json",
+  "url": "https://api.elections.kalshi.com/trade-api/v2/historical/markets/KXF1RACE-ITAGP26-GAS/candlesticks?start_ts=1788696000&end_ts=1788710400&period_interval=1",
+  "status": 200,
+  "retrieved_utc": "2026-12-01T00:16:15Z",
+  "sha256": "e801c2bdafd1e8f4fb7fcc81b1f0d5a95635083012ff05efa7495958dd099682",
+  "bytes": 55211
+ },
+ {
+  "file": "raw/kalshi/candles1m_KXF1RACE-ITAGP26-HAD.json",
+  "url": "https://api.elections.kalshi.com/trade-api/v2/historical/markets/KXF1RACE-ITAGP26-HAD/candlesticks?start_ts=1788696000&end_ts=1788710400&period_interval=1",
+  "status": 200,
+  "retrieved_utc": "2026-12-01T00:16:16Z",
+  "sha256": "b7d4e287b0afdd293ea911ccbeb34afc017c1727da4c8a475f7a9ca2ecbd126c",
+  "bytes": 39614
+ },
+ {
+  "file": "raw/kalshi/candles1m_KXF1RACE-ITAGP26-HAM.json",
+  "url": "https://api.elections.kalshi.com/trade-api/v2/historical/markets/KXF1RACE-ITAGP26-HAM/candlesticks?start_ts=1788696000&end_ts=1788710400&period_interval=1",
+  "status": 200,
+  "retrieved_utc": "2026-12-01T00:16:16Z",
+  "sha256": "6ff3cbd99d0395d626d87cdd76f8b69f28c3f3c2f74b53916856d0509a914064",
+  "bytes": 55959
+ },
+ {
+  "file": "raw/kalshi/candles1m_KXF1RACE-ITAGP26-HUL.json",
+  "url": "https://api.elections.kalshi.com/trade-api/v2/historical/markets/KXF1RACE-ITAGP26-HUL/candlesticks?start_ts=1788696000&end_ts=1788710400&period_interval=1",
+  "status": 200,
+  "retrieved_utc": "2026-12-01T00:16:16Z",
+  "sha256": "2f111d7ca418323c489d9d3c311d71bbaf40997b42985f1eff55c986b5300be2",
+  "bytes": 29690
+ },
+ {
+  "file": "raw/kalshi/candles1m_KXF1RACE-ITAGP26-LAW.json",
+  "url": "https://api.elections.kalshi.com/trade-api/v2/historical/markets/KXF1RACE-ITAGP26-LAW/candlesticks?start_ts=1788696000&end_ts=1788710400&period_interval=1",
+  "status": 200,
+  "retrieved_utc": "2026-12-01T00:16:17Z",
+  "sha256": "400a2f946cbc3a7e353742d1c6b2074c2a0a83dd3580dd2abef5c5e78df75c56",
+  "bytes": 36380
+ },
+ {
+  "file": "raw/kalshi/candles1m_KXF1RACE-ITAGP26-LEC.json",
+  "url": "https://api.elections.kalshi.com/trade-api/v2/historical/markets/KXF1RACE-ITAGP26-LEC/candlesticks?start_ts=1788696000&end_ts=1788710400&period_interval=1",
+  "status": 200,
+  "retrieved_utc": "2026-12-01T00:16:17Z",
+  "sha256": "e43111fb508a6d273425199dd17dbcd2ec7638691190badf04a17e7658d80b74",
+  "bytes": 48334
+ },
+ {
+  "file": "raw/kalshi/candles1m_KXF1RACE-ITAGP26-LIN.json",
+  "url": "https://api.elections.kalshi.com/trade-api/v2/historical/markets/KXF1RACE-ITAGP26-LIN/candlesticks?start_ts=1788696000&end_ts=1788710400&period_interval=1",
+  "status": 200,
+  "retrieved_utc": "2026-12-01T00:16:17Z",
+  "sha256": "b952ddbfdaf7b89e395fee7645005acf6de835b346b3d5323f5f7b369bd054cd",
+  "bytes": 30111
+ },
+ {
+  "file": "raw/kalshi/candles1m_KXF1RACE-ITAGP26-NOR.json",
+  "url": "https://api.elections.kalshi.com/trade-api/v2/historical/markets/KXF1RACE-ITAGP26-NOR/candlesticks?start_ts=1788696000&end_ts=1788710400&period_interval=1",
+  "status": 200,
+  "retrieved_utc": "2026-12-01T00:16:18Z",
+  "sha256": "82adf1448317accf5ad57521ce70653d6fcb64a36eb578cd6443749a874c84c4",
+  "bytes": 53344
+ },
+ {
+  "file": "raw/kalshi/candles1m_KXF1RACE-ITAGP26-OCO.json",
+  "url": "https://api.elections.kalshi.com/trade-api/v2/historical/markets/KXF1RACE-ITAGP26-OCO/candlesticks?start_ts=1788696000&end_ts=1788710400&period_interval=1",
+  "status": 200,
+  "retrieved_utc": "2026-12-01T00:16:18Z",
+  "sha256": "c7535d30c45f219821c9e2efa03f5cfc4f9c375887a8dbfb52db69aaac6dd401",
+  "bytes": 30646
+ },
+ {
+  "file": "raw/kalshi/candles1m_KXF1RACE-ITAGP26-PER.json",
+  "url": "https://api.elections.kalshi.com/trade-api/v2/historical/markets/KXF1RACE-ITAGP26-PER/candlesticks?start_ts=1788696000&end_ts=1788710400&period_interval=1",
+  "status": 200,
+  "retrieved_utc": "2026-12-01T00:16:19Z",
+  "sha256": "7c4bc596f8ef1581d9df14b01cd0ce83fd010a52e57287384bd1df586ef44cb5",
+  "bytes": 25946
+ },
+ {
+  "file": "raw/kalshi/candles1m_KXF1RACE-ITAGP26-PIA.json",
+  "url": "https://api.elections.kalshi.com/trade-api/v2/historical/markets/KXF1RACE-ITAGP26-PIA/candlesticks?start_ts=1788696000&end_ts=1788710400&period_interval=1",
+  "status": 200,
+  "retrieved_utc": "2026-12-01T00:16:19Z",
+  "sha256": "aea52aa538d46de75afc5bca4bcfcf92a1cfab3ec3beb2d7e37d3d43bd206e98",
+  "bytes": 56389
+ },
+ {
+  "file": "raw/kalshi/candles1m_KXF1RACE-ITAGP26-RUS.json",
+  "url": "https://api.elections.kalshi.com/trade-api/v2/historical/markets/KXF1RACE-ITAGP26-RUS/candlesticks?start_ts=1788696000&end_ts=1788710400&period_interval=1",
+  "status": 200,
+  "retrieved_utc": "2026-12-01T00:16:19Z",
+  "sha256": "2a95d1db9d8aed038e4dd3d370563df84797dd043080fe77f2bae283e716289e",
+  "bytes": 62955
+ },
+ {
+  "file": "raw/kalshi/candles1m_KXF1RACE-ITAGP26-SAI.json",
+  "url": "https://api.elections.kalshi.com/trade-api/v2/historical/markets/KXF1RACE-ITAGP26-SAI/candlesticks?start_ts=1788696000&end_ts=1788710400&period_interval=1",
+  "status": 200,
+  "retrieved_utc": "2026-12-01T00:16:20Z",
+  "sha256": "d580dde1fd7746adc5ebc80184f91581e92f984c13b6c40e9c348201690d2bc3",
+  "bytes": 36693
+ },
+ {
+  "file": "raw/kalshi/candles1m_KXF1RACE-ITAGP26-STR.json",
+  "url": "https://api.elections.kalshi.com/trade-api/v2/historical/markets/KXF1RACE-ITAGP26-STR/candlesticks?start_ts=1788696000&end_ts=1788710400&period_interval=1",
+  "status": 200,
+  "retrieved_utc": "2026-12-01T00:16:20Z",
+  "sha256": "847e4c641c4ef459f2d06ee330705b93d5a1204db388a492e7c4aebbd91c0c0d",
+  "bytes": 25966
+ },
+ {
+  "file": "raw/kalshi/candles1m_KXF1RACE-ITAGP26-VER.json",
+  "url": "https://api.elections.kalshi.com/trade-api/v2/historical/markets/KXF1RACE-ITAGP26-VER/candlesticks?start_ts=1788696000&end_ts=1788710400&period_interval=1",
+  "status": 200,
+  "retrieved_utc": "2026-12-01T00:16:20Z",
+  "sha256": "072ba06181251dd69a025d76047515ec5a075a2923187683b657f7350833b013",
+  "bytes": 60620
+ },
+ {
+  "file": "raw/kalshi/markets_KXF1RACEPODIUM-ITAGP26_p0.json",
+  "url": "https://api.elections.kalshi.com/trade-api/v2/historical/markets?event_ticker=KXF1RACEPODIUM-ITAGP26&limit=200",
+  "status": 200,
+  "retrieved_utc": "2026-12-01T00:16:21Z",
+  "sha256": "96acdd79d798c88994604e5bd5fbdf1195ea89f76d905ca83c563a86cb1a28c2",
+  "bytes": 43692
+ },
+ {
+  "file": "raw/kalshi/candles1m_KXF1RACEPODIUM-ITAGP26-ALB.json",
+  "url": "https://api.elections.kalshi.com/trade-api/v2/historical/markets/KXF1RACEPODIUM-ITAGP26-ALB/candlesticks?start_ts=1788696000&end_ts=1788710400&period_interval=1",
+  "status": 200,
+  "retrieved_utc": "2026-12-01T00:16:21Z",
+  "sha256": "a0283a5cd98aafa3fbab22da8a0c8b54d8699d834727011eee2d2284bd26db80",
+  "bytes": 6630
+ },
+ {
+  "file": "raw/kalshi/candles1m_KXF1RACEPODIUM-ITAGP26-ALO.json",
+  "url": "https://api.elections.kalshi.com/trade-api/v2/historical/markets/KXF1RACEPODIUM-ITAGP26-ALO/candlesticks?start_ts=1788696000&end_ts=1788710400&period_interval=1",
+  "status": 200,
+  "retrieved_utc": "2026-12-01T00:16:21Z",
+  "sha256": "9272f8c92f0140454907dcc5ea30c84442f3ab7ffc4811571b18ed4a77013a0f",
+  "bytes": 3176
+ },
+ {
+  "file": "raw/kalshi/candles1m_KXF1RACEPODIUM-ITAGP26-ANT.json",
+  "url": "https://api.elections.kalshi.com/trade-api/v2/historical/markets/KXF1RACEPODIUM-ITAGP26-ANT/candlesticks?start_ts=1788696000&end_ts=1788710400&period_interval=1",
+  "status": 200,
+  "retrieved_utc": "2026-12-01T00:16:22Z",
+  "sha256": "c06d945a2bb7e6b825e3bdc42e1c7b7a0e28aa59f9a6bbb5fc13f8ce2748334d",
+  "bytes": 56340
+ },
+ {
+  "file": "raw/kalshi/candles1m_KXF1RACEPODIUM-ITAGP26-BEA.json",
+  "url": "https://api.elections.kalshi.com/trade-api/v2/historical/markets/KXF1RACEPODIUM-ITAGP26-BEA/candlesticks?start_ts=1788696000&end_ts=1788710400&period_interval=1",
+  "status": 200,
+  "retrieved_utc": "2026-12-01T00:16:22Z",
+  "sha256": "83822a456a7f3d4de0dc48f17eeeedd317cb84b1a3fe4e62a8d3523d277b2aaa",
+  "bytes": 2864
+ },
+ {
+  "file": "raw/kalshi/candles1m_KXF1RACEPODIUM-ITAGP26-BOR.json",
+  "url": "https://api.elections.kalshi.com/trade-api/v2/historical/markets/KXF1RACEPODIUM-ITAGP26-BOR/candlesticks?start_ts=1788696000&end_ts=1788710400&period_interval=1",
+  "status": 200,
+  "retrieved_utc": "2026-12-01T00:16:23Z",
+  "sha256": "1704d214bab54e9f11007cd4fdd168a7ee4b8ac6855e3327daa29b22de553650",
+  "bytes": 8520
+ },
+ {
+  "file": "raw/kalshi/candles1m_KXF1RACEPODIUM-ITAGP26-BOT.json",
+  "url": "https://api.elections.kalshi.com/trade-api/v2/historical/markets/KXF1RACEPODIUM-ITAGP26-BOT/candlesticks?start_ts=1788696000&end_ts=1788710400&period_interval=1",
+  "status": 200,
+  "retrieved_utc": "2026-12-01T00:16:23Z",
+  "sha256": "a8c4906f140be58a8ce97e2f8c7551b579ebf2a4db4362307bcb57622ec6864a",
+  "bytes": 678
+ },
+ {
+  "file": "raw/kalshi/candles1m_KXF1RACEPODIUM-ITAGP26-COL.json",
+  "url": "https://api.elections.kalshi.com/trade-api/v2/historical/markets/KXF1RACEPODIUM-ITAGP26-COL/candlesticks?start_ts=1788696000&end_ts=1788710400&period_interval=1",
+  "status": 200,
+  "retrieved_utc": "2026-12-01T00:16:23Z",
+  "sha256": "073879067e9f308271d5e92df23a520c10d90a91201111863acb0d2cd05ca35b",
+  "bytes": 33890
+ },
+ {
+  "file": "raw/kalshi/candles1m_KXF1RACEPODIUM-ITAGP26-GAS.json",
+  "url": "https://api.elections.kalshi.com/trade-api/v2/historical/markets/KXF1RACEPODIUM-ITAGP26-GAS/candlesticks?start_ts=1788696000&end_ts=1788710400&period_interval=1",
+  "status": 200,
+  "retrieved_utc": "2026-12-01T00:16:24Z",
+  "sha256": "b937f4382cdbc4c42cb06417017381e7e6d46f4bc6126881c3edfaad9ba2ecd0",
+  "bytes": 43169
+ },
+ {
+  "file": "raw/kalshi/candles1m_KXF1RACEPODIUM-ITAGP26-HAD.json",
+  "url": "https://api.elections.kalshi.com/trade-api/v2/historical/markets/KXF1RACEPODIUM-ITAGP26-HAD/candlesticks?start_ts=1788696000&end_ts=1788710400&period_interval=1",
+  "status": 200,
+  "retrieved_utc": "2026-12-01T00:16:24Z",
+  "sha256": "8085a16ff8059ef24b4238b0054da04aad3361aaadbac54928d5df165cc162fd",
+  "bytes": 680
+ },
+ {
+  "file": "raw/kalshi/candles1m_KXF1RACEPODIUM-ITAGP26-HAM.json",
+  "url": "https://api.elections.kalshi.com/trade-api/v2/historical/markets/KXF1RACEPODIUM-ITAGP26-HAM/candlesticks?start_ts=1788696000&end_ts=1788710400&period_interval=1",
+  "status": 200,
+  "retrieved_utc": "2026-12-01T00:16:24Z",
+  "sha256": "30255f522a854f5d91c1fdf58599a6c68ffdbb2c1ac8c9af1b2ee417b89aa8cb",
+  "bytes": 54280
+ },
+ {
+  "file": "raw/kalshi/candles1m_KXF1RACEPODIUM-ITAGP26-HUL.json",
+  "url": "https://api.elections.kalshi.com/trade-api/v2/historical/markets/KXF1RACEPODIUM-ITAGP26-HUL/candlesticks?start_ts=1788696000&end_ts=1788710400&period_interval=1",
+  "status": 200,
+  "retrieved_utc": "2026-12-01T00:16:25Z",
+  "sha256": "4c491a7768f062767b9a64be3519191b86de68e41371da6a619f8d05800c9eb2",
+  "bytes": 1637
+ },
+ {
+  "file": "raw/kalshi/candles1m_KXF1RACEPODIUM-ITAGP26-LAW.json",
+  "url": "https://api.elections.kalshi.com/trade-api/v2/historical/markets/KXF1RACEPODIUM-ITAGP26-LAW/candlesticks?start_ts=1788696000&end_ts=1788710400&period_interval=1",
+  "status": 200,
+  "retrieved_utc": "2026-12-01T00:16:25Z",
+  "sha256": "ce5fc6c3bbb7433029d35fd61be1394e537bc7fac9c44ea78fcc8d264abc7d74",
+  "bytes": 20465
+ },
+ {
+  "file": "raw/kalshi/candles1m_KXF1RACEPODIUM-ITAGP26-LEC.json",
+  "url": "https://api.elections.kalshi.com/trade-api/v2/historical/markets/KXF1RACEPODIUM-ITAGP26-LEC/candlesticks?start_ts=1788696000&end_ts=1788710400&period_interval=1",
+  "status": 200,
+  "retrieved_utc": "2026-12-01T00:16:26Z",
+  "sha256": "d1713b621b1d0f9c617c9c5de962cb0f56362671c0dfd7bb0677488f4e3e81ae",
+  "bytes": 28826
+ },
+ {
+  "file": "raw/kalshi/candles1m_KXF1RACEPODIUM-ITAGP26-LIN.json",
+  "url": "https://api.elections.kalshi.com/trade-api/v2/historical/markets/KXF1RACEPODIUM-ITAGP26-LIN/candlesticks?start_ts=1788696000&end_ts=1788710400&period_interval=1",
+  "status": 200,
+  "retrieved_utc": "2026-12-01T00:16:26Z",
+  "sha256": "d2910207c1beb26a4685d0d044d65075180996be252c739776c56e935c70376c",
+  "bytes": 15500
+ },
+ {
+  "file": "raw/kalshi/candles1m_KXF1RACEPODIUM-ITAGP26-NOR.json",
+  "url": "https://api.elections.kalshi.com/trade-api/v2/historical/markets/KXF1RACEPODIUM-ITAGP26-NOR/candlesticks?start_ts=1788696000&end_ts=1788710400&period_interval=1",
+  "status": 200,
+  "retrieved_utc": "2026-12-01T00:16:26Z",
+  "sha256": "1ec31a8763b855d5241f464b249515ef0da837cbf77ea15377b305c1e8cbf17e",
+  "bytes": 44734
+ },
+ {
+  "file": "raw/kalshi/candles1m_KXF1RACEPODIUM-ITAGP26-OCO.json",
+  "url": "https://api.elections.kalshi.com/trade-api/v2/historical/markets/KXF1RACEPODIUM-ITAGP26-OCO/candlesticks?start_ts=1788696000&end_ts=1788710400&period_interval=1",
+  "status": 200,
+  "retrieved_utc": "2026-12-01T00:16:27Z",
+  "sha256": "c9321c70541ef99435371a2047a1b1338f9da85471f916dbf367541020835ce9",
+  "bytes": 4340
+ },
+ {
+  "file": "raw/kalshi/candles1m_KXF1RACEPODIUM-ITAGP26-PER.json",
+  "url": "https://api.elections.kalshi.com/trade-api/v2/historical/markets/KXF1RACEPODIUM-ITAGP26-PER/candlesticks?start_ts=1788696000&end_ts=1788710400&period_interval=1",
+  "status": 200,
+  "retrieved_utc": "2026-12-01T00:16:27Z",
+  "sha256": "f4cf452d10bf0d5e66c532498e945c7fa87cbee9fb19854384a5e07f6e0eb634",
+  "bytes": 680
+ },
+ {
+  "file": "raw/kalshi/candles1m_KXF1RACEPODIUM-ITAGP26-PIA.json",
+  "url": "https://api.elections.kalshi.com/trade-api/v2/historical/markets/KXF1RACEPODIUM-ITAGP26-PIA/candlesticks?start_ts=1788696000&end_ts=1788710400&period_interval=1",
+  "status": 200,
+  "retrieved_utc": "2026-12-01T00:16:27Z",
+  "sha256": "765056aa5915a8a150d107916f1c2ab350e8e99e5edbcdfe27951651e97764a7",
+  "bytes": 44587
+ },
+ {
+  "file": "raw/kalshi/candles1m_KXF1RACEPODIUM-ITAGP26-RUS.json",
+  "url": "https://api.elections.kalshi.com/trade-api/v2/historical/markets/KXF1RACEPODIUM-ITAGP26-RUS/candlesticks?start_ts=1788696000&end_ts=1788710400&period_interval=1",
+  "status": 200,
+  "retrieved_utc": "2026-12-01T00:16:28Z",
+  "sha256": "f372dc7f9503266bdbd1bba8ec26aecffbd3577befff58fbf223fc266e7ceb26",
+  "bytes": 45596
+ },
+ {
+  "file": "raw/kalshi/candles1m_KXF1RACEPODIUM-ITAGP26-SAI.json",
+  "url": "https://api.elections.kalshi.com/trade-api/v2/historical/markets/KXF1RACEPODIUM-ITAGP26-SAI/candlesticks?start_ts=1788696000&end_ts=1788710400&period_interval=1",
+  "status": 200,
+  "retrieved_utc": "2026-12-01T00:16:28Z",
+  "sha256": "a9fe288ca52986e8710a50a6b8b24efd543d044b4fe0df965d49243190d13b6b",
+  "bytes": 680
+ },
+ {
+  "file": "raw/kalshi/candles1m_KXF1RACEPODIUM-ITAGP26-STR.json",
+  "url": "https://api.elections.kalshi.com/trade-api/v2/historical/markets/KXF1RACEPODIUM-ITAGP26-STR/candlesticks?start_ts=1788696000&end_ts=1788710400&period_interval=1",
+  "status": 200,
+  "retrieved_utc": "2026-12-01T00:16:28Z",
+  "sha256": "250c85f652a51b328c2b19c27bbf973da1f32163af648d3161aacf8f87fb8adb",
+  "bytes": 989
+ },
+ {
+  "file": "raw/kalshi/candles1m_KXF1RACEPODIUM-ITAGP26-VER.json",
+  "url": "https://api.elections.kalshi.com/trade-api/v2/historical/markets/KXF1RACEPODIUM-ITAGP26-VER/candlesticks?start_ts=1788696000&end_ts=1788710400&period_interval=1",
+  "status": 200,
+  "retrieved_utc": "2026-12-01T00:16:29Z",
+  "sha256": "397bbce01800d5aa13e44cb5b8f1c2627dee0d2ab9ea5466335499f4293e1d47",
+  "bytes": 55520
+ }
+]

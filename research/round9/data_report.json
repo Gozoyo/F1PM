@@ -1,0 +1,1166 @@
+{
+ "info": {
+  "K|2025_Miami": {
+   "excluded": "lap table starts at lap 25"
+  },
+  "P|2025_Miami": {
+   "excluded": "lap table starts at lap 25"
+  },
+  "K|2025_Yas Marina Circuit": {
+   "src": "K25",
+   "minutes": 86,
+   "NL": 59,
+   "n_contracts": 20,
+   "cov": 1.0,
+   "wet": 0.0,
+   "win": "VER",
+   "lap_winner": "VER",
+   "win_match": true,
+   "max_lap": 57,
+   "in_r7": false
+  },
+  "K|2025_Melbourne": {
+   "src": "K25",
+   "minutes": 102,
+   "NL": 59,
+   "n_contracts": 20,
+   "cov": 1.0,
+   "wet": 0.8490566037735849,
+   "win": "NOR",
+   "lap_winner": "NOR",
+   "win_match": true,
+   "max_lap": 56,
+   "in_r7": false
+  },
+  "K|2025_Spielberg": {
+   "src": "K25",
+   "minutes": 83,
+   "NL": 72,
+   "n_contracts": 20,
+   "cov": 1.0,
+   "wet": 0.0,
+   "win": "NOR",
+   "lap_winner": "NOR",
+   "win_match": true,
+   "max_lap": 69,
+   "in_r7": false
+  },
+  "K|2025_Baku": {
+   "src": "K25",
+   "minutes": 94,
+   "NL": 51,
+   "n_contracts": 20,
+   "cov": 1.0,
+   "wet": 0.0,
+   "win": "VER",
+   "lap_winner": "VER",
+   "win_match": true,
+   "max_lap": 50,
+   "in_r7": false
+  },
+  "K|2025_Spa-Francorchamps": {
+   "src": "K25",
+   "minutes": 85,
+   "NL": 44,
+   "n_contracts": 20,
+   "cov": 1.0,
+   "wet": 0.3333333333333333,
+   "win": "PIA",
+   "lap_winner": "PIA",
+   "win_match": true,
+   "max_lap": 43,
+   "in_r7": false
+  },
+  "K|2025_Sakhir": {
+   "src": "K25",
+   "minutes": 96,
+   "NL": 57,
+   "n_contracts": 26,
+   "cov": 1.0,
+   "wet": 0.0,
+   "win": "PIA",
+   "lap_winner": "PIA",
+   "win_match": true,
+   "max_lap": 56,
+   "in_r7": false
+  },
+  "K|2025_Silverstone": {
+   "src": "K25",
+   "minutes": 98,
+   "NL": 53,
+   "n_contracts": 20,
+   "cov": 1.0,
+   "wet": 0.5818181818181818,
+   "win": "NOR",
+   "lap_winner": "NOR",
+   "win_match": true,
+   "max_lap": 51,
+   "in_r7": false
+  },
+  "K|2025_Montreal": {
+   "src": "K25",
+   "minutes": 91,
+   "NL": 71,
+   "n_contracts": 20,
+   "cov": 1.0,
+   "wet": 0.0,
+   "win": "RUS",
+   "lap_winner": "RUS",
+   "win_match": true,
+   "max_lap": 69,
+   "in_r7": false
+  },
+  "K|2025_Shanghai": {
+   "src": "K25",
+   "minutes": 91,
+   "NL": 56,
+   "n_contracts": 20,
+   "cov": 1.0,
+   "wet": 0.0,
+   "win": "PIA",
+   "lap_winner": "PIA",
+   "win_match": true,
+   "max_lap": 55,
+   "in_r7": false
+  },
+  "K|2025_Zandvoort": {
+   "src": "K25",
+   "minutes": 98,
+   "NL": 72,
+   "n_contracts": 20,
+   "cov": 1.0,
+   "wet": 0.0,
+   "win": "PIA",
+   "lap_winner": "PIA",
+   "win_match": true,
+   "max_lap": 71,
+   "in_r7": false
+  },
+  "K|2025_Imola": {
+   "src": "K25",
+   "minutes": 92,
+   "NL": 63,
+   "n_contracts": 20,
+   "cov": 1.0,
+   "wet": 0.0,
+   "win": "VER",
+   "lap_winner": "VER",
+   "win_match": true,
+   "max_lap": 62,
+   "in_r7": false
+  },
+  "K|2025_Mexico City": {
+   "src": "K25",
+   "minutes": 98,
+   "NL": 72,
+   "n_contracts": 20,
+   "cov": 1.0,
+   "wet": 0.0,
+   "win": "NOR",
+   "lap_winner": "NOR",
+   "win_match": true,
+   "max_lap": 70,
+   "in_r7": false
+  },
+  "K|2025_Hungaroring": {
+   "src": "K25",
+   "minutes": 95,
+   "NL": 70,
+   "n_contracts": 20,
+   "cov": 1.0,
+   "wet": 0.0,
+   "win": "NOR",
+   "lap_winner": "NOR",
+   "win_match": true,
+   "max_lap": 69,
+   "in_r7": false
+  },
+  "K|2025_Monza": {
+   "src": "K25",
+   "minutes": 73,
+   "NL": 53,
+   "n_contracts": 20,
+   "cov": 1.0,
+   "wet": 0.0,
+   "win": "VER",
+   "lap_winner": "VER",
+   "win_match": true,
+   "max_lap": 52,
+   "in_r7": false
+  },
+  "K|2025_Suzuka": {
+   "src": "K25",
+   "minutes": 82,
+   "NL": 54,
+   "n_contracts": 20,
+   "cov": 1.0,
+   "wet": 0.0,
+   "win": "VER",
+   "lap_winner": "VER",
+   "win_match": true,
+   "max_lap": 52,
+   "in_r7": false
+  },
+  "K|2025_Las Vegas": {
+   "src": "K25",
+   "minutes": 81,
+   "NL": 51,
+   "n_contracts": 20,
+   "cov": 1.0,
+   "wet": 0.0,
+   "win": "VER",
+   "lap_winner": "VER",
+   "win_match": true,
+   "max_lap": 49,
+   "in_r7": false
+  },
+  "K|2025_Monte Carlo": {
+   "src": "K25",
+   "minutes": 100,
+   "NL": 79,
+   "n_contracts": 20,
+   "cov": 1.0,
+   "wet": 0.0,
+   "win": "NOR",
+   "lap_winner": "NOR",
+   "win_match": true,
+   "max_lap": 77,
+   "in_r7": false
+  },
+  "K|2025_Lusail": {
+   "src": "K25",
+   "minutes": 85,
+   "NL": 58,
+   "n_contracts": 20,
+   "cov": 1.0,
+   "wet": 0.0,
+   "win": "VER",
+   "lap_winner": "VER",
+   "win_match": true,
+   "max_lap": 56,
+   "in_r7": false
+  },
+  "K|2025_Jeddah": {
+   "src": "K25",
+   "minutes": 82,
+   "NL": 51,
+   "n_contracts": 20,
+   "cov": 1.0,
+   "wet": 0.0,
+   "win": "PIA",
+   "lap_winner": "PIA",
+   "win_match": true,
+   "max_lap": 49,
+   "in_r7": false
+  },
+  "K|2025_Interlagos": {
+   "src": "K25",
+   "minutes": 92,
+   "NL": 71,
+   "n_contracts": 20,
+   "cov": 1.0,
+   "wet": 0.0,
+   "win": "NOR",
+   "lap_winner": "NOR",
+   "win_match": true,
+   "max_lap": 70,
+   "in_r7": false
+  },
+  "K|2025_Catalunya": {
+   "src": "K25",
+   "minutes": 93,
+   "NL": 66,
+   "n_contracts": 21,
+   "cov": 1.0,
+   "wet": 0.0,
+   "win": "PIA",
+   "lap_winner": "PIA",
+   "win_match": true,
+   "max_lap": 65,
+   "in_r7": false
+  },
+  "K|2025_Singapore": {
+   "src": "K25",
+   "minutes": 100,
+   "NL": 63,
+   "n_contracts": 20,
+   "cov": 1.0,
+   "wet": 0.0,
+   "win": "RUS",
+   "lap_winner": "RUS",
+   "win_match": true,
+   "max_lap": 61,
+   "in_r7": false
+  },
+  "K|2025_Austin": {
+   "src": "K25",
+   "minutes": 94,
+   "NL": 56,
+   "n_contracts": 20,
+   "cov": 1.0,
+   "wet": 0.0,
+   "win": "VER",
+   "lap_winner": "VER",
+   "win_match": true,
+   "max_lap": 55,
+   "in_r7": false
+  },
+  "K|CAN": {
+   "src": "K26wet",
+   "minutes": 89,
+   "NL": 70,
+   "n_contracts": 22,
+   "cov": 1.0,
+   "wet": 0.125,
+   "win": "ANT",
+   "lap_winner": "ANT",
+   "win_match": true,
+   "max_lap": 67,
+   "in_r7": false
+  },
+  "K|BRAZ": {
+   "src": "K26wet",
+   "minutes": 95,
+   "NL": 71,
+   "n_contracts": 23,
+   "cov": 1.0,
+   "wet": 0.525,
+   "win": "NOR",
+   "lap_winner": "NOR",
+   "win_match": true,
+   "max_lap": 70,
+   "in_r7": false
+  },
+  "K|BAH": {
+   "src": "K26wet",
+   "minutes": 107,
+   "NL": 55,
+   "n_contracts": 22,
+   "cov": 1.0,
+   "wet": 0.16494845360824742,
+   "win": "VER",
+   "lap_winner": "VER",
+   "win_match": true,
+   "max_lap": 54,
+   "in_r7": false
+  },
+  "P|2025_Singapore": {
+   "src": "PM",
+   "minutes": 100,
+   "NL": 63,
+   "n_contracts": 31,
+   "cov": 1.0,
+   "wet": 0.0,
+   "win": "RUS",
+   "lap_winner": "RUS",
+   "win_match": true,
+   "max_lap": 61,
+   "in_r7": false
+  },
+  "P|2025_Baku": {
+   "src": "PM",
+   "minutes": 94,
+   "NL": 51,
+   "n_contracts": 31,
+   "cov": 1.0,
+   "wet": 0.0,
+   "win": "VER",
+   "lap_winner": "VER",
+   "win_match": true,
+   "max_lap": 50,
+   "in_r7": false
+  },
+  "P|2025_Mexico City": {
+   "src": "PM",
+   "minutes": 98,
+   "NL": 72,
+   "n_contracts": 31,
+   "cov": 1.0,
+   "wet": 0.0,
+   "win": "NOR",
+   "lap_winner": "NOR",
+   "win_match": true,
+   "max_lap": 70,
+   "in_r7": false
+  },
+  "P|2025_Austin": {
+   "src": "PM",
+   "minutes": 94,
+   "NL": 56,
+   "n_contracts": 31,
+   "cov": 1.0,
+   "wet": 0.0,
+   "win": "VER",
+   "lap_winner": "VER",
+   "win_match": true,
+   "max_lap": 55,
+   "in_r7": false
+  },
+  "P|2025_Hungaroring": {
+   "src": "PM",
+   "minutes": 95,
+   "NL": 70,
+   "n_contracts": 31,
+   "cov": 1.0,
+   "wet": 0.0,
+   "win": "NOR",
+   "lap_winner": "NOR",
+   "win_match": true,
+   "max_lap": 69,
+   "in_r7": false
+  },
+  "P|2025_Suzuka": {
+   "src": "PM",
+   "minutes": 82,
+   "NL": 54,
+   "n_contracts": 21,
+   "cov": 1.0,
+   "wet": 0.0,
+   "win": "VER",
+   "lap_winner": "VER",
+   "win_match": true,
+   "max_lap": 52,
+   "in_r7": false
+  },
+  "P|2025_Melbourne": {
+   "src": "PM",
+   "minutes": 102,
+   "NL": 59,
+   "n_contracts": 21,
+   "cov": 1.0,
+   "wet": 0.8490566037735849,
+   "win": "NOR",
+   "lap_winner": "NOR",
+   "win_match": true,
+   "max_lap": 56,
+   "in_r7": false
+  },
+  "P|2025_Monte Carlo": {
+   "src": "PM",
+   "minutes": 100,
+   "NL": 79,
+   "n_contracts": 21,
+   "cov": 1.0,
+   "wet": 0.0,
+   "win": "NOR",
+   "lap_winner": "NOR",
+   "win_match": true,
+   "max_lap": 77,
+   "in_r7": false
+  },
+  "P|2025_Spa-Francorchamps": {
+   "src": "PM",
+   "minutes": 85,
+   "NL": 44,
+   "n_contracts": 28,
+   "cov": 1.0,
+   "wet": 0.3333333333333333,
+   "win": "PIA",
+   "lap_winner": "PIA",
+   "win_match": true,
+   "max_lap": 43,
+   "in_r7": false
+  },
+  "P|2025_Imola": {
+   "src": "PM",
+   "minutes": 92,
+   "NL": 63,
+   "n_contracts": 21,
+   "cov": 1.0,
+   "wet": 0.0,
+   "win": "VER",
+   "lap_winner": "VER",
+   "win_match": true,
+   "max_lap": 62,
+   "in_r7": false
+  },
+  "P|2025_Silverstone": {
+   "src": "PM",
+   "minutes": 98,
+   "NL": 53,
+   "n_contracts": 27,
+   "cov": 1.0,
+   "wet": 0.5818181818181818,
+   "win": "NOR",
+   "lap_winner": "NOR",
+   "win_match": true,
+   "max_lap": 51,
+   "in_r7": false
+  },
+  "P|2025_Spielberg": {
+   "src": "PM",
+   "minutes": 83,
+   "NL": 72,
+   "n_contracts": 27,
+   "cov": 1.0,
+   "wet": 0.0,
+   "win": "NOR",
+   "lap_winner": "NOR",
+   "win_match": true,
+   "max_lap": 69,
+   "in_r7": false
+  },
+  "P|2025_Catalunya": {
+   "src": "PM",
+   "minutes": 93,
+   "NL": 66,
+   "n_contracts": 21,
+   "cov": 1.0,
+   "wet": 0.0,
+   "win": "PIA",
+   "lap_winner": "PIA",
+   "win_match": true,
+   "max_lap": 65,
+   "in_r7": false
+  },
+  "P|2025_Zandvoort": {
+   "src": "PM",
+   "minutes": 98,
+   "NL": 72,
+   "n_contracts": 31,
+   "cov": 1.0,
+   "wet": 0.0,
+   "win": "PIA",
+   "lap_winner": "PIA",
+   "win_match": true,
+   "max_lap": 71,
+   "in_r7": false
+  },
+  "P|2025_Monza": {
+   "src": "PM",
+   "minutes": 73,
+   "NL": 53,
+   "n_contracts": 31,
+   "cov": 1.0,
+   "wet": 0.0,
+   "win": "VER",
+   "lap_winner": "VER",
+   "win_match": true,
+   "max_lap": 52,
+   "in_r7": false
+  },
+  "P|2024_Las Vegas": {
+   "src": "PM",
+   "minutes": 82,
+   "NL": 51,
+   "n_contracts": 9,
+   "cov": 1.0,
+   "wet": 0.0,
+   "win": "RUS",
+   "lap_winner": "RUS",
+   "win_match": true,
+   "max_lap": 49,
+   "in_r7": false
+  },
+  "P|2025_Montreal": {
+   "src": "PM",
+   "minutes": 91,
+   "NL": 71,
+   "n_contracts": 26,
+   "cov": 1.0,
+   "wet": 0.0,
+   "win": "RUS",
+   "lap_winner": "RUS",
+   "win_match": true,
+   "max_lap": 69,
+   "in_r7": false
+  },
+  "P|2024_Lusail": {
+   "src": "PM",
+   "minutes": 91,
+   "NL": 58,
+   "n_contracts": 9,
+   "cov": 1.0,
+   "wet": 0.0,
+   "win": "VER",
+   "lap_winner": "VER",
+   "win_match": true,
+   "max_lap": 56,
+   "in_r7": false
+  },
+  "P|2025_Shanghai": {
+   "src": "PM",
+   "minutes": 91,
+   "NL": 56,
+   "n_contracts": 21,
+   "cov": 1.0,
+   "wet": 0.0,
+   "win": "PIA",
+   "lap_winner": "PIA",
+   "win_match": true,
+   "max_lap": 55,
+   "in_r7": false
+  },
+  "P|2025_Sakhir": {
+   "src": "PM",
+   "minutes": 96,
+   "NL": 57,
+   "n_contracts": 21,
+   "cov": 1.0,
+   "wet": 0.0,
+   "win": "PIA",
+   "lap_winner": "PIA",
+   "win_match": true,
+   "max_lap": 56,
+   "in_r7": false
+  },
+  "P|2024_Yas Marina Circuit": {
+   "src": "PM",
+   "minutes": 87,
+   "NL": 59,
+   "n_contracts": 9,
+   "cov": 1.0,
+   "wet": 0.0,
+   "win": "NOR",
+   "lap_winner": "NOR",
+   "win_match": true,
+   "max_lap": 57,
+   "in_r7": false
+  },
+  "P|2025_Jeddah": {
+   "src": "PM",
+   "minutes": 82,
+   "NL": 51,
+   "n_contracts": 21,
+   "cov": 1.0,
+   "wet": 0.0,
+   "win": "PIA",
+   "lap_winner": "PIA",
+   "win_match": true,
+   "max_lap": 49,
+   "in_r7": false
+  },
+  "P|2024_Interlagos": {
+   "src": "PM",
+   "minutes": 127,
+   "NL": 71,
+   "n_contracts": 9,
+   "cov": 1.0,
+   "wet": 1.0,
+   "win": "VER",
+   "lap_winner": "VER",
+   "win_match": true,
+   "max_lap": 68,
+   "in_r7": false
+  },
+  "P|2024_Singapore": {
+   "src": "PM",
+   "minutes": 101,
+   "NL": 63,
+   "n_contracts": 11,
+   "cov": 1.0,
+   "wet": 0.0,
+   "win": "NOR",
+   "lap_winner": "NOR",
+   "win_match": true,
+   "max_lap": 61,
+   "in_r7": false
+  },
+  "P|2024_Baku": {
+   "src": "PM",
+   "minutes": 93,
+   "NL": 51,
+   "n_contracts": 9,
+   "cov": 1.0,
+   "wet": 0.0,
+   "win": "PIA",
+   "lap_winner": "PIA",
+   "win_match": true,
+   "max_lap": 50,
+   "in_r7": false
+  },
+  "P|2024_Mexico City": {
+   "src": "PM",
+   "minutes": 101,
+   "NL": 72,
+   "n_contracts": 9,
+   "cov": 1.0,
+   "wet": 0.0,
+   "win": "SAI",
+   "lap_winner": "SAI",
+   "win_match": true,
+   "max_lap": 70,
+   "in_r7": false
+  },
+  "P|2024_Monza": {
+   "src": "PM",
+   "minutes": 75,
+   "NL": 53,
+   "n_contracts": 9,
+   "cov": 1.0,
+   "wet": 0.0,
+   "win": "LEC",
+   "lap_winner": "LEC",
+   "win_match": true,
+   "max_lap": 52,
+   "in_r7": false
+  },
+  "P|2024_Austin": {
+   "src": "PM",
+   "minutes": 95,
+   "NL": 56,
+   "n_contracts": 9,
+   "cov": 1.0,
+   "wet": 0.0,
+   "win": "LEC",
+   "lap_winner": "LEC",
+   "win_match": true,
+   "max_lap": 55,
+   "in_r7": false
+  },
+  "P|2024_Zandvoort": {
+   "src": "PM",
+   "minutes": 90,
+   "NL": 72,
+   "n_contracts": 8,
+   "cov": 1.0,
+   "wet": 0.0,
+   "win": "NOR",
+   "lap_winner": "NOR",
+   "win_match": true,
+   "max_lap": 71,
+   "in_r7": false
+  },
+  "P|2024_Silverstone": {
+   "src": "PM",
+   "minutes": 82,
+   "NL": 53,
+   "n_contracts": 7,
+   "cov": 1.0,
+   "wet": 0.35384615384615387,
+   "win": "HAM",
+   "lap_winner": "HAM",
+   "win_match": true,
+   "max_lap": 51,
+   "in_r7": false
+  },
+  "P|2025_Lusail": {
+   "src": "PM",
+   "minutes": 85,
+   "NL": 58,
+   "n_contracts": 27,
+   "cov": 1.0,
+   "wet": 0.0,
+   "win": "VER",
+   "lap_winner": "VER",
+   "win_match": true,
+   "max_lap": 56,
+   "in_r7": false
+  },
+  "P|2025_Interlagos": {
+   "src": "PM",
+   "minutes": 92,
+   "NL": 71,
+   "n_contracts": 27,
+   "cov": 1.0,
+   "wet": 0.0,
+   "win": "NOR",
+   "lap_winner": "NOR",
+   "win_match": true,
+   "max_lap": 70,
+   "in_r7": false
+  },
+  "P|SIN": {
+   "src": "PM",
+   "minutes": 102,
+   "NL": 62,
+   "n_contracts": 29,
+   "cov": 1.0,
+   "wet": 0.0,
+   "win": "VER",
+   "lap_winner": "VER",
+   "win_match": true,
+   "max_lap": 61,
+   "in_r7": true
+  },
+  "P|2025_Las Vegas": {
+   "src": "PM",
+   "minutes": 81,
+   "NL": 51,
+   "n_contracts": 27,
+   "cov": 1.0,
+   "wet": 0.0,
+   "win": "VER",
+   "lap_winner": "VER",
+   "win_match": true,
+   "max_lap": 49,
+   "in_r7": false
+  },
+  "P|BRAZ": {
+   "src": "PM",
+   "minutes": 95,
+   "NL": 71,
+   "n_contracts": 29,
+   "cov": 1.0,
+   "wet": 0.525,
+   "win": "NOR",
+   "lap_winner": "NOR",
+   "win_match": true,
+   "max_lap": 70,
+   "in_r7": false
+  },
+  "P|MEX": {
+   "src": "PM",
+   "minutes": 140,
+   "NL": 71,
+   "n_contracts": 29,
+   "cov": 1.0,
+   "wet": 0.0,
+   "win": "VER",
+   "lap_winner": "VER",
+   "win_match": true,
+   "max_lap": 70,
+   "in_r7": true
+  },
+  "P|BAH": {
+   "src": "PM",
+   "minutes": 107,
+   "NL": 55,
+   "n_contracts": 29,
+   "cov": 1.0,
+   "wet": 0.16494845360824742,
+   "win": "VER",
+   "lap_winner": "VER",
+   "win_match": true,
+   "max_lap": 54,
+   "in_r7": false
+  },
+  "P|2025_Yas Marina Circuit": {
+   "src": "PM",
+   "minutes": 86,
+   "NL": 59,
+   "n_contracts": 27,
+   "cov": 1.0,
+   "wet": 0.0,
+   "win": "VER",
+   "lap_winner": "VER",
+   "win_match": true,
+   "max_lap": 57,
+   "in_r7": false
+  },
+  "P|LASV": {
+   "src": "PM",
+   "minutes": 88,
+   "NL": 50,
+   "n_contracts": 29,
+   "cov": 1.0,
+   "wet": 0.0,
+   "win": "VER",
+   "lap_winner": "VER",
+   "win_match": true,
+   "max_lap": 49,
+   "in_r7": true
+  },
+  "P|QATA": {
+   "src": "PM",
+   "minutes": 84,
+   "NL": 57,
+   "n_contracts": 29,
+   "cov": 1.0,
+   "wet": 0.0,
+   "win": "ANT",
+   "lap_winner": "ANT",
+   "win_match": true,
+   "max_lap": 56,
+   "in_r7": true
+  }
+ },
+ "sets": {
+  "K25_dry": [
+   "K|2025_Yas Marina Circuit",
+   "K|2025_Spielberg",
+   "K|2025_Baku",
+   "K|2025_Sakhir",
+   "K|2025_Montreal",
+   "K|2025_Shanghai",
+   "K|2025_Zandvoort",
+   "K|2025_Imola",
+   "K|2025_Mexico City",
+   "K|2025_Hungaroring",
+   "K|2025_Monza",
+   "K|2025_Suzuka",
+   "K|2025_Las Vegas",
+   "K|2025_Monte Carlo",
+   "K|2025_Lusail",
+   "K|2025_Jeddah",
+   "K|2025_Interlagos",
+   "K|2025_Catalunya",
+   "K|2025_Singapore",
+   "K|2025_Austin"
+  ],
+  "K_all": [
+   "K|2025_Yas Marina Circuit",
+   "K|2025_Melbourne",
+   "K|2025_Spielberg",
+   "K|2025_Baku",
+   "K|2025_Spa-Francorchamps",
+   "K|2025_Sakhir",
+   "K|2025_Silverstone",
+   "K|2025_Montreal",
+   "K|2025_Shanghai",
+   "K|2025_Zandvoort",
+   "K|2025_Imola",
+   "K|2025_Mexico City",
+   "K|2025_Hungaroring",
+   "K|2025_Monza",
+   "K|2025_Suzuka",
+   "K|2025_Las Vegas",
+   "K|2025_Monte Carlo",
+   "K|2025_Lusail",
+   "K|2025_Jeddah",
+   "K|2025_Interlagos",
+   "K|2025_Catalunya",
+   "K|2025_Singapore",
+   "K|2025_Austin",
+   "K|CAN",
+   "K|BRAZ",
+   "K|BAH"
+  ],
+  "PM_new": [
+   "P|2025_Singapore",
+   "P|2025_Baku",
+   "P|2025_Mexico City",
+   "P|2025_Austin",
+   "P|2025_Hungaroring",
+   "P|2025_Suzuka",
+   "P|2025_Melbourne",
+   "P|2025_Monte Carlo",
+   "P|2025_Spa-Francorchamps",
+   "P|2025_Imola",
+   "P|2025_Silverstone",
+   "P|2025_Spielberg",
+   "P|2025_Catalunya",
+   "P|2025_Zandvoort",
+   "P|2025_Monza",
+   "P|2024_Las Vegas",
+   "P|2025_Montreal",
+   "P|2024_Lusail",
+   "P|2025_Shanghai",
+   "P|2025_Sakhir",
+   "P|2024_Yas Marina Circuit",
+   "P|2025_Jeddah",
+   "P|2024_Interlagos",
+   "P|2024_Singapore",
+   "P|2024_Baku",
+   "P|2024_Mexico City",
+   "P|2024_Monza",
+   "P|2024_Austin",
+   "P|2024_Zandvoort",
+   "P|2024_Silverstone",
+   "P|2025_Lusail",
+   "P|2025_Interlagos",
+   "P|2025_Las Vegas",
+   "P|BRAZ",
+   "P|BAH",
+   "P|2025_Yas Marina Circuit"
+  ],
+  "PM_all": [
+   "P|2025_Singapore",
+   "P|2025_Baku",
+   "P|2025_Mexico City",
+   "P|2025_Austin",
+   "P|2025_Hungaroring",
+   "P|2025_Suzuka",
+   "P|2025_Melbourne",
+   "P|2025_Monte Carlo",
+   "P|2025_Spa-Francorchamps",
+   "P|2025_Imola",
+   "P|2025_Silverstone",
+   "P|2025_Spielberg",
+   "P|2025_Catalunya",
+   "P|2025_Zandvoort",
+   "P|2025_Monza",
+   "P|2024_Las Vegas",
+   "P|2025_Montreal",
+   "P|2024_Lusail",
+   "P|2025_Shanghai",
+   "P|2025_Sakhir",
+   "P|2024_Yas Marina Circuit",
+   "P|2025_Jeddah",
+   "P|2024_Interlagos",
+   "P|2024_Singapore",
+   "P|2024_Baku",
+   "P|2024_Mexico City",
+   "P|2024_Monza",
+   "P|2024_Austin",
+   "P|2024_Zandvoort",
+   "P|2024_Silverstone",
+   "P|2025_Lusail",
+   "P|2025_Interlagos",
+   "P|SIN",
+   "P|2025_Las Vegas",
+   "P|BRAZ",
+   "P|MEX",
+   "P|BAH",
+   "P|2025_Yas Marina Circuit",
+   "P|LASV",
+   "P|QATA"
+  ]
+ },
+ "pre_pm": {
+  "2025_Singapore": {
+   "slug": "f1-singapore-grand-prix-winner",
+   "n_finite": 20
+  },
+  "2025_Baku": {
+   "slug": "f1-azerbaijan-grand-prix-winner",
+   "n_finite": 20
+  },
+  "2025_Mexico City": {
+   "slug": "mexican-grand-prix-winner-538",
+   "n_finite": 20
+  },
+  "2025_Austin": {
+   "slug": "united-states-grand-prix-winner",
+   "n_finite": 20
+  },
+  "2025_Hungaroring": {
+   "slug": "f1-hungarian-grand-prix-winner",
+   "n_finite": 20
+  },
+  "2025_Suzuka": {
+   "slug": "japan-grand-prix-winner",
+   "n_finite": 20
+  },
+  "2025_Melbourne": {
+   "slug": "australia-grand-prix-winner",
+   "n_finite": 21
+  },
+  "2025_Monte Carlo": {
+   "slug": "monaco-grand-prix-winner",
+   "n_finite": 21
+  },
+  "2025_Spa-Francorchamps": {
+   "slug": "f1-belgian-grand-prix-winner",
+   "n_finite": 20
+  },
+  "2025_Imola": {
+   "slug": "italy-grand-prix-winner",
+   "n_finite": 21
+  },
+  "2025_Silverstone": {
+   "slug": "f1-british-grand-prix-winner",
+   "n_finite": 20
+  },
+  "2025_Spielberg": {
+   "slug": "f1-austrian-grand-prix-winner",
+   "n_finite": 20
+  },
+  "2025_Catalunya": {
+   "slug": "spanish-grand-prix-winner",
+   "n_finite": 20
+  },
+  "2025_Zandvoort": {
+   "slug": "f1-dutch-grand-prix-winner",
+   "n_finite": 20
+  },
+  "2025_Miami": {
+   "slug": "miami-grand-prix-winner",
+   "n_finite": 21
+  },
+  "2025_Monza": {
+   "slug": "f1-italian-grand-prix-winner",
+   "n_finite": 20
+  },
+  "2024_Las Vegas": {
+   "slug": "las-vegas-grand-prix-winner",
+   "n_finite": 9
+  },
+  "2025_Montreal": {
+   "slug": "f1-canadian-grand-prix-winner",
+   "n_finite": 20
+  },
+  "2024_Lusail": {
+   "slug": "qatar-grand-prix-winner",
+   "n_finite": 9
+  },
+  "2025_Shanghai": {
+   "slug": "f1-china-grand-prix-winner-2025",
+   "n_finite": 21
+  },
+  "2025_Sakhir": {
+   "slug": "bahrain-grand-prix-winner",
+   "n_finite": 21
+  },
+  "2024_Yas Marina Circuit": {
+   "slug": "abu-dhabi-grand-prix-winner",
+   "n_finite": 9
+  },
+  "2025_Jeddah": {
+   "slug": "saudi-arabian-grand-prix-winner",
+   "n_finite": 21
+  },
+  "2024_Interlagos": {
+   "slug": "brazlian-grand-prix-winner",
+   "n_finite": 9
+  },
+  "2024_Singapore": {
+   "slug": "singapore-grand-prix-winner",
+   "n_finite": 11
+  },
+  "2024_Baku": {
+   "slug": "azerbijan-grand-prix-winner",
+   "n_finite": 9
+  },
+  "2024_Mexico City": {
+   "slug": "mexican-grand-prix-winner",
+   "n_finite": 9
+  },
+  "2024_Monza": {
+   "slug": "italian-grand-prix-winner",
+   "n_finite": 9
+  },
+  "2024_Austin": {
+   "slug": "us-grand-prix-winner",
+   "n_finite": 9
+  },
+  "2024_Zandvoort": {
+   "slug": "dutch-grand-prix-winner",
+   "n_finite": 8
+  },
+  "2024_Silverstone": {
+   "slug": "british-grand-prix-winner",
+   "n_finite": 7
+  },
+  "2025_Lusail": {
+   "slug": "f1-qatar-grand-prix-winner-2025-11-30",
+   "n_finite": 21
+  },
+  "2025_Interlagos": {
+   "slug": "f1-brazilian-grand-prix-winner-2025-11-09",
+   "n_finite": 21
+  },
+  "SIN": {
+   "slug": "f1-singapore-grand-prix-winner-2026-10-11",
+   "n_finite": 23
+  },
+  "2025_Las Vegas": {
+   "slug": "f1-las-vegas-grand-prix-winner-2025-11-22",
+   "n_finite": 21
+  },
+  "BRAZ": {
+   "slug": "f1-brazilian-grand-prix-winner-2026-11-08",
+   "n_finite": 23
+  },
+  "MEX": {
+   "slug": "f1-mexican-grand-prix-winner-2026-11-01",
+   "n_finite": 23
+  },
+  "BAH": {
+   "slug": "f1-bahrain-grand-prix-winner-2026-10-04",
+   "n_finite": 23
+  },
+  "2025_Yas Marina Circuit": {
+   "slug": "f1-abu-dhabi-grand-prix-winner-2025-12-07",
+   "n_finite": 21
+  },
+  "LASV": {
+   "slug": "f1-las-vegas-grand-prix-winner-2026-11-21",
+   "n_finite": 23
+  },
+  "QATA": {
+   "slug": "f1-qatar-grand-prix-winner-2026-11-29",
+   "n_finite": 23
+  }
+ }
+}

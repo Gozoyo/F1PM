@@ -1,0 +1,586 @@
+\documentclass[11pt]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath,amssymb,booktabs,graphicx,caption,subcaption,xcolor,enumitem,array}
+\usepackage[numbers,sort&compress]{natbib}
+\usepackage[hidelinks]{hyperref}
+\captionsetup{font=small,labelfont=bf}
+\setlist{itemsep=1pt,topsep=3pt}
+\newcommand{\pp}{\,\mathrm{pp}}
+\title{Racing the Market: Local Forecasting and Decision Models\\for Formula~1 Winner Contracts on Kalshi}
+\author{[MISSING: author names and affiliation] \\ \small IDS598 course project, draft of December 2026}
+\date{}
+\begin{document}
+\maketitle
+
+\begin{abstract}
+\noindent Kalshi lists a binary ``race winner'' contract for every driver in every Formula~1 Grand Prix. The contract trades before the race and minute by minute during it. We ask two questions. Can public race data improve on the market's implied winner probabilities? If so, does that improvement survive Kalshi's fee and spread? We build a pipeline of seven narrowly scoped agents with an explicit data contract. On top of it sit two forecasting layers and two decision layers. All models are \emph{local}: they are refitted strictly on earlier races, and the in-race layer uses only earlier races of the same season.
+
+\emph{Pre-race.} We pool a Plackett--Luce model with an exponentially forgotten driver-form feature (DF4), a random forest, and the additively de-vigged market, with weights $.25/.25/.5$. Against the market alone, the pool lowers winner log loss by $0.101$ (95\% race-bootstrap CI $[-0.184,-0.023]$, 46 races). The weights are a declared prior. A weight surface and nested selection show that choosing the weights from data makes out-of-sample accuracy worse.
+
+\emph{In-race.} Over 28 test races, the most accurate single forecast is the market price after a multi-contract logistic recalibration. It improves on the raw de-vigged price by $0.035$ in leader log loss, with CI $[-0.076,+0.021]$. A Monte Carlo race simulator, a landmark discrete-time survival model and a phase-wise fusion of the four views help in the first and last quarters of a race and hurt in the middle quarters. Their value lies in gating trades, not in setting prices. A rule that trades the calibrated edge only when the Monte Carlo agrees won all 16 of its bets: $+\$1.70$ per race on \$10 stakes, CI $[+0.90,+2.73]$. This was an exploratory comparison of seven gates (Holm-adjusted $p<0.001$).
+
+\emph{Market.} We document a strong favourite--longshot bias. Before the race, contracts priced at 50 cents or more won 72\% of the time against an implied 60\%. During the race, leaders priced at 80--90 cents won 97\% of the time. Late-race leader contracts give the best risk-adjusted returns. Changes in the market price add nothing beyond the price level, whichever way the ablation is run. All trading results rest on 28--36 races and should be read as exploratory.
+\end{abstract}
+
+\section{Introduction}
+\label{sec:intro}
+
+Prediction markets aggregate dispersed beliefs into prices that can be read as probabilities \citep{wolfers2004,arrow2008}. That reading is approximate. Prices include fees, spreads and risk premia, and the mapping from price to probability is distorted by the favourite--longshot bias \citep{thaler1988,snowberg2010} and by heterogeneous beliefs \citep{manski2006}. Sports markets are a natural laboratory because outcomes resolve quickly and unambiguously.
+
+Formula~1 (F1) is an unusual sports market for three reasons:
+\begin{enumerate}
+\item \textbf{Many contracts per event.} A single event has about 20 mutually exclusive winner contracts. The market therefore prices a full categorical distribution, not one binary outcome.
+\item \textbf{Jumps, not drift.} The race is a long, mostly stable process punctuated by discrete shocks: pit stops, safety cars (SC), virtual safety cars (VSC), red flags and failures. Football is described by a goal-arrival process \citep{dixon1998,croxson2014}; F1 is not.
+\item \textbf{Frequent rule changes.} The sport changes its technical regulations often. 2026 introduced new power units with a roughly even split between combustion and electric power, together with active aerodynamics \citep{f1rules2026}. Driver and team strengths from one season transfer poorly to the next.
+\end{enumerate}
+
+\paragraph{Research questions.}
+\begin{itemize}
+\item \textbf{RQ1.} After qualifying, can a model built from public timing data beat Kalshi's winner prices?
+\item \textbf{RQ2.} During the race, which representation of risk is most accurate, and in which phase? We compare the market price, a race-data survival model, a Monte Carlo simulator, and fusions of these.
+\item \textbf{RQ3.} Do forecast improvements become trading profits after fees, spreads and realistic fills?
+\item \textbf{RQ4.} How should one learn with only 13--24 races per season?
+\end{itemize}
+
+\paragraph{Contributions.}
+\begin{enumerate}
+\item A reproducible seven-agent data pipeline with a written data contract and look-ahead guards (Section~\ref{sec:data}).
+\item A pre-race forecast that improves on the market. We also study whether its weights can be learned, and show they should be declared rather than fitted (Section~\ref{sec:pre}).
+\item An in-race forecasting study with four survival views. It compares a phase-wise ridge-to-market fusion with an online mixture of phase experts (Section~\ref{sec:in}).
+\item Two decision models evaluated net of fees with parameters chosen only on earlier races, plus a study of consistency gates and Kelly sizing (Sections~\ref{sec:dec}--\ref{sec:risk}).
+\item Market-microstructure evidence: a favourite--longshot bias both pre-race and in-race, risk--return maps over race progress and price, and a price-change-rate ablation (Sections~\ref{sec:market}--\ref{sec:disc}).
+\end{enumerate}
+We report null and negative results alongside the positive ones. Every number in this paper traces to a results file listed in Appendix~\ref{app:repro}.
+
+\section{Market, data and the 6+1 agent pipeline}
+\label{sec:data}
+
+\subsection{The Kalshi contract}
+Series \texttt{KXF1RACE} lists one binary contract per driver. A contract pays \$1 if that driver is classified first and \$0 otherwise. We buy YES at the ask $a$, or buy NO at $1-b$, where $b$ is the bid. The exchange charges a taker fee of $\lceil 0.07\,C\,P(1-P)\rceil$ (rounded up to the cent) for $C$ contracts at price $P$ \citep{kalshifees}. We use the unrounded per-contract fee $\phi(c)=0.07\,c(1-c)$. The all-in cost of one YES contract is therefore $a+\phi(a)$, and its net payoff is $y-a-\phi(a)$, where $y\in\{0,1\}$.
+
+The quoted mids $m_i$ sum to more than one. We remove this overround with \emph{additive de-vigging}: $p_i=\max(m_i-x,\,0.0002)$, with $x$ chosen so that $\sum_i p_i=1$. In earlier rounds of this project, additive de-vigging beat proportional normalisation as a market benchmark, so we use it throughout. Shin's model \citep{shin1993} is a classical alternative.
+
+\subsection{Data and time spans}
+\label{sec:datasets}
+Table~\ref{tab:data} lists the data sets. Race data come from the public OpenF1 API \citep{openf1}: laps, stints, pit stops, race control, positions, intervals, starting grid and results. Market data come from Kalshi's public trade API \citep{kalshiapi}: minute candles of bid and ask, and the pre-race snapshot at $T_1$, one hour after the scheduled end of qualifying.
+
+Wet races (more than 5\% of stints on intermediate or wet tyres) are excluded from the in-race study, because all models were validated on dry races only. Before the 2025 Spanish GP, Kalshi pre-race books were often one-sided (bid 0, ask 85\,c). The pre-race decision model therefore trades only contracts with a positive bid and a spread of at most 10\,c. This leaves 250 tradable contracts across the 46 races.
+
+\begin{table}[t]\centering\small
+\caption{Data sets. ``Rolling'' means every prediction uses only earlier races.}\label{tab:data}
+\begin{tabular}{p{3.6cm}p{3.6cm}p{6.6cm}}\toprule
+Data & Span & Use \\\midrule
+OpenF1 race timing & 2023--2026, 92 races & pre-race features; rolling scores from race 11 of 2023 (82 races) \\
+Kalshi pre-race $T_1$ quotes & 24 races in 2025, 22 in 2026 & pre-race benchmark, pool and Decision Model~1 \\
+OpenF1 laps, stints, pits, race control & 85 races with lap tables & race-data survival model (training uses all earlier dry races) \\
+Kalshi 1-minute candles & 20 dry races in 2025, 18 in 2026 & in-race forecasts; 15 + 13 within-season test races \\
+Monte Carlo (A3 engine) & same 38 races & recomputed causally at every leader lap row \\\bottomrule
+\end{tabular}
+\end{table}
+
+\subsection{The 6+1 agent pipeline}
+Figure~\ref{fig:pipe} shows the pipeline. It has six specialised agents and one decision agent. Each agent owns a slice of data with a written source, polling cadence and downstream use. This written specification is the \emph{agent data contract}.
+
+\begin{itemize}
+\item \textbf{A1 Pace \& Timing.} Qualifying gap and grid before the race; gap from the leader to P2 and its three-lap trend during the race.
+\item \textbf{A2 Tyres \& Pits.} Compounds, tyre age, owed stops and pit flags.
+\item \textbf{A3 Track \& Paddock.} Track descriptors (overtakes, SC/VSC rate, street circuit), driver form, entry list, race control and rain.
+\item \textbf{A6 Market.} Bid and ask, minute candles, and the fee table.
+\item \textbf{A4 Data QA.} A gate between the data agents and the models. It checks that every record's timestamp is no later than the decision time, that all records refer to the same event, that laps and minutes are aligned, and that quotes are not stale. Any failure means no forecast is published and no trade is made.
+\item \textbf{A5 Models.} Runs the forecasting models.
+\item \textbf{A7 Decision.} Turns probabilities into orders.
+\end{itemize}
+The decomposition matters for reproducibility. In earlier rounds, agent hand-offs written as free-text summaries carried numbers that could not be traced to any source, and they were removed as model inputs.
+
+\begin{figure}[t]\centering
+\includegraphics[width=.92\linewidth]{figs/fig1_pipeline.pdf}
+\caption{\textbf{How data flow from sources to orders.} Four data agents (A1--A3 race data, A6 market) feed one quality gate (A4), which blocks any forecast or trade when a record post-dates the decision time, belongs to another event, is misaligned or is stale. The pre-race model runs once at $T_1$ and outputs a win probability $\pi$ for every driver; the in-race models run every lap and output $S(t)$ for the current leader. The decision agent (A7) turns these probabilities into orders.}\label{fig:pipe}
+\end{figure}
+
+\section{Evaluation protocol: local models and honest out-of-sample tests}
+\label{sec:protocol}
+All models are local, and every number we report is out-of-sample in time.
+\begin{itemize}
+\item \textbf{Pre-race models} are refitted before each race on all earlier races (rolling origin). Scoring starts at race 11 of 2023: 82 races in all, 46 of them with Kalshi prices.
+\item \textbf{In-race market-side models} (recalibration, fusion, phase experts) are fitted only on \emph{earlier races of the same season}. The first $W=5$ races of each season are warm-up. Race $t$ is then predicted from races $1,\dots,t-1$, which gives 15 test races in 2025 and 13 in 2026. We chose a within-season design because the gap between seasons is large (Section~\ref{sec:seasons}).
+\item \textbf{The race-data survival model} needs more events. It is refitted as of each race on all earlier dry races, with weight 1 for the same season and 0.5 for earlier seasons.
+\item \textbf{The Monte Carlo simulator} uses structural parameters fitted on 2023--24 plus earlier races of the target season.
+\item \textbf{Decision parameters} (edge threshold, phase gate, side) are chosen on earlier \emph{test} races of the same season. The first three test races use a declared default. If every option lost money on earlier races, the model stands aside.
+\end{itemize}
+
+\paragraph{Scoring.} Forecasts are scored with log loss. For pre-race forecasts this is the winner log loss $-\log \hat\pi_{w}$. For in-race forecasts it is the binary log loss of ``the current leader wins'', averaged over leader lap rows within a race and then over races. Uncertainty comes from a race-level bootstrap (10{,}000 resamples, seed 598), because lap rows within a race are strongly dependent. Families of comparisons are Holm-adjusted \citep{holm1979}.
+
+We label analyses as follows. \emph{Pre-declared}: the pool weights, the within-season design, and the decision grid. \emph{Exploratory}: the gate and Kelly comparisons, the forgetting-factor sweep, and the risk--return maps.
+
+\section{Forecasting the winner before the race}
+\label{sec:pre}
+
+\subsection{Why DF4 works: driver form with forgetting}
+DF4 is a Plackett--Luce model \citep{plackett1975,luce1959} on the top three finishers. Driver $i$ has utility
+\begin{equation}
+u_i=\beta_1\log(\text{grid}_i)+\beta_2\,\text{gap}_i+\beta_3\,\text{team}_i+\beta_4\,\text{form}_i .
+\end{equation}
+Here $\text{gap}_i$ is the qualifying gap to pole, capped at 5\,s. The win probability is $\pi_i\propto e^{u_i}$, and coefficients are fitted with a ridge penalty of 1 on standardised features. The form feature is an exponentially weighted mean of the driver's past finishing percentiles:
+\begin{equation}
+\text{form}_i(t)=\frac{2\cdot 0.5+\sum_{j<t} w_{tj}\,x_{ij}}{2+\sum_{j<t} w_{tj}},\qquad w_{tj}=0.5^{(t-1-j)/h}\; b^{\,\text{season}(t)-\text{season}(j)} ,
+\end{equation}
+with half-life $h=4$ races and season discount $b=0.5$. In the 82-race rolling study of round~2, adding this feature to the qualifying-only baseline lowered winner log loss by $0.109$ $[-0.211,-0.010]$. The sign was the same in all four years. However, after testing 23 feature variants the max-$t$ adjusted $p$ was $0.12$, and the gain was concentrated in races won by the dominant 2023--25 driver.
+
+\paragraph{Is forgetting useful?} The form feature already forgets, so the question is how much. We swept the half-life $h\in\{1,2,3,4,6,8,12,24,\infty\}$ and the season discount $b\in\{1,0.5,0.25\}$. We also tested an additional sample-level forgetting factor in the Plackett--Luce fit, which weights training race $j$ by $0.5^{(t-1-j)/H}$ (Fig.~\ref{fig:premodels}b).
+\begin{itemize}
+\item \textbf{Forgetting matters.} Without it ($h=\infty$, $b=1$), log loss is worse than DF4 by $0.095$ $[+0.005,+0.183]$.
+\item \textbf{DF4 sits on a plateau.} Half-lives of 2--4 races are statistically indistinguishable: $h=2$ gives $-0.010$ $[-0.039,+0.019]$ and $h=3$ gives $-0.007$. Accuracy degrades steadily beyond $h=6$.
+\item \textbf{Sample decay hurts slightly:} $+0.018$, $+0.011$ and $+0.007$ for $H=10,20,40$.
+\item \textbf{Re-tuning does not pay.} Choosing $(h,b)$ before each race from past performance (nested selection) is worse than keeping DF4: $+0.020$ $[-0.014,+0.060]$.
+\end{itemize}
+No variant beat DF4 after Holm adjustment. \emph{Decision: DF4 is left unchanged.}
+
+\subsection{A second learner and baselines}
+The random forest \citep{breiman2001} uses the same four features. Figure~\ref{fig:premodels}a compares rolling models on the 46 races with Kalshi prices:
+\begin{itemize}
+\item Random forest: $1.001$. DF4: $1.053$. Ridge logit: $1.027$. XGBoost: $1.082$. Grid softmax: $1.115$. Elo (driver): $1.818$.
+\item The market (additive de-vig): $1.069$.
+\item A naive ``pick the pole-sitter'' rule names the winner in 30 of these 46 races (65\%), and in 49 of the 82 rolling races.
+\end{itemize}
+No single model beats the market significantly. Over 82 races, DF4 ($1.111$) is better than the random forest ($1.192$). The two learners disagree on which is better from one season to the next. We therefore keep both as insurance.
+
+\subsection{Adding the market}
+We pool by log-linear (geometric) opinion pooling \citep{genest1986}, as in Benter's model--market combination \citep{benter1994}: $\pi_i\propto \text{DF4}_i^{w_D}\,\text{RF}_i^{w_R}\,K_i^{w_K}$, with $w_D+w_R+w_K=1$. The pool with weights $.25/.25/.5$ scores $0.968$, which is $0.101$ $[-0.184,-0.023]$ better than the market. This is the main pre-race result.
+
+\begin{figure}[t]\centering
+\includegraphics[width=\linewidth]{figs/fig2_prerace_models.pdf}
+\caption{\textbf{Pre-race accuracy.} (a) Winner log loss minus the market on 46 races (left of zero = better than Kalshi; bars are race-bootstrap 95\% CIs). No single model beats the market reliably; pooling with the market does. (b) Changing how fast driver form forgets (82 races; below zero = better than DF4). Without forgetting (right end) the loss rises by $0.095$; half-lives of 2--4 races are equivalent, and DF4 (star) already sits in that flat region, so the model is left unchanged.}\label{fig:premodels}
+\end{figure}
+
+\subsection{How the $.25/.25/.5$ weights were decided}
+\label{sec:weights}
+We evaluated all 231 weight triples on a $0.05$ simplex grid (Fig.~\ref{fig:weights}).
+\begin{itemize}
+\item \textbf{The surface is flat.} 131 triples are within one paired standard error of the in-sample best ($.15/.50/.35$, log loss $0.954$). The declared prior is only $0.013$ $[-0.022,+0.047]$ worse.
+\item \textbf{The optimum is unstable.} Under race resampling the argmin moves widely: the mean weights are $.19/.50/.32$ with a standard deviation of about $0.17$ on each component. The in-sample optimum is $.40/.35/.25$ in 2025 and $0/.60/.40$ in 2026.
+\item \textbf{Learning the weights hurts out of sample.} We chose the weights for race $t$ from races $<t$ and scored the last 36 races. Re-optimising each race gives $-0.041$ $[-0.166,+0.089]$ against the market. Shrinking towards the prior helps monotonically ($n_0=5,10,20,40$ gives $-0.049$, $-0.052$, $-0.059$, $-0.060$). Bagging gives $-0.050$. The fixed prior is best at $-0.064$ $[-0.141,+0.014]$.
+\end{itemize}
+
+The weights are therefore a declared prior, not an estimate.
+\begin{itemize}
+\item \textbf{Market $0.5$.} The market already embeds most public information, and the profile of the market weight is flat between $0.25$ and $0.5$.
+\item \textbf{DF4 and RF equal.} The data cannot rank the two learners, so we split their share equally.
+\end{itemize}
+Any future update should shrink towards this prior with at least 20 race-equivalents of prior weight.
+
+\begin{figure}[t]\centering
+\includegraphics[width=\linewidth]{figs/fig3_weights.pdf}
+\caption{\textbf{Why the pool weights are a declared prior.} (a) Every weighting on a $0.05$ grid of the simplex; colour is the log loss gap to the best weighting (darker = closer to the best), outlined squares are within 1 SE of the best. The low-loss region is wide, so the data cannot pin the weights down. (b) Choosing the weights before each race from earlier races (36 test races; left = better) never beats simply fixing them at $.25/.25/.5$.}\label{fig:weights}
+\end{figure}
+
+\section{Forecasting the winner during the race}
+\label{sec:in}
+We forecast $S_t$, the probability that the \emph{current leader} at lap $t$ wins. This is the contract that is liquid throughout the race, and it maps naturally onto survival analysis. We combine four views of $S_t$.
+
+\subsection{Monte Carlo simulation (MC)}
+The A3 engine simulates the rest of the race 2{,}000 times from the causal state at the current minute. The state includes positions, intervals, compounds and tyre ages, pit-lane status and owed stops. The simulator models:
+\begin{itemize}
+\item driver pace, with hierarchical race effects and compound-specific tyre wear;
+\item pit stops, using an empirical stop hazard;
+\item SC, VSC and red-flag hazards, including SC length;
+\item failures (DNF hazard);
+\item cars held up behind slower cars, governed by a passing threshold.
+\end{itemize}
+Six engine constants were tuned on 2023--25 races, so 2025 results carry a mild hyper-parameter look-ahead. The engine is the only component that produces a full finishing order. We recomputed it causally for both seasons at every leader lap row. This replaces an earlier leave-one-race-out version, and the leader log loss of the 2026 runs improved from $0.435$ to $0.420$.
+
+\subsection{Race-data survival}
+This is a landmark \citep{vanhouwelingen2007} discrete-time hazard model \citep{allison1982,singer1993} of the event ``the current leader loses the lead for good''. At landmark lap $n$, each future lap $k$ has hazard
+\begin{equation}
+\operatorname{logit} h(k\mid n)=\mathbf{x}_n^\top\boldsymbol\beta+g(k-n,\;N-k),\qquad
+\hat S_n=\prod_{k=n}^{N-1}\bigl(1-h(k\mid n)\bigr).
+\end{equation}
+$\mathbf{x}_n$ contains 23 terms:
+\begin{itemize}
+\item the log gap to P2 and its three-lap trend;
+\item tyre-age and compound differences between leader and P2, owed stops and pit flags;
+\item SC, VSC and red-flag indicators;
+\item track overtaking and SC rates (shrunk to the grand mean) and a street-circuit flag;
+\item the pre-race strength difference;
+\item interactions with $\log(k-n+1)$, plus terms in the laps remaining.
+\end{itemize}
+
+\subsection{Market survival and additive de-vigging}
+The market's own survival estimate is the additive de-vig price $p_t$ of the leader. Its implied cumulative hazard is $H_t=-\log p_t$. Raw prices are biased (Section~\ref{sec:flb}), so we recalibrate them with a multi-contract logistic regression:
+\begin{equation}
+\operatorname{logit}\tilde p_{it}=\gamma_0+\gamma_1\operatorname{logit}p_{it}+\gamma_2\operatorname{logit}p_{it}\,(1-f_t),
+\end{equation}
+where $f_t$ is race progress, followed by normalisation across drivers \citep{platt1999,cox1958}. We call this model RC0.
+
+RC0 is fitted on \emph{every} contract and minute of earlier same-season races. A leader-only market hazard model in cloglog form \citep{prentice1978} sees about one twentieth of those rows. This difference in data volume, not a difference in model form, is why the calibrated de-vig beat the market hazard model in earlier rounds.
+
+\subsection{Phase-dependent fusion and a mixture of phase experts}
+\label{sec:fusion}
+\paragraph{Fusion.} Let $z=\log(-\log S)$ for each view: $m$ for RC0, $r$ for race survival, $c$ for MC. The fusion is a cloglog stack with separate coefficients in three phases ($f<0.25$, $0.25\le f<0.75$, $f\ge 0.75$):
+\begin{equation}
+z_t=a_\phi+b_\phi z^m_t+c_\phi z^r_t+d_\phi z^c_t,\qquad
+\text{penalty }\lambda\sum_\phi\bigl[a_\phi^2+(b_\phi-1)^2+c_\phi^2+d_\phi^2\bigr].
+\end{equation}
+This is a geometric pooling of cumulative hazards: $H=e^{a}H_m^{\,b}H_r^{\,c}H_c^{\,d}$. The ridge \citep{hoerl1970} pulls the forecast towards the calibrated market whenever evidence is weak. The penalty $\lambda$ is chosen by leave-one-race-out cross-validation inside the training races. All inputs are themselves out-of-sample, so the stack is fitted on honest first-stage predictions.
+
+\paragraph{Phase experts.} We also learn online which view should ``own'' each phase. This is a mixture of experts \citep{jacobs1991} in the exponential-weights form \citep{cesabianchi2006}:
+\begin{equation}
+w_{e}(t,\phi)\propto \pi_e\exp\Bigl(-\eta\sum_{s<t}\overline{\ell}_{e}(s,\phi)\Bigr),\qquad
+\hat S=\sum_e w_e\hat S_e .
+\end{equation}
+Here $\overline{\ell}_{e}(s,\phi)$ is the mean log loss of expert $e$ in phase $\phi$ of earlier test race $s$. The experts are raw market, RC0, fusion, race survival and MC, with prior $\pi=(.2,.4,.2,.1,.1)$. We fix $\eta=5$ and report $\eta=2$ and $20$ as sensitivity checks.
+
+\begin{figure}[t]\centering
+\includegraphics[width=\linewidth]{figs/fig4_example_race.pdf}
+\caption{\textbf{What the four in-race views look like in one race} (2025 Qatar GP, a test race). Each line is a forecast that the \emph{current} leader wins; labels mark a new leader and the shaded band an SC/VSC period. Race survival (green) stays confident through green-flag running and cannot foresee lead changes; the market lines react to them at once, which is why the market-based forecast is more accurate overall.}\label{fig:example}
+\end{figure}
+
+\subsection{Results}
+Table~\ref{tab:inrace} and Fig.~\ref{fig:phases} summarise the 28 test races.
+
+\paragraph{Overall.} The calibrated de-vig is the most accurate single forecast: $-0.035$ $[-0.076,+0.021]$ against the raw market. The race-survival model ($+0.162$) and MC ($+0.082$) are far worse on their own. The four-way fusion is $+0.031$; removing either MC or race survival brings it close to zero. The phase experts reach $-0.009$ ($\eta=5$) and $-0.022$ ($\eta=2$), close to RC0 but not better.
+
+\paragraph{By phase.}
+\begin{itemize}
+\item \textbf{First quarter.} The fusion is best: $-0.060$ against $-0.049$ for RC0.
+\item \textbf{Last quarter.} Every market-anchored combination beats RC0 ($-0.052$): the fusion $-0.063$, the phase-wise market hazard $-0.076$ $[-0.116,-0.047]$, and the fusion without MC $-0.091$ $[-0.156,-0.050]$. Race survival therefore adds information late in the race; MC adds little. In 2025 the fitted late-phase exponents were $c\approx0.32$ (race survival) and $d\approx0.24$ (MC).
+\item \textbf{Middle half.} The fusion is much worse: $+0.118$ against $-0.020$ for RC0. This phase contains the pit-stop windows, where the race model is over-confident about stable leads.
+\end{itemize}
+
+\paragraph{Learned ownership.} By season end the phase experts had learned that RC0 owns most phases. The exceptions were the fusion in the last quarter of 2025 (98\%) and MC in the first quarter of 2026 (72\%). Different seasons have different owners.
+
+\paragraph{Full winner distribution.} We also scored every driver: the leader receives $\hat S$ and the other drivers share the remainder in proportion to the market (or market and MC). Calibrated de-vig scores $0.473$ against $0.482$ for the raw market. Fusion variants score $0.522$--$0.538$, and MC alone $0.617$.
+
+\paragraph{Fragility.} The fusion occasionally produces near-certain probabilities. Tightening the probability floor from $10^{-4}$ to $10^{-6}$ moves its 2025 score from $-0.009$ to $+0.036$.
+
+\paragraph{Our judgment.} The deployed in-race probability is the calibrated de-vig. The fusion and phase experts run in parallel and accumulate evidence; the experts switch automatically once they win out of sample. MC is kept for its full finishing order. Race survival and MC earn their place in the decision layer (Section~\ref{sec:risk}).
+
+\begin{table}[t]\centering\small
+\caption{In-race leader log loss minus the raw de-vigged market (negative = better), 28 within-season test races; race-bootstrap 95\% CI for the pooled column. Raw-market loss: 0.272 (2025), 0.447 (2026), 0.354 (pooled).}\label{tab:inrace}
+\begin{tabular}{lrrr}\toprule
+Forecast & 2025 (15) & 2026 (13) & Pooled (28) \\\midrule
+Calibrated de-vig, RC0 & $-0.056$ & $-0.010$ & $-0.035$ $[-0.076,+0.021]$ \\
+\quad + price lags (v11 RC) & $-0.054$ & $-0.011$ & $-0.034$ \\
+Market hazard, phase-wise & $-0.039$ & $-0.008$ & $-0.025$ $[-0.091,+0.064]$ \\
+Race-data survival & $+0.149$ & $+0.178$ & $+0.162$ $[+0.027,+0.307]$ \\
+Monte Carlo (A3) & $+0.130$ & $+0.028$ & $+0.082$ $[+0.007,+0.154]$ \\
+Four-way fusion, phase-wise & $-0.009$ & $+0.077$ & $+0.031$ $[-0.073,+0.169]$ \\
+\quad linear in progress (v11 style) & $+0.002$ & $+0.097$ & $+0.046$ \\
+\quad without MC & $+0.012$ & $+0.002$ & $+0.007$ \\
+\quad without race survival & $-0.018$ & $+0.032$ & $+0.005$ \\
+Phase experts, $\eta=5$ & $-0.025$ & $+0.009$ & $-0.009$ $[-0.076,+0.074]$ \\
+Phase experts, $\eta=2$ & $-0.042$ & $+0.000$ & $-0.022$ $[-0.066,+0.029]$ \\\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{figure}[t]\centering
+\includegraphics[width=\linewidth]{figs/fig5_phases.pdf}
+\caption{\textbf{Which view works in which phase.} (a) Leader log loss minus the raw market by race phase (28 test races; below zero = better than the market). The calibrated market (blue) is better than the raw market in every phase; the model-based views (race survival, MC, fusion) are worse in the middle half, where pit stops dominate, and the fusion is best in the first and last quarters. (b, c) Weights the online phase experts had learned by the end of each season: the calibrated market owns most phases, the fusion owns the last quarter of 2025, and MC the first quarter of 2026.}\label{fig:phases}
+\end{figure}
+
+\section{From probabilities to decisions}
+\label{sec:dec}
+
+\subsection{Decision Model 1: before the race}
+\paragraph{Pipeline.} The model runs once per race at $T_1$.
+\begin{enumerate}
+\item A1 and A3 build the features, and A5 produces $\pi$ from the pool.
+\item A6 supplies bid and ask.
+\item For each driver, compute the edge on each side:
+\begin{itemize}
+\item YES: $e^{\text{Y}}_i=\pi_i-a_i-\phi(a_i)$;
+\item NO: $e^{\text{N}}_i=(1-\pi_i)-(1-b_i)-\phi(1-b_i)$.
+\end{itemize}
+\item Apply the gates:
+\begin{itemize}
+\item liquidity: bid $>0$ and spread $\le 10$\,c;
+\item edge $>\delta$;
+\item fill price in $[c_{\min},0.95]$;
+\item at most $k_{\max}$ positions, largest edges first.
+\end{itemize}
+\item Stake \$10 flat per position; 1/4 Kelly is a variant.
+\end{enumerate}
+The parameters $(\delta,c_{\min},\text{side},k_{\max})$ are chosen from a 48-point grid on earlier races. The first 10 races are warm-up, and fills are at the $T_1$ quote.
+
+\paragraph{Results (Fig.~\ref{fig:decpre}).} Over 36 test races the model earned $+\$2.73$ per race $[-0.33,+5.90]$, winning 21 of 28 bets.
+\begin{itemize}
+\item With 1\,c and 2\,c of extra slippage: $+1.99$ and $+1.92$.
+\item With 1/4 Kelly sizing: $+1.42$ $[-0.42,+3.28]$.
+\item Benchmark of buying the market favourite every race: $-0.11$. The difference from the model is $+2.83$ $[-0.98,+6.95]$.
+\end{itemize}
+The heat map explains where the money is made. Longshots below 10\,c lose 2--6 cents per contract whatever the model says. Contracts priced at 50\,c or more, where the model is above the market, earn $+0.17$ to $+0.30$ per contract.
+
+\begin{figure}[t]\centering
+\includegraphics[width=\linewidth]{figs/fig7_decision_prerace.pdf}
+\caption{\textbf{Decision Model 1 (before the race).} (a) Realised profit per \$1 of buying YES at $T_1$, by ask price (rows) and by how far the model is above the market (columns); blue = profit, red = loss, * = race-bootstrap CI excludes 0 (all liquid contracts, 46 races). Cheap longshots lose whatever the model says; favourites the model rates above the market win. (b) Cumulative out-of-sample P\&L of the rule on 36 test races, with 2\,c worse fills, and against buying the favourite every race.}\label{fig:decpre}
+\end{figure}
+
+\subsection{Decision Model 2: during the race}
+\paragraph{Pipeline.} The model runs at the first minute of each lap.
+\begin{enumerate}
+\item A5 computes $\tilde p$ (RC0), $\hat S^{\,r}$ (race survival) and $\hat S^{\,c}$ (MC) for the leader.
+\item A6 supplies the next-minute ask and bid, and the edge is $\tilde p-a-\phi(a)$.
+\item Apply the gates:
+\begin{itemize}
+\item phase: progress at least $f_{\min}$;
+\item consistency: the gating views lie on the same side of the all-in cost;
+\item edge $>\delta$.
+\end{itemize}
+\item Fill at the next minute; at most one position per contract and side per race.
+\end{enumerate}
+A3's race-control feed pauses trading under red flags or rain.
+
+\paragraph{Results.}
+\begin{itemize}
+\item The calibrated edge alone earns $+\$1.08$ per race $[-0.58,+2.59]$ (30 bets, 25 won).
+\item Trading the fusion's edge without gates loses $-\$2.73$ per race $[-5.57,-0.17]$.
+\end{itemize}
+Figure~\ref{fig:decin}a shows why. Only in the last quarter of the race does the fusion's claimed edge line up with the realised edge: claimed $+2$ to $+10$\,c gives realised $+0.04$ to $+0.10$, with CIs excluding zero. Earlier in the race the relationship is flat or inverted. Gates that require race survival and MC to agree with the market-based edge are studied next.
+
+\begin{figure}[t]\centering
+\includegraphics[width=\linewidth]{figs/fig8_decision_inrace.pdf}
+\caption{\textbf{Decision Model 2 (during the race).} (a) Does the fusion's claimed edge (columns) turn into realised profit per \$1 (colour)? Only in the last quarter of the race (top row) are positive claimed edges reliably profitable; earlier the relationship is flat or reversed (first entry per race and cell, 28 test races). (b) Cumulative P\&L of trading the calibrated-market edge with different consistency gates (\$10 flat, next-minute fills, fees). Requiring the MC to agree (orange) removes all losing trades.}\label{fig:decin}
+\end{figure}
+
+\section{Risk management and learning with little data}
+\label{sec:risk}
+
+\subsection{Consistency gates and Kelly sizing}
+Table~\ref{tab:gates} and Fig.~\ref{fig:gates} compare seven gates crossed with four sizing rules. Fractional Kelly \citep{kelly1956,maclean2010} uses stake $=k\cdot f^*\cdot\$100$, where $f^*=(q-c)/(1-c)$, $q$ is the model probability and $c$ the all-in cost. The race-level budget is \$100.
+
+The comparison is exploratory and was run after round~12. The gates trade off frequency against precision:
+\begin{itemize}
+\item \textbf{MC agrees} gave 16 bets, all won: $+\$1.70$ per race $[+0.90,+2.73]$, per-race Sharpe $0.67$, no drawdown. Holm-adjusted $p<0.001$ within the seven-gate family.
+\item \textbf{Race survival agrees} gave 27 bets (24 won) and the highest mean, $+1.99$, but larger swings.
+\item \textbf{Requiring both} kept only 12 bets.
+\item \textbf{Clearing cost plus $\delta$ for each view} (the ``strict'' gate) did not help.
+\end{itemize}
+
+Kelly sizing changes the scale more than the quality. The per-race Sharpe is invariant to $k$, and drawdown scales with $k$.
+\begin{itemize}
+\item Kelly sizing helps where the gate already selects confident bets: the late gate earns $+1.49$ $[+0.02,+3.03]$ at $k=0.25$.
+\item It hurts the race-survival gate: $+1.06$ with drawdown \$23.
+\end{itemize}
+
+\begin{table}[t]\centering\small
+\setlength{\tabcolsep}{4pt}\caption{In-race gates $\times$ sizing (28 test races, edge = calibrated de-vig, parameters chosen on earlier same-season races). \$ per race with race-bootstrap 95\% CI; Sharpe = mean/sd of per-race P\&L; DD = max drawdown.}\label{tab:gates}
+\begin{tabular}{lrrrrrr}\toprule
+& \multicolumn{3}{c}{Flat \$10} & \multicolumn{3}{c}{1/4 Kelly, \$100 budget} \\\cmidrule(lr){2-4}\cmidrule(lr){5-7}
+Gate (bets, won) & \$/race & Sharpe & DD & \$/race & Sharpe & DD \\\midrule
+None (30, 25) & $+1.08$ $[-0.58,+2.59]$ & 0.25 & 12.2 & $+1.01$ & 0.24 & 18.0 \\
+Late, $f\ge .75$ (19, 18) & $+0.95$ $[-0.23,+2.15]$ & 0.29 & 10.0 & $+1.49$ $[+0.02,+3.03]$ & 0.36 & 11.3 \\
+Race survival agrees (27, 24) & $+1.99$ $[+0.24,+3.44]$ & 0.45 & 15.6 & $+1.06$ & 0.19 & 23.2 \\
+MC agrees (16, 16) & $+1.70$ $[+0.90,+2.73]$ & 0.67 & 0.0 & $+1.50$ $[+0.66,+2.70]$ & 0.53 & 0.0 \\
+Both agree (12, 11) & $+0.97$ $[-0.24,+2.19]$ & 0.29 & 10.0 & $+1.04$ $[+0.16,+2.26]$ & 0.35 & 3.7 \\
+Both clear cost $+\delta$ (12, 10) & $+0.87$ $[-0.40,+2.32]$ & 0.23 & 10.0 & $+0.80$ & 0.28 & 3.7 \\\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{figure}[t]\centering
+\includegraphics[width=\linewidth]{figs/fig9_gates_sizing.pdf}
+\caption{\textbf{The gate and sizing trade-off} (28 test races; exploratory). (a) With \$10 flat stakes, each gate's mean P\&L per race (with 95\% CI) against its worst drawdown; up and left is better. The MC-agreement gate gives a solid return with no drawdown; the race-survival gate earns most but with larger swings. (b) Raising the Kelly fraction from $0.10$ to $0.25$ to $0.50$ moves every gate up and to the right: more return and more drawdown, with an unchanged per-race Sharpe ratio.}\label{fig:gates}
+\end{figure}
+
+\subsection{Learning with 13--24 races per season}
+Table~\ref{tab:adapt} compares remedies for small samples, in order of effect.
+\begin{enumerate}
+\item \textbf{Use more data per race.} Calibrating on every contract (RC0) rather than leader rows only is the single largest gain.
+\item \textbf{Shrink to the market.} Without ridge, the fusion over-fits badly: $+0.108$ in 2025 and $+0.152$ in 2026. Cross-validated $\lambda$ oscillated between $0.003$ and $1$ in 2026. A one-standard-error rule \citep{hastie2009} that takes the strongest penalty within 1 SE of the CV optimum stabilised 2026, moving it from $+0.077$ to $0.000$.
+\item \textbf{Ramp up position size.} Growing the stake linearly over the first eight test races halves drawdown at nearly the same mean: the v11 rule goes from \$12.2 to \$7.0 at $+1.06$ per race.
+\item \textbf{Last season's model.} As a ridge target it does not help (2026: $+0.077$). As a cold start for the first five races of 2026 it helps ($-0.021$), but over the season it falls behind.
+\end{enumerate}
+This matches the view that each season needs its own local model.
+
+\begin{table}[t]\centering\small
+\caption{Small-sample remedies for the fusion (leader log loss minus raw market).}\label{tab:adapt}
+\begin{tabular}{lrr}\toprule
+Remedy & 2025 (15) & 2026 (13) \\\midrule
+No ridge ($\lambda=10^{-4}$) & $+0.108$ & $+0.152$ \\
+Ridge to market, CV $\lambda$ (default) & $-0.009$ & $+0.077$ \\
+Ridge, one-SE rule & $+0.002$ & $0.000$ \\
+Strong ridge ($\lambda=1$) & $-0.056$ & $-0.005$ \\
+Ridge towards last season's coefficients & -- & $+0.077$ \\
+Last season's races pooled into training & -- & $+0.041$ \\
+Calibrated de-vig, all contracts (RC0) & $-0.056$ & $-0.010$ \\\bottomrule
+\end{tabular}
+\end{table}
+
+\section{What the market gets wrong}
+\label{sec:market}
+
+\subsection{Favourite--longshot bias}
+\label{sec:flb}
+Figure~\ref{fig:flb} plots realised win frequency against the de-vigged price.
+\begin{itemize}
+\item \textbf{Before the race}, longshots are overpriced and favourites underpriced. Contracts with an ask of 3--10\,c had an implied 3.6\% but won 1 of 97 times. Contracts at 50\,c or more had an implied 60\% and won 18 of 25 times (72\%).
+\item \textbf{During the race} the bias is larger and more systematic. Leaders priced at 60--80\,c won 82.5\% of the time ($+0.115$ $[+0.011,+0.206]$ above price). Leaders priced at 80--90\,c won 96.8\% ($+0.122$ $[+0.071,+0.154]$). No leader priced above 90\,c lost in these 38 races.
+\end{itemize}
+This is the classic pattern \citep{thaler1988,snowberg2010}. It is also the mechanism behind the profitable cells of both decision models: they buy favourites that the market under-prices.
+
+\begin{figure}[t]\centering
+\includegraphics[width=\linewidth]{figs/fig6_flb.pdf}
+\caption{\textbf{Favourite--longshot bias.} Realised win frequency against the de-vigged price; points above the dashed diagonal win more often than the price implies. (a) Before the race (liquid contracts at $T_1$, 46 races) longshots are slightly over-priced and favourites under-priced. (b) During the race (leader lap rows, 38 races; bars are race-bootstrap 95\% CIs) leaders priced at 20--90\,c win about 10 points more often than priced.}\label{fig:flb}
+\end{figure}
+
+\subsection{Risk and return over time and price}
+For each race and each cell of progress $\times$ leader price, we take the first leader YES entry. Its fill is the next-minute ask plus fee. For each cell we report mean net return per dollar, volatility, Sharpe per entry, hit rate and drawdown (Fig.~\ref{fig:tp}).
+
+\paragraph{Where returns are best.}
+\begin{itemize}
+\item Leaders at 70--85\,c after 75\% of the race: $+0.147$ per \$1, $\text{sd}=0.05$, Sharpe 2.9, 18 entries, all won.
+\item Leaders at 85\,c or more from 25\% onwards: $+0.05$ to $+0.11$ per \$1, Sharpe 1.4--4.2.
+\end{itemize}
+
+\paragraph{What to avoid.}
+\begin{itemize}
+\item Leaders priced below 50\,c in the second quarter: $-0.57$ $[-0.90,-0.18]$ at 30--50\,c.
+\item Every NO position on a leader priced above 70\,c in the second half of the race: these lost in every entry.
+\end{itemize}
+
+These Sharpe ratios are not a measure of safety. The high-price cells have tiny observed volatility because no loss occurred in 38 races. A single late failure of a leader at 90\,c costs about nine times the typical gain. This is a ``peso problem'', and position limits, not Sharpe, should govern these cells.
+
+\begin{figure}[t]\centering
+\includegraphics[width=\linewidth]{figs/fig10_time_price.pdf}
+\caption{\textbf{Where buying the race leader pays} (38 dry races; one entry per race and cell; next-minute ask plus fee). Rows are leader price, columns race progress. (a) Mean net return per \$1 (blue = profit, * = CI excludes 0): high-price leaders late in the race earn steadily, while cheap leaders mid-race lose. (b) Volatility per entry is large below 50\,c and tiny above 85\,c. (c) The resulting Sharpe ratio is highest for expensive leaders. No loss has yet occurred in those cells, so their risk is understated (peso problem). Cells with $n<5$ are blank.}\label{fig:tp}
+\end{figure}
+
+\section{Discussion}
+\label{sec:disc}
+
+\subsection{Ablation: the price-change rate}
+\label{sec:rate}
+Do recent price changes carry information beyond the price level? We tested this in every model, removing or adding the rate terms with everything else fixed (Table~\ref{tab:rate}). The rate terms are $\rho$, the three-lap log-price change divided by the market-implied per-lap hazard, and $\rho f$; in the recalibration they are logit lags of 1, 5 and 15 minutes.
+
+In the fusion with cross-validated $\lambda$ the rate appeared to help ($-0.019$). This was a confound: the two variants had selected different penalties. With $\lambda$ held fixed, the effect is within $\pm0.004$ everywhere.
+
+Three features of F1 markets explain the null result:
+\begin{enumerate}
+\item \textbf{Prices move in jumps, not trends.} Event laps (SC, VSC, pits) are 11\% of laps but carry 16\% of absolute price movement. The lag-1 autocorrelation of leader price changes is $-0.06$: there is no momentum to exploit.
+\item \textbf{The level already contains the information.} In a joint regression the level coefficient is 1.41 and the three-lap change coefficient is $+0.06$ $[-0.48,+0.51]$.
+\item \textbf{Quotes are sparse.} Within green-flag stints, many ``changes'' are bid--ask bounce and stale quotes, not news.
+\end{enumerate}
+By contrast, in continuous-scoring sports momentum is part of the state, and goal arrivals in football produce informative drifts \citep{croxson2014}.
+
+\begin{table}[t]\centering\small
+\caption{Price-change-rate ablation (with rate minus without; negative = rate helps; 28 test races).}\label{tab:rate}
+\begin{tabular}{lr}\toprule
+Model & Difference [95\% CI] \\\midrule
+Multi-contract recalibration (lags 1/5/15 min) & $+0.0008$ $[-0.0027,+0.0042]$ \\
+Four-way fusion, CV $\lambda$ chosen separately & $-0.019$ $[-0.049,+0.002]$ \\
+Four-way fusion, same $\lambda$ & $+0.003$ $[-0.001,+0.010]$ \\
+Four-way fusion, $\lambda=0.1$ / $\lambda=1$ & $-0.0004$ / $-0.0006$ \\
+Round 11: market hazard / fusion / recalibration & $-0.002$ / $+0.002$ / $+0.001$ \\\bottomrule
+\end{tabular}
+\end{table}
+
+\subsection{Why every season is different}
+\label{sec:seasons}
+Several findings point the same way:
+\begin{itemize}
+\item The best pre-race weights flip between seasons ($.40/.35/.25$ in 2025, $0/.60/.40$ in 2026).
+\item The phase experts learned different owners in each season.
+\item The DF4 gain concentrated on one dominant driver.
+\item In round~10, a market hazard model fitted on 2025 was worse than the market by $0.149$ when applied to 2026. Leaders in the first quarter of the race went on to win 83\% of 2025 races but only about 45\% of 2026 races.
+\end{itemize}
+The 2026 regulation change (new power units, active aerodynamics \citep{f1rules2026}) is a plausible driver, but our data cannot separate it from ordinary competitive shifts. Practically, it means:
+\begin{itemize}
+\item market-side components are re-learned every season;
+\item race-data components borrow earlier seasons with lower weight;
+\item last season's model is used only as a cold start.
+\end{itemize}
+
+\subsection{Decisions revisited}
+\begin{itemize}
+\item \textbf{Static de-vig vs survival.} The calibrated de-vig is time-varying: it is re-evaluated every minute and its slope depends on progress. In survival form it is a market-implied cumulative hazard. The race-data and Monte Carlo survival models are complements that add information in the first and last quarters and act as trade filters.
+\item \textbf{Why logistic recalibration won.} It uses roughly twenty times more rows than a leader-only hazard model, which matters most when data are scarce.
+\item \textbf{Keeping two pre-race learners.} DF4 and the random forest trade places across seasons. Equal weights are the minimum-regret choice.
+\end{itemize}
+
+\subsection{Threats to validity}
+\begin{itemize}
+\item \textbf{Small samples.} With 28--36 test races, one upset can change a conclusion. No decision rule survives a family-wide correction except the exploratory MC gate, which was chosen after seeing earlier rounds.
+\item \textbf{Fills and depth.} We assume a full fill at the next-minute quote and have no order-book depth history. Market impact is ignored. Pre-race fills use the $T_1$ snapshot.
+\item \textbf{Look-ahead.} Every fit uses earlier races only, with assertions on timestamps. The A3 Monte Carlo constants were tuned on 2023--25.
+\item \textbf{Fee model.} The unrounded fee slightly understates the true fee on small orders.
+\item \textbf{Selection.} The pool weights, the 10\,c liquidity gate and the decision grid were set by us. We disclose earlier model versions (v10, v11) and their failures in the project reports.
+\item \textbf{Peso risk.} The high-price late-race cells have not yet seen a loss.
+\end{itemize}
+
+\section{Future directions}
+\begin{enumerate}
+\item \textbf{More data per race.} Use Polymarket prices for the same events as a second noisy observation of the same latent probability, and record order-book depth.
+\item \textbf{A hierarchical model across seasons.} Driver and team effects that drift within a season and partially reset at regulation changes, estimated jointly with the market's bias.
+\item \textbf{Better middle-race modelling.} Explicit pit-window and undercut states in the survival model, which currently fails in the 25--75\% phase.
+\item \textbf{Pre-registration.} Freeze the MC-gate rule and the 1-SE ridge before the 2027 season and evaluate them prospectively, with position limits for high-price cells.
+\item \textbf{Other markets.} Podium and head-to-head markets, where the favourite--longshot pattern may differ.
+\end{enumerate}
+
+\section{Conclusion}
+The market for F1 race winners is good but not perfect.
+\begin{itemize}
+\item \textbf{Before the race,} a declared-weight pool of two simple learners and the market improves winner log loss by about $0.10$. A cautious trading rule built on it earned $+\$2.7$ per race over 36 races, though the confidence interval includes zero.
+\item \textbf{During the race,} the best forecast is the market itself after calibration. Race-data survival and Monte Carlo simulation earn their keep as consistency checks rather than as probability inputs.
+\item \textbf{The most robust regularity} is a favourite--longshot bias that is strongest for late-race leaders.
+\end{itemize}
+All of these conclusions rest on a few dozen races and should be tested prospectively.
+
+\paragraph{AI disclosure.} The analysis code, figures and this draft were produced with the assistance of an AI model (Claude) under the authors' direction. The authors are responsible for the content and must verify every claim and reference before submission. The division of work between the authors and the AI is recorded in \texttt{paper/AI\_Collaboration.md}.
+
+\small
+\begin{thebibliography}{99}
+\bibitem{allison1982} P.\,D. Allison. Discrete-time methods for the analysis of event histories. \emph{Sociological Methodology}, 13:61--98, 1982.
+\bibitem{arrow2008} K.\,J. Arrow et al. The promise of prediction markets. \emph{Science}, 320(5878):877--878, 2008.
+\bibitem{benter1994} W. Benter. Computer-based horse race handicapping and wagering systems: a report. In D.\,B. Hausch, V.\,S.\,Y. Lo and W.\,T. Ziemba (eds.), \emph{Efficiency of Racetrack Betting Markets}. Academic Press, 1994.
+\bibitem{breiman2001} L. Breiman. Random forests. \emph{Machine Learning}, 45(1):5--32, 2001.
+\bibitem{cesabianchi2006} N. Cesa-Bianchi and G. Lugosi. \emph{Prediction, Learning, and Games}. Cambridge University Press, 2006.
+\bibitem{cox1958} D.\,R. Cox. Two further applications of a model for binary regression. \emph{Biometrika}, 45:562--565, 1958.
+\bibitem{croxson2014} K. Croxson and J.\,J. Reade. Information and efficiency: goal arrival in soccer betting. \emph{The Economic Journal}, 124(575):62--91, 2014.
+\bibitem{dixon1998} M.\,J. Dixon and M.\,E. Robinson. A birth process model for association football matches. \emph{Journal of the Royal Statistical Society: Series D}, 47(3):523--538, 1998.
+\bibitem{f1rules2026} Formula 1. Everything you need to know about the new F1 rules for 2026. formula1.com, accessed December 2026; FIA, ``FIA unveils Formula 1 regulations for 2026 and beyond''.
+\bibitem{genest1986} C. Genest and J.\,V. Zidek. Combining probability distributions: a critique and an annotated bibliography. \emph{Statistical Science}, 1(1):114--135, 1986.
+\bibitem{hastie2009} T. Hastie, R. Tibshirani and J. Friedman. \emph{The Elements of Statistical Learning}, 2nd ed. Springer, 2009.
+\bibitem{hoerl1970} A.\,E. Hoerl and R.\,W. Kennard. Ridge regression: biased estimation for nonorthogonal problems. \emph{Technometrics}, 12(1):55--67, 1970.
+\bibitem{holm1979} S. Holm. A simple sequentially rejective multiple test procedure. \emph{Scandinavian Journal of Statistics}, 6(2):65--70, 1979.
+\bibitem{jacobs1991} R.\,A. Jacobs, M.\,I. Jordan, S.\,J. Nowlan and G.\,E. Hinton. Adaptive mixtures of local experts. \emph{Neural Computation}, 3(1):79--87, 1991.
+\bibitem{kalshiapi} Kalshi. Trade API v2 documentation (public market data endpoints). docs.kalshi.com, accessed 2026.
+\bibitem{kalshifees} Kalshi. Fee schedule (\texttt{kalshi-fee-schedule.pdf}) and fee-rounding documentation. kalshi.com, accessed December 2026.
+\bibitem{kelly1956} J.\,L. Kelly. A new interpretation of information rate. \emph{Bell System Technical Journal}, 35(4):917--926, 1956.
+\bibitem{luce1959} R.\,D. Luce. \emph{Individual Choice Behavior: A Theoretical Analysis}. Wiley, 1959.
+\bibitem{maclean2010} L.\,C. MacLean, E.\,O. Thorp and W.\,T. Ziemba (eds.). \emph{The Kelly Capital Growth Investment Criterion}. World Scientific, 2010.
+\bibitem{manski2006} C.\,F. Manski. Interpreting the predictions of prediction markets. \emph{Economics Letters}, 91(3):425--429, 2006.
+\bibitem{openf1} OpenF1. Open-source API for Formula~1 timing data. openf1.org, accessed 2026.
+\bibitem{plackett1975} R.\,L. Plackett. The analysis of permutations. \emph{Journal of the Royal Statistical Society: Series C}, 24(2):193--202, 1975.
+\bibitem{platt1999} J. Platt. Probabilistic outputs for support vector machines and comparisons to regularized likelihood methods. In \emph{Advances in Large Margin Classifiers}. MIT Press, 1999.
+\bibitem{prentice1978} R.\,L. Prentice and L.\,A. Gloeckler. Regression analysis of grouped survival data with application to breast cancer data. \emph{Biometrics}, 34(1):57--67, 1978.
+\bibitem{shin1993} H.\,S. Shin. Measuring the incidence of insider trading in a market for state-contingent claims. \emph{The Economic Journal}, 103(420):1141--1153, 1993.
+\bibitem{singer1993} J.\,D. Singer and J.\,B. Willett. It's about time: using discrete-time survival analysis to study duration and the timing of events. \emph{Journal of Educational Statistics}, 18(2):155--195, 1993.
+\bibitem{snowberg2010} E. Snowberg and J. Wolfers. Explaining the favorite--long shot bias: is it risk-love or misperceptions? \emph{Journal of Political Economy}, 118(4):723--746, 2010.
+\bibitem{thaler1988} R.\,H. Thaler and W.\,T. Ziemba. Anomalies: parimutuel betting markets: racetracks and lotteries. \emph{Journal of Economic Perspectives}, 2(2):161--174, 1988.
+\bibitem{vanhouwelingen2007} H.\,C. van Houwelingen. Dynamic prediction by landmarking in event history analysis. \emph{Scandinavian Journal of Statistics}, 34(1):70--85, 2007.
+\bibitem{wolfers2004} J. Wolfers and E. Zitzewitz. Prediction markets. \emph{Journal of Economic Perspectives}, 18(2):107--126, 2004.
+\end{thebibliography}
+
+\normalsize
+\appendix
+\section{Reproducibility}
+\label{app:repro}
+All paths are relative to \texttt{review/}, which is the \texttt{research/} folder of the project repository (\url{https://github.com/Gozoyo/F1PM}); \texttt{run\_final.py} there reruns the whole chain. Each script writes only inside its own folder, enforced by a write guard. Table~\ref{tab:repro} maps every result in the paper to its script and output.
+
+\begin{table}[h]\centering\small
+\caption{Script and output behind each result.}\label{tab:repro}
+\begin{tabular}{p{4.8cm}p{4.4cm}p{5.2cm}}\toprule
+Result & Script & Output \\\midrule
+Pre-race baselines and DF4 & \texttt{round2/form/run.py}, \texttt{paper/exp/extra.py} & \texttt{round2/form/SUMMARY\_CN.md}, \texttt{paper/exp/extra.json} \\
+Forgetting factor & \texttt{paper/exp/forget.py} & \texttt{paper/exp/forget.json} \\
+Pool weights & \texttt{round12/prerace12.py} & \texttt{round12/prerace12.json} \\
+Monte Carlo & \texttt{round12/mc25.py}, \texttt{round12/mc26.py} & \texttt{round12/cache/mc25.pkl}, \texttt{mc26.pkl} \\
+In-race forecasts & \texttt{round12/in12.py}, \texttt{px12.py}, \texttt{eval12.py} & \texttt{round12/results12.json} \\
+Small-sample remedies & \texttt{round12/adapt12.py} & \texttt{round12/adapt12.json} \\
+Decision Model 1 & \texttt{round12/dec\_pre12.py} & \texttt{round12/dec\_pre12.json} \\
+Gates, Kelly, time $\times$ price & \texttt{paper/exp/gates.py} & \texttt{paper/exp/gates.json} \\
+Round-11 market diagnostics & -- & \texttt{round11/results.json} \\
+Figures & \texttt{paper/make\_figs.py} & \texttt{paper/figs/} \\\bottomrule
+\end{tabular}
+\end{table}
+
+A claim ledger is in \texttt{paper/CLAIMS.md}.
+\end{document}

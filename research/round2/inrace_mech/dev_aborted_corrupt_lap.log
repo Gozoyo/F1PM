@@ -1,0 +1,30 @@
+races 56 cats laps {}
+mult 0 lap1 SC/VSC/RED [0.86 0.56 1.  ] lap2 [1.12 0.99 1.  ]
+mult I lap1 SC/VSC/RED [0.46 0.95 1.  ] lap2 [0.29 0.61 1.  ]
+mult R lap1 SC/VSC/RED [1.88 2.39 1.  ] lap2 [0.25 2.94 1.  ]
+mult Y lap1 SC/VSC/RED [10.58 24.01  1.  ] lap2 [0.7 0.7 1. ]
+mult DY lap1 SC/VSC/RED [ 7.45 13.85  1.  ] lap2 [0.59 1.43 1.  ]
+pass (16846, 0.08251216906090467) {'on': 0.1149320441484995, 'off': 0.06376811594202898, 'far': 0.016560754862314654, 'yellow': 0.06521739130434782} coef [1, dpace, in1 on, in1 off, yellow] [-5.341  2.883  2.165  2.104 -0.223] tau 0.4 {0.0: -3189.6265713859307, 0.2: -3114.345189479894, 0.4: -3099.596420584813, 0.8: -3101.180129323957}
+track {2: 0.34, 4: -0.52, 6: -0.42, 7: 0.03, 9: 0.31, 10: -0.1, 14: 0.28, 15: 0.67, 19: 0.31, 22: -1.69, 23: -0.16, 39: -0.03, 46: -0.16, 49: 0.24, 55: -0.14, 61: -0.62, 63: 0.41, 65: 0.27, 70: 0.54, 144: 0.19, 149: 0.22, 150: -0.48, 151: -0.09, 152: 0.58}
+cover [ 1.375  0.582  0.074 -0.022] [(907, 0.1587651598676957, 0.04427711613204389), (756, 0.08068783068783068, 0.04119168986016157)] outlap [-0.2030059180344515, -0.0409580139705883, 0.003906959327729001] [1067, 1294, 1400] pit sd 2.9077617613379836
+multiprocessing.pool.RemoteTraceback: 
+"""
+Traceback (most recent call last):
+  File "C:\Users\gzy\AppData\Local\Programs\Python\Python312\Lib\multiprocessing\pool.py", line 125, in worker
+    result = (True, func(*args, **kwds))
+                    ^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\gzy\Desktop\26Fall\IDS598\review\round2\inrace_mech\dev.py", line 24, in job
+    for q in s: assert same(s[q], z[q]), ('LOOK-AHEAD', i, n, q)
+                       ^^^^^^^^^^^^^^^^
+AssertionError: ('LOOK-AHEAD', '2023_Mexico City_9181', 0, 'gap')
+"""
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\gzy\Desktop\26Fall\IDS598\review\round2\inrace_mech\dev.py", line 56, in <module>
+    with Pool(PROCS) as p: R = dict(p.imap_unordered(job, [(i, TH[yr(i)], MP[yr(i)], CFG, 6, 1000) for i in ids]))
+                               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\gzy\AppData\Local\Programs\Python\Python312\Lib\multiprocessing\pool.py", line 873, in next
+    raise value
+AssertionError: ('LOOK-AHEAD', '2023_Mexico City_9181', 0, 'gap')

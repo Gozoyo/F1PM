@@ -1,0 +1,11 @@
+code,gap12,pole,P2,winner,winner_slot,P3,pole_finish,P2_finish,pole_lap1,P2_lap1,winner_lap1,neutral,pole_stints,winner_stints,teammates_pole_P2,winner_teammate_of_pole,fp,lr_pole,lr_P2,lr_winner,lr_rank_pole,lr_rank_P2,lr_rank_winner,prev_pole,prev_P2,prev_winner,wet,flag_longrun,flag_prev,P2_better_longrun,P2_ahead_prev
+CAN,0.068,RUS,ANT,ANT,2,NOR,,1.0,3,2.0,2,-,S,S-M,True,True,FP1+SPRINT,-2.186604980734036,-2.2991536394017067,-2.2991536394017067,3.0,2.0,2.0,4,1,1,0.12,True,True,True,True
+MON,0.043,ANT,VER,ANT,1,HAM,1.0,,1,,1,SC@L60;SC@L66;RED@L68,M-H-S-S-S,M-H-S-S-S,False,False,FP2,,,,,,,1,3,1,0.0,,,False,False
+BAR,0.064,RUS,HAM,HAM,2,ANT,2.0,1.0,1,2.0,2,-,M-H-H,S-H-M-H,False,False,FP2,-1.6909123232940404,-0.982062231241639,-0.982062231241639,2.0,3.0,3.0,12,2,2,0.0,False,True,False,True
+HUN,0.012,NOR,HAM,NOR,1,LEC,1.0,5.0,2,4.0,2,-,M-H-H-S,M-H-H-S,False,False,FP2,-1.576892952609225,-1.7389353202008722,-1.576892952609225,4.0,2.0,4.0,7,4,7,0.0,,,True,True
+DUT,0.102,NOR,RUS,NOR,1,ANT,1.0,3.0,1,3.0,1,RED@L2,M-S-H-H,M-S-H-H,False,False,FP1+SPRINT,-2.0267749307177247,-1.9709771694574632,-2.0267749307177247,1.0,2.0,1.0,1,7,1,0.0,,,False,False
+ITA,0.06,GAS,RUS,ANT,7,PIA,7.0,2.0,1,2.0,14,SC@L3;RED@L3,M-H,H-M-M,False,False,FP2,0.29817293054237953,-0.7485022862686264,-0.8022654544221824,12.0,5.0,4.0,10,3,2,0.0,True,True,True,True
+SPA,0.011,NOR,ANT,ANT,2,VER,3.0,1.0,1,3.0,3,-,M-H,M-H,False,False,FP2,,-1.2099106425075818,-1.2099106425075818,,3.0,3.0,4,1,1,0.0,False,True,False,True
+SIN,0.054,VER,LEC,VER,1,HAM,1.0,2.0,1,2.0,1,-,S-M,S-M,False,False,FP1+SPRINT,,,,,,,1,4,1,0.0,,,False,False
+MEX,0.009,HAM,RUS,VER,4,LEC,2.0,6.0,3,5.0,2,SC@L44;RED@L45;SC@L59,S-M-S-S,M-S-S,False,False,FP2,,-0.4466066551658391,-0.026939928208831336,,5.0,8.0,4,8,3,0.0,False,True,False,False
+QATA,0.128,RUS,ANT,ANT,2,NOR,2.0,1.0,1,2.0,2,-,M-H-H,M-H-H,True,True,FP2,-2.141560752920644,-2.806455815322808,-2.806455815322808,2.0,1.0,1.0,9,4,4,0.0,True,True,True,True

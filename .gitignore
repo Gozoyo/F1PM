@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+*.run.log
+run_final.log
+research/paper/*.aux
+research/paper/*.out
+research/paper/paper.log
+research/paper/build.log

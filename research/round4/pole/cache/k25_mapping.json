@@ -1,0 +1,278 @@
+{
+ "KXF1RACE-ABUDGP25": {
+  "code": "2025_Yas Marina Circuit",
+  "exp_minus_start_h": 2.0,
+  "title": "Abu Dhabi Grand Prix 2025",
+  "n": 20
+ },
+ "KXF1RACE-AGP25": {
+  "code": "2025_Melbourne",
+  "exp_minus_start_h": 2.0,
+  "title": "2025 F1 Australian Grand Prix",
+  "n": 20
+ },
+ "KXF1RACE-AUGP25": {
+  "code": "2025_Spielberg",
+  "exp_minus_start_h": 2.0,
+  "title": "2025 F1 Austrian Grand Prix",
+  "n": 20
+ },
+ "KXF1RACE-AZEGP25": {
+  "code": "2025_Baku",
+  "exp_minus_start_h": 2.0,
+  "title": "Azerbaijan Grand Prix 2025",
+  "n": 20
+ },
+ "KXF1RACE-BELGP25": {
+  "code": "2025_Spa-Francorchamps",
+  "exp_minus_start_h": 2.0,
+  "title": "2025 Belgian Grand Prix 2025",
+  "n": 20
+ },
+ "KXF1RACE-BGP25": {
+  "code": "2025_Sakhir",
+  "exp_minus_start_h": 2.0,
+  "title": "2025 F1 Bahrain Grand Prix",
+  "n": 26
+ },
+ "KXF1RACE-BRGP25": {
+  "code": "2025_Silverstone",
+  "exp_minus_start_h": 2.0,
+  "title": "2025 F1 British Grand Prix",
+  "n": 20
+ },
+ "KXF1RACE-CAGP25": {
+  "code": "2025_Montreal",
+  "exp_minus_start_h": 2.0,
+  "title": "2025 F1 Canadian Grand Prix",
+  "n": 20
+ },
+ "KXF1RACE-CGP25": {
+  "code": "2025_Shanghai",
+  "exp_minus_start_h": 2.0,
+  "title": "2025 F1 Chinese Grand Prix",
+  "n": 20
+ },
+ "KXF1RACE-DUTGP25": {
+  "code": "2025_Zandvoort",
+  "exp_minus_start_h": 2.0,
+  "title": "Dutch Grand Prix 2025",
+  "n": 20
+ },
+ "KXF1RACE-ERGP25": {
+  "code": "2025_Imola",
+  "exp_minus_start_h": 2.0,
+  "title": "2025 F1 Emilia Romagna Grand Prix",
+  "n": 20
+ },
+ "KXF1RACE-GRAPDM25": {
+  "code": "2025_Mexico City",
+  "exp_minus_start_h": 2.0,
+  "title": "Gran Premio de Mexico",
+  "n": 20
+ },
+ "KXF1RACE-HUNGP25": {
+  "code": "2025_Hungaroring",
+  "exp_minus_start_h": 2.0,
+  "title": "2025 Hungarian Grand Prix",
+  "n": 20
+ },
+ "KXF1RACE-ITAGP25": {
+  "code": "2025_Monza",
+  "exp_minus_start_h": 2.0,
+  "title": "Italian Grand Prix 2025",
+  "n": 20
+ },
+ "KXF1RACE-JGP25": {
+  "code": "2025_Suzuka",
+  "exp_minus_start_h": 2.0,
+  "title": "2025 F1 Japanese Grand Prix",
+  "n": 20
+ },
+ "KXF1RACE-LASVGP25": {
+  "code": "2025_Las Vegas",
+  "exp_minus_start_h": 2.0,
+  "title": "Las Vegas Grand Prix",
+  "n": 20
+ },
+ "KXF1RACE-MCGP25": {
+  "code": "2025_Monte Carlo",
+  "exp_minus_start_h": 2.0,
+  "title": "2025 F1 Monaco Grand Prix",
+  "n": 20
+ },
+ "KXF1RACE-MGP25": {
+  "code": "2025_Miami",
+  "exp_minus_start_h": 2.0,
+  "title": "2025 F1 Miami Grand Prix",
+  "n": 20
+ },
+ "KXF1RACE-QATGP25": {
+  "code": "2025_Lusail",
+  "exp_minus_start_h": 2.0,
+  "title": "Qatar Grand Prix",
+  "n": 20
+ },
+ "KXF1RACE-SAGP25": {
+  "code": "2025_Jeddah",
+  "exp_minus_start_h": 2.0,
+  "title": "2025 F1 Saudi Arabian Grand Prix",
+  "n": 20
+ },
+ "KXF1RACE-SAOPGP25": {
+  "code": "2025_Interlagos",
+  "exp_minus_start_h": 2.0,
+  "title": "Sao Paulo Grand Prix",
+  "n": 20
+ },
+ "KXF1RACE-SGP25": {
+  "code": "2025_Catalunya",
+  "exp_minus_start_h": 6.999722222222222,
+  "title": "2025 F1 Spanish Grand Prix",
+  "n": 21
+ },
+ "KXF1RACE-SINGP25": {
+  "code": "2025_Singapore",
+  "exp_minus_start_h": 2.0,
+  "title": "Singapore Grand Prix 2025",
+  "n": 20
+ },
+ "KXF1RACE-UNISGP25": {
+  "code": "2025_Austin",
+  "exp_minus_start_h": 2.0,
+  "title": "United States Grand Prix",
+  "n": 20
+ },
+ "KXF1RACEPODIUM-ABUDGP25": {
+  "code": "2025_Yas Marina Circuit",
+  "exp_minus_start_h": 2.0,
+  "title": "Abu Dhabi Grand Prix 2025",
+  "n": 20
+ },
+ "KXF1RACEPODIUM-AUGP25": {
+  "code": "2025_Spielberg",
+  "exp_minus_start_h": 2.0,
+  "title": "2025 F1 Austrian Grand Prix",
+  "n": 20
+ },
+ "KXF1RACEPODIUM-AZEGP25": {
+  "code": "2025_Baku",
+  "exp_minus_start_h": 2.0,
+  "title": "Azerbaijan Grand Prix 2025",
+  "n": 20
+ },
+ "KXF1RACEPODIUM-BELGP25": {
+  "code": "2025_Spa-Francorchamps",
+  "exp_minus_start_h": 2.0,
+  "title": "2025 Belgian Grand Prix 2025",
+  "n": 20
+ },
+ "KXF1RACEPODIUM-BGP25": {
+  "code": "2025_Sakhir",
+  "exp_minus_start_h": 2.0,
+  "title": "2025 F1 Bahrain Grand Prix",
+  "n": 26
+ },
+ "KXF1RACEPODIUM-BRGP25": {
+  "code": "2025_Silverstone",
+  "exp_minus_start_h": 2.0,
+  "title": "2025 F1 British Grand Prix",
+  "n": 20
+ },
+ "KXF1RACEPODIUM-CAGP25": {
+  "code": "2025_Montreal",
+  "exp_minus_start_h": 2.0,
+  "title": "2025 F1 Canadian Grand Prix",
+  "n": 20
+ },
+ "KXF1RACEPODIUM-DUTGP25": {
+  "code": "2025_Zandvoort",
+  "exp_minus_start_h": 2.0,
+  "title": "Dutch Grand Prix 2025",
+  "n": 20
+ },
+ "KXF1RACEPODIUM-ERGP25": {
+  "code": "2025_Imola",
+  "exp_minus_start_h": 2.0,
+  "title": "2025 F1 Emilia Romagna GP",
+  "n": 20
+ },
+ "KXF1RACEPODIUM-GRAPDM25": {
+  "code": "2025_Mexico City",
+  "exp_minus_start_h": 2.0,
+  "title": "Gran Premio de Mexico",
+  "n": 20
+ },
+ "KXF1RACEPODIUM-HUNGP25": {
+  "code": "2025_Hungaroring",
+  "exp_minus_start_h": 2.0,
+  "title": "2025 Hungarian Grand Prix",
+  "n": 20
+ },
+ "KXF1RACEPODIUM-ITAGP25": {
+  "code": "2025_Monza",
+  "exp_minus_start_h": 2.0,
+  "title": "Italian Grand Prix 2025",
+  "n": 20
+ },
+ "KXF1RACEPODIUM-JGP25": {
+  "code": "2025_Suzuka",
+  "exp_minus_start_h": 2.0,
+  "title": "2025 F1 Japanese Grand Prix",
+  "n": 20
+ },
+ "KXF1RACEPODIUM-LASVGP25": {
+  "code": "2025_Las Vegas",
+  "exp_minus_start_h": 2.0,
+  "title": "Las Vegas Grand Prix",
+  "n": 20
+ },
+ "KXF1RACEPODIUM-MCGP25": {
+  "code": "2025_Monte Carlo",
+  "exp_minus_start_h": 2.0,
+  "title": "2025 F1 Monaco Grand Prix",
+  "n": 20
+ },
+ "KXF1RACEPODIUM-MGP25": {
+  "code": "2025_Miami",
+  "exp_minus_start_h": 2.0,
+  "title": "2025 F1 Miami Grand Prix",
+  "n": 20
+ },
+ "KXF1RACEPODIUM-QATGP25": {
+  "code": "2025_Lusail",
+  "exp_minus_start_h": 2.0,
+  "title": "Qatar Grand Prix",
+  "n": 20
+ },
+ "KXF1RACEPODIUM-SAGP25": {
+  "code": "2025_Jeddah",
+  "exp_minus_start_h": 2.0,
+  "title": "2025 F1 Saudi Arabian Grand Prix",
+  "n": 20
+ },
+ "KXF1RACEPODIUM-SAOPGP25": {
+  "code": "2025_Interlagos",
+  "exp_minus_start_h": 2.0,
+  "title": "Sao Paulo Grand Prix",
+  "n": 20
+ },
+ "KXF1RACEPODIUM-SGP25": {
+  "code": "2025_Monte Carlo",
+  "exp_minus_start_h": 76.3138703425063,
+  "title": "2025 F1 Spanish Grand Prix",
+  "n": 21
+ },
+ "KXF1RACEPODIUM-SINGP25": {
+  "code": "2025_Singapore",
+  "exp_minus_start_h": 2.0,
+  "title": "Singapore Grand Prix 2025",
+  "n": 20
+ },
+ "KXF1RACEPODIUM-UNISGP25": {
+  "code": "2025_Austin",
+  "exp_minus_start_h": 2.0,
+  "title": "United States Grand Prix",
+  "n": 20
+ }
+}

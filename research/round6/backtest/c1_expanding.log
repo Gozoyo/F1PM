@@ -1,0 +1,14 @@
+BAR 5 secs 0
+AUT 6 secs 1
+BRI 7 secs 1
+BEL 8 secs 1
+HUN 9 secs 1
+DUT 10 secs 1
+ITA 11 secs 1
+SPA 12 secs 3
+AZE 13 secs 3
+SIN 14 secs 3
+MEX 15 secs 3
+LASV 16 secs 4
+QATA 17 secs 4
+done ['BAR', 'AUT', 'BRI', 'BEL', 'HUN', 'DUT', 'ITA', 'SPA', 'AZE', 'SIN', 'MEX', 'LASV', 'QATA']

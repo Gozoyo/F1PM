@@ -1,0 +1,106 @@
+﻿                                  0                      1         2         3           4             5         6           7                      8         9
+code                            CAN                    MON       BAR       HUN         DUT           ITA       SPA         SIN                    MEX      QATA
+gap12                         0.068                  0.043     0.064     0.012       0.102          0.06     0.011       0.054                  0.009     0.128
+pole                            RUS                    ANT       RUS       NOR         NOR           GAS       NOR         VER                    HAM       RUS
+P2                              ANT                    VER       HAM       HAM         RUS           RUS       ANT         LEC                    RUS       ANT
+winner                          ANT                    ANT       HAM       NOR         NOR           ANT       ANT         VER                    VER       ANT
+winner_slot                       2                      1         2         1           1             7         2           1                      4         2
+P3                              NOR                    HAM       ANT       LEC         ANT           PIA       VER         HAM                    LEC       NOR
+pole_finish                     NaN                    1.0       2.0       1.0         1.0           7.0       3.0         1.0                    2.0       2.0
+P2_finish                       1.0                    NaN       1.0       5.0         3.0           2.0       1.0         2.0                    6.0       1.0
+pole_lap1                         3                      1         1         2           1             1         1           1                      3         1
+P2_lap1                         2.0                    NaN       2.0       4.0         3.0           2.0       3.0         2.0                    5.0       2.0
+winner_lap1                       2                      1         2         2           1            14         3           1                      2         2
+neutral                           -  SC@L60;SC@L66;RED@L68         -         -      RED@L2  SC@L3;RED@L3         -           -  SC@L44;RED@L45;SC@L59         -
+pole_stints                       S              M-H-S-S-S     M-H-H   M-H-H-S     M-S-H-H           M-H       M-H         S-M                S-M-S-S     M-H-H
+winner_stints                   S-M              M-H-S-S-S   S-H-M-H   M-H-H-S     M-S-H-H         H-M-M       M-H         S-M                  M-S-S     M-H-H
+teammates_pole_P2              True                  False     False     False       False         False     False       False                  False      True
+winner_teammate_of_pole        True                  False     False     False       False         False     False       False                  False      True
+fp                       FP1+SPRINT                    FP2       FP2       FP2  FP1+SPRINT           FP2       FP2  FP1+SPRINT                    FP2       FP2
+lr_pole                   -2.186605                    NaN -1.690912 -1.576893   -2.026775      0.298173       NaN         NaN                    NaN -2.141561
+lr_P2                     -2.299154                    NaN -0.982062 -1.738935   -1.970977     -0.748502 -1.209911         NaN              -0.446607 -2.806456
+lr_winner                 -2.299154                    NaN -0.982062 -1.576893   -2.026775     -0.802265 -1.209911         NaN               -0.02694 -2.806456
+lr_rank_pole                    3.0                    NaN       2.0       4.0         1.0          12.0       NaN         NaN                    NaN       2.0
+lr_rank_P2                      2.0                    NaN       3.0       2.0         2.0           5.0       3.0         NaN                    5.0       1.0
+lr_rank_winner                  2.0                    NaN       3.0       4.0         1.0           4.0       3.0         NaN                    8.0       1.0
+prev_pole                         4                      1        12         7           1            10         4           1                      4         9
+prev_P2                           1                      3         2         4           7             3         1           4                      8         4
+prev_winner                       1                      1         2         7           1             2         1           1                      3         4
+wet                            0.12                    0.0       0.0       0.0         0.0           0.0       0.0         0.0                    0.0       0.0
+flag_longrun                   True                   None     False      None        None          True     False        None                  False      True
+flag_prev                      True                   None      True      None        None          True      True        None                   True      True
+P2_better_longrun              True                  False     False      True       False          True     False       False                  False      True
+P2_ahead_prev                  True                  False      True      True       False          True      True       False                  False      True
+{
+ "n_small_2026": 10,
+ "pole_won": 4,
+ "P2_won": 4,
+ "other": 2,
+ "n_lost": 6,
+ "lost_flag_longrun": 3,
+ "lost_flag_prev": 6,
+ "won_but_P2_better_longrun": 1,
+ "won_but_P2_ahead_prev": 1,
+ "lost_P2_better_longrun": 3,
+ "lost_P2_ahead_prev": 5,
+ "lost_pole_lost_lap1": 2,
+ "won_pole_lost_lap1": 1,
+ "context": [
+  {
+   "year": 2023,
+   "small": false,
+   "n": 12,
+   "pole_win": 0.8333333333333334,
+   "p2_win": 0.0
+  },
+  {
+   "year": 2023,
+   "small": true,
+   "n": 10,
+   "pole_win": 0.5,
+   "p2_win": 0.2
+  },
+  {
+   "year": 2024,
+   "small": false,
+   "n": 14,
+   "pole_win": 0.5714285714285714,
+   "p2_win": 0.21428571428571427
+  },
+  {
+   "year": 2024,
+   "small": true,
+   "n": 10,
+   "pole_win": 0.4,
+   "p2_win": 0.3
+  },
+  {
+   "year": 2025,
+   "small": false,
+   "n": 11,
+   "pole_win": 0.9090909090909091,
+   "p2_win": 0.09090909090909091
+  },
+  {
+   "year": 2025,
+   "small": true,
+   "n": 13,
+   "pole_win": 0.46153846153846156,
+   "p2_win": 0.23076923076923078
+  },
+  {
+   "year": 2026,
+   "small": false,
+   "n": 12,
+   "pole_win": 0.8333333333333334,
+   "p2_win": 0.16666666666666666
+  },
+  {
+   "year": 2026,
+   "small": true,
+   "n": 10,
+   "pole_win": 0.4,
+   "p2_win": 0.4
+  }
+ ]
+}

@@ -1,0 +1,22 @@
+jobs 20 SH 36
+2025_Jeddah {'hist_id': '2025_Jeddah_10022', 'n_train_2025': 3, 'sec': 36.09568119049072}
+2025_Suzuka {'hist_id': '2025_Suzuka_10006', 'n_train_2025': 1, 'sec': 46.557941913604736}
+2025_Shanghai {'hist_id': '2025_Shanghai_9998', 'n_train_2025': 0, 'sec': 51.82789921760559}
+2025_Sakhir {'hist_id': '2025_Sakhir_10014', 'n_train_2025': 2, 'sec': 52.123528718948364}
+2025_Imola {'hist_id': '2025_Imola_9987', 'n_train_2025': 4, 'sec': 63.55286765098572}
+2025_Spielberg {'hist_id': '2025_Spielberg_9955', 'n_train_2025': 8, 'sec': 65.67049407958984}
+2025_Catalunya {'hist_id': '2025_Catalunya_9971', 'n_train_2025': 6, 'sec': 69.52173900604248}
+2025_Hungaroring {'hist_id': '2025_Hungaroring_9928', 'n_train_2025': 9, 'sec': 78.59886121749878}
+2025_Montreal {'hist_id': '2025_Montreal_9963', 'n_train_2025': 7, 'sec': 80.75766706466675}
+2025_Monza {'hist_id': '2025_Monza_9912', 'n_train_2025': 11, 'sec': 44.14634585380554}
+2025_Baku {'hist_id': '2025_Baku_9904', 'n_train_2025': 12, 'sec': 42.28609538078308}
+2025_Monte Carlo {'hist_id': '2025_Monte Carlo_9979', 'n_train_2025': 5, 'sec': 96.19290947914124}
+2025_Singapore {'hist_id': '2025_Singapore_9896', 'n_train_2025': 13, 'sec': 59.899179220199585}
+2025_Las Vegas {'hist_id': '2025_Las Vegas_9858', 'n_train_2025': 17, 'sec': 33.782281160354614}
+2025_Austin {'hist_id': '2025_Austin_9888', 'n_train_2025': 14, 'sec': 48.935277462005615}
+2025_Zandvoort {'hist_id': '2025_Zandvoort_9920', 'n_train_2025': 10, 'sec': 79.36969327926636}
+2025_Lusail {'hist_id': '2025_Lusail_9850', 'n_train_2025': 18, 'sec': 48.46263074874878}
+2025_Interlagos {'hist_id': '2025_Interlagos_9869', 'n_train_2025': 16, 'sec': 68.48775458335876}
+2025_Mexico City {'hist_id': '2025_Mexico City_9877', 'n_train_2025': 15, 'sec': 74.34818053245544}
+2025_Yas Marina Circuit {'hist_id': '2025_Yas Marina Circuit_9839', 'n_train_2025': 19, 'sec': 49.52350306510925}
+DONE

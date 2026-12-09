@@ -1,0 +1,5 @@
+2025 done
+2024 done
+FAIL 404 https://api.openf1.org/v1/stints?session_key=9111 b'{"detail":"No results found."}'
+2023 done
+ALL DONE

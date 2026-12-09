@@ -1,0 +1,100 @@
+kind,lap,ts,driver,tags,dp_model,dp_market,dp_market_next_min,half_cover_min
+market_move_model_did_not,2,13:06:26,HAM,+1 pass;P11>P10,0.0,-0.096,-0.013,never within 10 min
+market_move_model_did_not,2,13:06:26,RUS,+1 pass;P2>P1,-0.004,0.169,0.173,2.0
+market_move_model_did_not,3,13:08:25,VER,SC;RED;gap+4.5s,0.036,0.106,0.064,never within 10 min
+model_move,3,13:08:25,GAS,SC;RED;gap+3.4s,-0.13,0.001,0.005,never within 10 min
+model_move,3,13:08:25,LEC,SC;RED;-14 passed;P7>P22,-0.083,-0.133,0.0,-1.4
+model_move,3,13:08:25,RUS,SC;RED,0.168,-0.046,-0.1,never within 10 min
+model_move,6,13:47:10,VER,redflag-tyres;restart;+2 pass;-2 passed;gap-4.3s,-0.088,-0.062,-0.065,-14.2
+model_move,6,13:47:10,GAS,redflag-tyres;restart;gap-3.0s,0.061,0.008,0.002,never within 10 min
+model_move,6,13:47:10,HAM,redflag-tyres;restart;+6 pass;-3 passed;gap-18.0s;P8>P5,-0.092,0.021,0.028,never within 10 min
+model_move,6,13:47:10,RUS,redflag-tyres;restart,0.097,0.063,0.066,-0.2
+model_move,7,13:48:37,RUS,,0.114,-0.031,-0.054,never within 10 min
+model_move,8,13:50:03,VER,,0.209,0.006,0.011,3.9
+model_move,8,13:50:03,GAS,,-0.159,-0.03,-0.009,never within 10 min
+model_move,8,13:50:03,ANT,+1 pass;-1 passed,0.135,0.041,-0.02,4.9
+model_move,8,13:50:03,HAM,,0.17,-0.017,-0.001,3.9
+model_move,8,13:50:03,RUS,,-0.233,-0.014,0.021,3.9
+model_move,8,13:50:03,PIA,,-0.076,0.0,-0.0,never within 10 min
+model_move,10,13:52:56,VER,,-0.133,0.006,0.013,8.1
+model_move,10,13:52:56,ANT,+1 pass;P6>P5,-0.098,-0.019,-0.0,never within 10 min
+model_move,10,13:52:56,HAM,+1 pass;P4>P3,-0.151,0.058,0.012,never within 10 min
+market_move_model_did_not,10,13:52:56,HAM,+1 pass;P4>P3,-0.151,0.058,0.012,never within 10 min
+model_move,10,13:52:56,RUS,,0.227,-0.043,-0.024,never within 10 min
+model_move,10,13:52:56,PIA,+1 pass;P5>P4,0.085,-0.004,0.001,never within 10 min
+model_move,11,13:54:22,GAS,,-0.071,0.0,0.0,never within 10 min
+market_move_model_did_not,11,13:54:22,RUS,,-0.002,-0.176,-0.271,2.9
+model_move,12,13:55:49,VER,+1 pass;P2>P1,-0.059,0.114,-0.04,2.2
+market_move_model_did_not,12,13:55:49,VER,+1 pass;P2>P1,-0.059,0.114,-0.04,never within 10 min
+market_move_model_did_not,12,13:55:49,RUS,-1 passed;P1>P2,-0.004,-0.118,0.053,1.4
+model_move,12,13:55:49,PIA,+1 pass;P4>P3,0.088,0.0,0.017,never within 10 min
+market_move_model_did_not,13,13:57:15,VER,,0.03,-0.118,-0.11,never within 10 min
+market_move_model_did_not,13,13:57:15,ANT,+1 pass;P4>P3,0.033,0.18,0.198,4.3
+market_move_model_did_not,13,13:57:15,HAM,,-0.001,-0.093,-0.017,never within 10 min
+model_move,13,13:57:15,RUS,,-0.158,0.014,-0.067,never within 10 min
+model_move,13,13:57:15,PIA,-1 passed;P3>P4,0.066,0.015,-0.008,never within 10 min
+market_move_model_did_not,14,13:58:41,ANT,,-0.006,0.077,0.037,1.4
+market_move_model_did_not,15,14:00:08,VER,-1 passed;P1>P2,0.005,-0.082,-0.097,never within 10 min
+model_move,15,14:00:08,PIA,,-0.055,-0.01,-0.003,never within 10 min
+model_move,16,14:01:34,ANT,+1 pass;P3>P2,0.198,-0.021,0.036,never within 10 min
+model_move,16,14:01:34,RUS,,-0.065,0.055,-0.034,2.4
+market_move_model_did_not,16,14:01:34,RUS,,-0.065,0.055,-0.034,never within 10 min
+model_move,16,14:01:34,PIA,+1 pass;-2 passed;P4>P5,-0.118,0.001,-0.01,never within 10 min
+model_move,17,14:02:59,VER,,0.069,-0.006,0.003,3.0
+model_move,17,14:02:59,ANT,,0.408,0.036,0.003,never within 10 min
+model_move,17,14:02:59,HAM,,0.052,0.018,-0.002,never within 10 min
+model_move,17,14:02:59,RUS,,-0.35,-0.034,0.0,never within 10 min
+model_move,17,14:02:59,PIA,,-0.128,-0.01,-0.0,never within 10 min
+model_move,18,14:04:25,ANT,+1 pass;P2>P1,0.16,0.06,0.073,never within 10 min
+model_move,18,14:04:25,HAM,+1 pass;-1 passed,-0.053,-0.019,-0.017,4.6
+model_move,18,14:04:25,RUS,-1 passed;P1>P2,-0.096,-0.063,-0.074,-0.4
+market_move_model_did_not,20,14:07:16,ANT,+1 pass;-1 passed,0.029,-0.077,-0.049,5.7
+market_move_model_did_not,24,14:13:01,RUS,,0.005,0.067,0.011,1.4
+model_move,25,14:14:26,ANT,,-0.08,0.014,-0.078,0.6
+model_move,25,14:14:26,RUS,,0.126,0.008,0.058,0.6
+market_move_model_did_not,26,14:15:52,ANT,,-0.004,-0.078,0.026,1.4
+market_move_model_did_not,26,14:15:52,RUS,,0.023,0.058,-0.019,1.4
+model_move,27,14:17:17,ANT,,-0.055,0.004,0.025,never within 10 min
+model_move,27,14:17:17,RUS,,0.095,0.012,-0.005,never within 10 min
+model_move,28,14:19:03,VER,VSC,0.09,-0.005,-0.001,never within 10 min
+model_move,28,14:19:03,ANT,pit;VSC;gap+10.5s,-0.336,0.112,0.105,never within 10 min
+market_move_model_did_not,28,14:19:03,ANT,pit;VSC;gap+10.5s,-0.336,0.112,0.105,never within 10 min
+model_move,28,14:19:03,RUS,VSC,0.245,-0.081,-0.087,never within 10 min
+market_move_model_did_not,28,14:19:03,RUS,VSC,0.245,-0.081,-0.087,never within 10 min
+model_move,29,14:20:41,VER,pit;VSC-end;-4 passed;gap+13.6s;P3>P7,-0.165,-0.002,0.016,never within 10 min
+model_move,29,14:20:41,ANT,pit;VSC-end;-4 passed;gap+3.7s;P2>P6,-0.181,0.04,0.01,never within 10 min
+model_move,29,14:20:41,RUS,VSC-end,0.328,-0.043,-0.024,never within 10 min
+model_move,31,14:23:32,ANT,+1 pass;P5>P4,0.079,0.038,0.055,0.5
+model_move,31,14:23:32,RUS,,-0.077,-0.033,-0.053,0.5
+model_move,34,14:27:49,ANT,,0.057,0.023,-0.013,2.2
+model_move,34,14:27:49,RUS,,-0.055,-0.012,0.004,3.2
+model_move,35,14:29:14,ANT,+1 pass;P4>P3,0.065,-0.004,0.049,0.8
+model_move,35,14:29:14,RUS,,-0.061,0.018,-0.019,1.8
+market_move_model_did_not,38,14:33:30,ANT,,0.034,0.091,0.015,4.3
+market_move_model_did_not,38,14:33:30,RUS,,-0.037,-0.11,-0.002,5.7
+model_move,39,14:34:55,ANT,,-0.061,0.015,-0.043,1.1
+model_move,39,14:34:55,RUS,,0.061,-0.002,0.028,1.1
+market_move_model_did_not,40,14:36:20,ANT,,-0.01,-0.201,-0.356,never within 10 min
+market_move_model_did_not,40,14:36:20,RUS,,0.015,0.18,0.351,never within 10 min
+model_move,41,14:37:45,ANT,,0.094,-0.198,0.061,6.2
+market_move_model_did_not,41,14:37:45,ANT,,0.094,-0.198,0.061,never within 10 min
+model_move,41,14:37:45,RUS,,-0.092,0.199,-0.022,6.2
+market_move_model_did_not,41,14:37:45,RUS,,-0.092,0.199,-0.022,never within 10 min
+model_move,42,14:39:10,ANT,,0.124,0.11,0.087,-0.2
+model_move,42,14:39:10,RUS,,-0.122,-0.062,-0.088,-0.2
+model_move,43,14:40:36,ANT,,0.064,0.038,0.078,-0.6
+model_move,43,14:40:36,RUS,,-0.064,-0.048,-0.074,-0.6
+model_move,44,14:42:01,ANT,,0.066,0.063,0.019,-1.0
+model_move,44,14:42:01,RUS,,-0.065,-0.076,-0.016,-1.0
+model_move,45,14:43:26,ANT,,0.093,0.034,0.071,0.6
+model_move,45,14:43:26,RUS,,-0.093,-0.014,-0.068,0.6
+model_move,46,14:44:51,ANT,,0.069,0.071,0.091,-0.9
+model_move,46,14:44:51,RUS,,-0.068,-0.068,-0.095,-0.9
+market_move_model_did_not,47,14:46:16,ANT,,0.036,0.131,0.033,4.3
+market_move_model_did_not,47,14:46:16,RUS,,-0.035,-0.128,-0.025,4.3
+market_move_model_did_not,49,14:49:09,ANT,,-0.043,-0.168,-0.113,never within 10 min
+market_move_model_did_not,49,14:49:09,RUS,,0.043,0.15,0.111,never within 10 min
+model_move,50,14:50:34,ANT,+1 pass;P2>P1,0.063,0.052,0.155,-0.6
+model_move,50,14:50:34,RUS,-1 passed;P1>P2,-0.063,-0.035,-0.155,-0.6
+market_move_model_did_not,51,14:51:58,ANT,,0.001,0.155,0.01,never within 10 min
+market_move_model_did_not,51,14:51:58,RUS,,-0.001,-0.155,-0.009,never within 10 min

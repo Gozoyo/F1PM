@@ -1,0 +1,29 @@
+2025_Monte Carlo {'MH_ph': 0.03, 'S_ph': 0.01, 'S_lin': 0.03, 'S_ph_noMC': 0.01, 'S_ph_noR': 0.03, 'S_ph_raw': 0.01, 'S_ph_rate': 0.01, 'S_ph_sc': 0.01}
+2025_Catalunya {'MH_ph': 0.01, 'S_ph': 0.003, 'S_lin': 0.01, 'S_ph_noMC': 0.003, 'S_ph_noR': 0.03, 'S_ph_raw': 0.01, 'S_ph_rate': 0.003, 'S_ph_sc': 0.003}
+2025_Montreal {'MH_ph': 0.01, 'S_ph': 0.003, 'S_lin': 0.01, 'S_ph_noMC': 0.003, 'S_ph_noR': 0.03, 'S_ph_raw': 0.003, 'S_ph_rate': 0.003, 'S_ph_sc': 0.003}
+2025_Spielberg {'MH_ph': 0.01, 'S_ph': 0.003, 'S_lin': 0.01, 'S_ph_noMC': 0.003, 'S_ph_noR': 0.01, 'S_ph_raw': 0.01, 'S_ph_rate': 0.003, 'S_ph_sc': 0.003}
+2025_Hungaroring {'MH_ph': 0.01, 'S_ph': 0.01, 'S_lin': 0.01, 'S_ph_noMC': 0.003, 'S_ph_noR': 0.01, 'S_ph_raw': 0.01, 'S_ph_rate': 0.01, 'S_ph_sc': 0.01}
+2025_Zandvoort {'MH_ph': 0.03, 'S_ph': 0.3, 'S_lin': 0.3, 'S_ph_noMC': 0.3, 'S_ph_noR': 0.1, 'S_ph_raw': 0.1, 'S_ph_rate': 0.3, 'S_ph_sc': 0.3}
+2025_Monza {'MH_ph': 0.03, 'S_ph': 0.3, 'S_lin': 0.3, 'S_ph_noMC': 0.3, 'S_ph_noR': 0.1, 'S_ph_raw': 0.1, 'S_ph_rate': 0.3, 'S_ph_sc': 0.3}
+2025_Baku {'MH_ph': 0.03, 'S_ph': 0.3, 'S_lin': 0.3, 'S_ph_noMC': 0.3, 'S_ph_noR': 0.1, 'S_ph_raw': 0.1, 'S_ph_rate': 0.3, 'S_ph_sc': 0.3}
+2025_Singapore {'MH_ph': 0.03, 'S_ph': 0.3, 'S_lin': 0.3, 'S_ph_noMC': 0.3, 'S_ph_noR': 0.03, 'S_ph_raw': 0.1, 'S_ph_rate': 0.3, 'S_ph_sc': 0.3}
+2025_Austin {'MH_ph': 0.03, 'S_ph': 0.1, 'S_lin': 0.3, 'S_ph_noMC': 0.1, 'S_ph_noR': 0.03, 'S_ph_raw': 0.03, 'S_ph_rate': 0.1, 'S_ph_sc': 0.1}
+2025_Mexico City {'MH_ph': 0.01, 'S_ph': 0.1, 'S_lin': 0.1, 'S_ph_noMC': 0.1, 'S_ph_noR': 0.03, 'S_ph_raw': 0.03, 'S_ph_rate': 0.1, 'S_ph_sc': 0.1}
+2025_Interlagos {'MH_ph': 0.01, 'S_ph': 0.1, 'S_lin': 0.1, 'S_ph_noMC': 0.1, 'S_ph_noR': 0.03, 'S_ph_raw': 0.03, 'S_ph_rate': 0.1, 'S_ph_sc': 0.1}
+2025_Las Vegas {'MH_ph': 0.01, 'S_ph': 0.1, 'S_lin': 0.1, 'S_ph_noMC': 0.1, 'S_ph_noR': 0.03, 'S_ph_raw': 0.03, 'S_ph_rate': 0.1, 'S_ph_sc': 0.1}
+2025_Lusail {'MH_ph': 0.01, 'S_ph': 0.1, 'S_lin': 0.1, 'S_ph_noMC': 0.1, 'S_ph_noR': 0.03, 'S_ph_raw': 0.03, 'S_ph_rate': 0.1, 'S_ph_sc': 0.1}
+2025_Yas Marina Circuit {'MH_ph': 0.03, 'S_ph': 0.3, 'S_lin': 0.3, 'S_ph_noMC': 0.3, 'S_ph_noR': 0.1, 'S_ph_raw': 0.03, 'S_ph_rate': 0.3, 'S_ph_sc': 0.3}
+BAR {'MH_ph': 1.0, 'S_ph': 0.3, 'S_lin': 0.3, 'S_ph_noMC': 0.3, 'S_ph_noR': 0.3, 'S_ph_raw': 0.1, 'S_ph_rate': 0.3, 'S_ph_sc': 0.3}
+AUT {'MH_ph': 1.0, 'S_ph': 1.0, 'S_lin': 1.0, 'S_ph_noMC': 1.0, 'S_ph_noR': 0.003, 'S_ph_raw': 1.0, 'S_ph_rate': 0.003, 'S_ph_sc': 1.0}
+BRI {'MH_ph': 1.0, 'S_ph': 0.003, 'S_lin': 0.003, 'S_ph_noMC': 1.0, 'S_ph_noR': 0.003, 'S_ph_raw': 1.0, 'S_ph_rate': 0.003, 'S_ph_sc': 1.0}
+BEL {'MH_ph': 1.0, 'S_ph': 0.01, 'S_lin': 0.03, 'S_ph_noMC': 1.0, 'S_ph_noR': 0.003, 'S_ph_raw': 1.0, 'S_ph_rate': 1.0, 'S_ph_sc': 1.0}
+HUN {'MH_ph': 1.0, 'S_ph': 1.0, 'S_lin': 1.0, 'S_ph_noMC': 1.0, 'S_ph_noR': 1.0, 'S_ph_raw': 1.0, 'S_ph_rate': 1.0, 'S_ph_sc': 1.0}
+DUT {'MH_ph': 1.0, 'S_ph': 1.0, 'S_lin': 1.0, 'S_ph_noMC': 1.0, 'S_ph_noR': 0.01, 'S_ph_raw': 0.3, 'S_ph_rate': 1.0, 'S_ph_sc': 1.0}
+ITA {'MH_ph': 1.0, 'S_ph': 0.003, 'S_lin': 0.03, 'S_ph_noMC': 1.0, 'S_ph_noR': 0.003, 'S_ph_raw': 0.3, 'S_ph_rate': 0.01, 'S_ph_sc': 0.01}
+SPA {'MH_ph': 1.0, 'S_ph': 1.0, 'S_lin': 1.0, 'S_ph_noMC': 1.0, 'S_ph_noR': 0.01, 'S_ph_raw': 1.0, 'S_ph_rate': 1.0, 'S_ph_sc': 1.0}
+AZE {'MH_ph': 1.0, 'S_ph': 1.0, 'S_lin': 1.0, 'S_ph_noMC': 1.0, 'S_ph_noR': 0.01, 'S_ph_raw': 1.0, 'S_ph_rate': 1.0, 'S_ph_sc': 1.0}
+SIN {'MH_ph': 1.0, 'S_ph': 1.0, 'S_lin': 1.0, 'S_ph_noMC': 1.0, 'S_ph_noR': 0.01, 'S_ph_raw': 0.3, 'S_ph_rate': 1.0, 'S_ph_sc': 1.0}
+MEX {'MH_ph': 1.0, 'S_ph': 1.0, 'S_lin': 1.0, 'S_ph_noMC': 1.0, 'S_ph_noR': 0.01, 'S_ph_raw': 0.3, 'S_ph_rate': 1.0, 'S_ph_sc': 1.0}
+LASV {'MH_ph': 1.0, 'S_ph': 1.0, 'S_lin': 1.0, 'S_ph_noMC': 1.0, 'S_ph_noR': 0.01, 'S_ph_raw': 0.3, 'S_ph_rate': 1.0, 'S_ph_sc': 1.0}
+QATA {'MH_ph': 1.0, 'S_ph': 1.0, 'S_lin': 1.0, 'S_ph_noMC': 1.0, 'S_ph_noR': 1.0, 'S_ph_raw': 0.3, 'S_ph_rate': 1.0, 'S_ph_sc': 1.0}
+DONE

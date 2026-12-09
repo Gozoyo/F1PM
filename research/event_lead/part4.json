@@ -1,0 +1,1323 @@
+{
+ "races": [
+  {
+   "id": "2023_Monte Carlo_9094",
+   "wet_share": 0.40350877192982454,
+   "wetstart": false,
+   "n_wet_stops": 20,
+   "rain_onsets": [
+    "2023-05-28T14:12:43"
+   ],
+   "rain_at_T0": false,
+   "first_inter": "2023-05-28T14:09:27",
+   "third_inter": "2023-05-28T14:11:08",
+   "weather": true,
+   "no_pit": true,
+   "gamble_only": false,
+   "lead_rain_first_s": null,
+   "lead_rain_last_s": null,
+   "rain_flag_after_s": 196.8880000114441,
+   "already_raining": false,
+   "lead_temp_s": null,
+   "lead_rc_grip_s": null,
+   "events_near": []
+  },
+  {
+   "id": "2023_Spa-Francorchamps_9141",
+   "wet_share": 0.0,
+   "wetstart": false,
+   "n_wet_stops": 0,
+   "rain_onsets": [
+    "2023-07-30T13:40:25"
+   ],
+   "rain_at_T0": false,
+   "first_inter": null,
+   "third_inter": null,
+   "weather": true,
+   "no_pit": false,
+   "gamble_only": false
+  },
+  {
+   "id": "2023_Zandvoort_9149",
+   "wet_share": 0.5289256198347108,
+   "wetstart": false,
+   "n_wet_stops": 33,
+   "rain_onsets": [
+    "2023-08-27T13:04:46",
+    "2023-08-27T13:21:47",
+    "2023-08-27T13:38:47",
+    "2023-08-27T14:28:47",
+    "2023-08-27T15:22:47",
+    "2023-08-27T15:25:47"
+   ],
+   "rain_at_T0": false,
+   "first_inter": "2023-08-27T13:04:43",
+   "third_inter": "2023-08-27T13:04:48",
+   "weather": true,
+   "no_pit": false,
+   "gamble_only": false,
+   "lead_rain_first_s": null,
+   "lead_rain_last_s": null,
+   "rain_flag_after_s": 3.0379998683929443,
+   "already_raining": false,
+   "lead_temp_s": null,
+   "lead_rc_grip_s": 1177.840000152588,
+   "events_near": []
+  },
+  {
+   "id": "2023_Interlagos_9205",
+   "wet_share": 0.0,
+   "wetstart": false,
+   "n_wet_stops": 0,
+   "rain_onsets": [
+    "2023-11-05T17:21:57"
+   ],
+   "rain_at_T0": false,
+   "first_inter": null,
+   "third_inter": null,
+   "weather": true,
+   "no_pit": false,
+   "gamble_only": false
+  },
+  {
+   "id": "2024_Montreal_9531",
+   "wet_share": 0.6290322580645161,
+   "wetstart": true,
+   "n_wet_stops": 1,
+   "rain_onsets": [
+    "2024-06-09T18:47:12",
+    "2024-06-09T18:51:12"
+   ],
+   "rain_at_T0": true,
+   "first_inter": null,
+   "third_inter": null,
+   "weather": true,
+   "no_pit": false,
+   "gamble_only": true
+  },
+  {
+   "id": "2024_Catalunya_9539",
+   "wet_share": 0.0,
+   "wetstart": false,
+   "n_wet_stops": 0,
+   "rain_onsets": [
+    "2024-06-23T13:06:38"
+   ],
+   "rain_at_T0": false,
+   "first_inter": null,
+   "third_inter": null,
+   "weather": true,
+   "no_pit": false,
+   "gamble_only": false
+  },
+  {
+   "id": "2024_Silverstone_9558",
+   "wet_share": 0.35384615384615387,
+   "wetstart": false,
+   "n_wet_stops": 20,
+   "rain_onsets": [
+    "2024-07-07T14:30:02",
+    "2024-07-07T15:13:03"
+   ],
+   "rain_at_T0": false,
+   "first_inter": "2024-07-07T14:32:52",
+   "third_inter": "2024-07-07T14:33:22",
+   "weather": true,
+   "no_pit": false,
+   "gamble_only": false,
+   "lead_rain_first_s": 169.46799993515015,
+   "lead_rain_last_s": 169.46799993515015,
+   "rain_flag_after_s": null,
+   "already_raining": false,
+   "lead_temp_s": 1549.62700009346,
+   "lead_rc_grip_s": 89.14800000190735,
+   "events_near": []
+  },
+  {
+   "id": "2024_Interlagos_9636",
+   "wet_share": 1.0,
+   "wetstart": true,
+   "n_wet_stops": 0,
+   "rain_onsets": [
+    "2024-11-03T15:50:25",
+    "2024-11-03T16:55:26",
+    "2024-11-03T17:19:26",
+    "2024-11-03T17:22:26"
+   ],
+   "rain_at_T0": false,
+   "first_inter": null,
+   "third_inter": null,
+   "weather": true,
+   "no_pit": false,
+   "gamble_only": false
+  },
+  {
+   "id": "2025_Melbourne_9693",
+   "wet_share": 0.8490566037735849,
+   "wetstart": true,
+   "n_wet_stops": 15,
+   "rain_onsets": [
+    "2025-03-16T04:21:30",
+    "2025-03-16T04:24:30",
+    "2025-03-16T04:45:31",
+    "2025-03-16T04:48:31",
+    "2025-03-16T05:04:31",
+    "2025-03-16T05:37:31"
+   ],
+   "rain_at_T0": false,
+   "first_inter": "2025-03-16T05:35:26",
+   "third_inter": "2025-03-16T05:35:33",
+   "weather": true,
+   "no_pit": false,
+   "gamble_only": false,
+   "lead_rain_first_s": null,
+   "lead_rain_last_s": null,
+   "rain_flag_after_s": 124.8180000782013,
+   "already_raining": false,
+   "lead_temp_s": null,
+   "lead_rc_grip_s": null,
+   "events_near": [
+    [
+     "SC",
+     339
+    ]
+   ]
+  },
+  {
+   "id": "2025_Miami_10033",
+   "wet_share": 0.0,
+   "wetstart": false,
+   "n_wet_stops": 0,
+   "rain_onsets": [
+    "2025-05-04T20:49:45",
+    "2025-05-04T20:54:45"
+   ],
+   "rain_at_T0": false,
+   "first_inter": null,
+   "third_inter": null,
+   "weather": true,
+   "no_pit": false,
+   "gamble_only": false
+  },
+  {
+   "id": "2025_Silverstone_9947",
+   "wet_share": 0.5818181818181818,
+   "wetstart": true,
+   "n_wet_stops": 6,
+   "rain_onsets": [
+    "2025-07-06T14:24:00"
+   ],
+   "rain_at_T0": false,
+   "first_inter": "2025-07-06T14:21:55",
+   "third_inter": "2025-07-06T14:23:31",
+   "weather": true,
+   "no_pit": false,
+   "gamble_only": false,
+   "lead_rain_first_s": null,
+   "lead_rain_last_s": null,
+   "rain_flag_after_s": 125.10500001907349,
+   "already_raining": false,
+   "lead_temp_s": 1075.0069999694824,
+   "lead_rc_grip_s": 1486.4660000801086,
+   "events_near": [
+    [
+     "VSC",
+     -496
+    ],
+    [
+     "SC",
+     439
+    ]
+   ]
+  },
+  {
+   "id": "2025_Spa-Francorchamps_9939",
+   "wet_share": 0.3333333333333333,
+   "wetstart": true,
+   "n_wet_stops": 0,
+   "rain_onsets": [],
+   "rain_at_T0": false,
+   "first_inter": null,
+   "third_inter": null,
+   "weather": true,
+   "no_pit": false,
+   "gamble_only": false
+  },
+  {
+   "id": "2026_CAN",
+   "wet_share": 0.125,
+   "wetstart": false,
+   "n_wet_stops": 0,
+   "rain_onsets": [],
+   "rain_at_T0": false,
+   "first_inter": null,
+   "third_inter": null,
+   "weather": true,
+   "no_pit": false,
+   "gamble_only": false,
+   "market": []
+  },
+  {
+   "id": "2026_DUT",
+   "wet_share": 0.0,
+   "wetstart": false,
+   "n_wet_stops": 0,
+   "rain_onsets": [
+    "2026-08-23T13:19:04",
+    "2026-08-23T13:34:04",
+    "2026-08-23T13:37:04",
+    "2026-08-23T13:42:04",
+    "2026-08-23T13:58:04",
+    "2026-08-23T14:04:04",
+    "2026-08-23T14:07:04",
+    "2026-08-23T14:12:04",
+    "2026-08-23T14:19:04",
+    "2026-08-23T14:40:04"
+   ],
+   "rain_at_T0": false,
+   "first_inter": null,
+   "third_inter": null,
+   "weather": true,
+   "no_pit": false,
+   "gamble_only": false,
+   "market": [
+    {
+     "anchor": "rain",
+     "t": "2026-08-23T13:19:04",
+     "fav": "ANT",
+     "path": {
+      "-600": {
+       "ANT": 0.36,
+       "NOR": 0.405,
+       "RUS": 0.15,
+       "LEC": 0.06,
+       "HAM": 0.045
+      },
+      "-300": {
+       "ANT": 0.365,
+       "NOR": 0.365,
+       "RUS": 0.165,
+       "LEC": 0.07,
+       "HAM": 0.035
+      },
+      "-60": {
+       "ANT": 0.385,
+       "NOR": 0.37,
+       "RUS": 0.15,
+       "LEC": 0.07,
+       "HAM": 0.04
+      },
+      "0": {
+       "ANT": 0.385,
+       "NOR": 0.37,
+       "RUS": 0.145,
+       "LEC": 0.07,
+       "HAM": 0.04
+      },
+      "60": {
+       "ANT": 0.385,
+       "NOR": 0.37,
+       "RUS": 0.15,
+       "LEC": 0.065,
+       "HAM": 0.04
+      },
+      "120": {
+       "ANT": 0.385,
+       "NOR": 0.37,
+       "RUS": 0.145,
+       "LEC": 0.065,
+       "HAM": 0.04
+      },
+      "300": {
+       "ANT": 0.385,
+       "NOR": 0.37,
+       "RUS": 0.15,
+       "LEC": 0.065,
+       "HAM": 0.04
+      },
+      "600": {
+       "ANT": 0.39,
+       "NOR": 0.37,
+       "RUS": 0.15,
+       "LEC": 0.065,
+       "HAM": 0.035
+      }
+     },
+     "max_abs_move": {
+      "60": 0.005,
+      "300": 0.005,
+      "600": 0.005
+     },
+     "pre_move": {
+      "60": 0.005,
+      "300": 0.02,
+      "600": 0.035
+     }
+    },
+    {
+     "anchor": "rain",
+     "t": "2026-08-23T13:34:04",
+     "fav": "ANT",
+     "path": {
+      "-600": {
+       "ANT": 0.385,
+       "NOR": 0.37,
+       "RUS": 0.15,
+       "LEC": 0.065,
+       "HAM": 0.04
+      },
+      "-300": {
+       "ANT": 0.39,
+       "NOR": 0.37,
+       "RUS": 0.15,
+       "LEC": 0.065,
+       "HAM": 0.035
+      },
+      "-60": {
+       "ANT": 0.4,
+       "NOR": 0.345,
+       "RUS": 0.145,
+       "LEC": 0.065,
+       "HAM": 0.04
+      },
+      "0": {
+       "ANT": 0.4,
+       "NOR": 0.355,
+       "RUS": 0.15,
+       "LEC": 0.065,
+       "HAM": 0.04
+      },
+      "60": {
+       "ANT": 0.4,
+       "NOR": 0.365,
+       "RUS": 0.145,
+       "LEC": 0.065,
+       "HAM": 0.04
+      },
+      "120": {
+       "ANT": 0.4,
+       "NOR": 0.39,
+       "RUS": 0.15,
+       "LEC": 0.05,
+       "HAM": 0.04
+      },
+      "300": {
+       "ANT": 0.41,
+       "NOR": 0.38,
+       "RUS": 0.125,
+       "LEC": 0.025,
+       "HAM": 0.035
+      },
+      "600": {
+       "ANT": 0.715,
+       "NOR": 0.19,
+       "RUS": 0.06,
+       "LEC": 0.055,
+       "HAM": 0.045
+      }
+     },
+     "max_abs_move": {
+      "60": 0.01,
+      "300": 0.04,
+      "600": 0.315
+     },
+     "pre_move": {
+      "60": 0.01,
+      "300": 0.015,
+      "600": 0.015
+     }
+    },
+    {
+     "anchor": "rain",
+     "t": "2026-08-23T13:37:04",
+     "fav": "NOR",
+     "path": {
+      "-600": {
+       "NOR": 0.375,
+       "ANT": 0.39,
+       "RUS": 0.15,
+       "HAM": 0.04,
+       "PIA": 0.025
+      },
+      "-300": {
+       "NOR": 0.325,
+       "ANT": 0.39,
+       "RUS": 0.145,
+       "HAM": 0.04,
+       "PIA": 0.025
+      },
+      "-60": {
+       "NOR": 0.39,
+       "ANT": 0.4,
+       "RUS": 0.15,
+       "HAM": 0.04,
+       "PIA": 0.025
+      },
+      "0": {
+       "NOR": 0.42,
+       "ANT": 0.39,
+       "RUS": 0.155,
+       "HAM": 0.04,
+       "PIA": 0.03
+      },
+      "60": {
+       "NOR": 0.39,
+       "ANT": 0.425,
+       "RUS": 0.155,
+       "HAM": 0.04,
+       "PIA": 0.03
+      },
+      "120": {
+       "NOR": 0.38,
+       "ANT": 0.41,
+       "RUS": 0.125,
+       "HAM": 0.035,
+       "PIA": 0.03
+      },
+      "300": {
+       "NOR": 0.125,
+       "ANT": 0.705,
+       "RUS": 0.035,
+       "HAM": 0.065,
+       "PIA": 0.075
+      },
+      "600": {
+       "NOR": 0.195,
+       "ANT": 0.715,
+       "RUS": 0.025,
+       "HAM": 0.035,
+       "PIA": 0.035
+      }
+     },
+     "max_abs_move": {
+      "60": 0.035,
+      "300": 0.315,
+      "600": 0.325
+     },
+     "pre_move": {
+      "60": 0.03,
+      "300": 0.095,
+      "600": 0.045
+     }
+    },
+    {
+     "anchor": "rain",
+     "t": "2026-08-23T13:42:04",
+     "fav": "ANT",
+     "path": {
+      "-600": {
+       "ANT": 0.39,
+       "NOR": 0.325,
+       "LEC": 0.065,
+       "HAM": 0.04,
+       "PIA": 0.025
+      },
+      "-300": {
+       "ANT": 0.39,
+       "NOR": 0.42,
+       "LEC": 0.025,
+       "HAM": 0.04,
+       "PIA": 0.03
+      },
+      "-60": {
+       "ANT": 0.61,
+       "NOR": 0.165,
+       "LEC": 0.06,
+       "HAM": 0.06,
+       "PIA": 0.035
+      },
+      "0": {
+       "ANT": 0.705,
+       "NOR": 0.125,
+       "LEC": 0.07,
+       "HAM": 0.065,
+       "PIA": 0.075
+      },
+      "60": {
+       "ANT": 0.69,
+       "NOR": 0.17,
+       "LEC": 0.055,
+       "HAM": 0.045,
+       "PIA": 0.065
+      },
+      "120": {
+       "ANT": 0.715,
+       "NOR": 0.19,
+       "LEC": 0.055,
+       "HAM": 0.045,
+       "PIA": 0.065
+      },
+      "300": {
+       "ANT": 0.715,
+       "NOR": 0.195,
+       "LEC": 0.04,
+       "HAM": 0.035,
+       "PIA": 0.035
+      },
+      "600": {
+       "ANT": 0.795,
+       "NOR": 0.155,
+       "LEC": 0.015,
+       "HAM": 0.01,
+       "PIA": 0.065
+      }
+     },
+     "max_abs_move": {
+      "60": 0.045,
+      "300": 0.07,
+      "600": 0.09
+     },
+     "pre_move": {
+      "60": 0.095,
+      "300": 0.315,
+      "600": 0.315
+     }
+    },
+    {
+     "anchor": "rain",
+     "t": "2026-08-23T13:58:04",
+     "fav": "ANT",
+     "path": {
+      "-600": {
+       "ANT": 0.74,
+       "NOR": 0.19,
+       "PIA": 0.03,
+       "LEC": 0.04,
+       "RUS": 0.025
+      },
+      "-300": {
+       "ANT": 0.82,
+       "NOR": 0.14,
+       "PIA": 0.06,
+       "LEC": 0.01,
+       "RUS": 0.025
+      },
+      "-60": {
+       "ANT": 0.81,
+       "NOR": 0.11,
+       "PIA": 0.06,
+       "LEC": 0.015,
+       "RUS": 0.015
+      },
+      "0": {
+       "ANT": 0.825,
+       "NOR": 0.11,
+       "PIA": 0.06,
+       "LEC": 0.015,
+       "RUS": 0.015
+      },
+      "60": {
+       "ANT": 0.83,
+       "NOR": 0.095,
+       "PIA": 0.015,
+       "LEC": 0.015,
+       "RUS": 0.015
+      },
+      "120": {
+       "ANT": 0.825,
+       "NOR": 0.1,
+       "PIA": 0.015,
+       "LEC": 0.015,
+       "RUS": 0.015
+      },
+      "300": {
+       "ANT": 0.835,
+       "NOR": 0.14,
+       "PIA": 0.015,
+       "LEC": 0.025,
+       "RUS": 0.025
+      },
+      "600": {
+       "ANT": 0.84,
+       "NOR": 0.12,
+       "PIA": 0.015,
+       "LEC": 0.01,
+       "RUS": 0.03
+      }
+     },
+     "max_abs_move": {
+      "60": 0.045,
+      "300": 0.045,
+      "600": 0.045
+     },
+     "pre_move": {
+      "60": 0.015,
+      "300": 0.03,
+      "600": 0.085
+     }
+    },
+    {
+     "anchor": "rain",
+     "t": "2026-08-23T14:04:04",
+     "fav": "ANT",
+     "path": {
+      "-600": {
+       "ANT": 0.825,
+       "NOR": 0.15,
+       "LEC": 0.01,
+       "RUS": 0.025,
+       "HAM": 0.01
+      },
+      "-300": {
+       "ANT": 0.83,
+       "NOR": 0.095,
+       "LEC": 0.015,
+       "RUS": 0.015,
+       "HAM": 0.015
+      },
+      "-60": {
+       "ANT": 0.835,
+       "NOR": 0.14,
+       "LEC": 0.025,
+       "RUS": 0.025,
+       "HAM": 0.015
+      },
+      "0": {
+       "ANT": 0.815,
+       "NOR": 0.145,
+       "LEC": 0.025,
+       "RUS": 0.025,
+       "HAM": 0.015
+      },
+      "60": {
+       "ANT": 0.82,
+       "NOR": 0.14,
+       "LEC": 0.025,
+       "RUS": 0.03,
+       "HAM": 0.015
+      },
+      "120": {
+       "ANT": 0.855,
+       "NOR": 0.145,
+       "LEC": 0.025,
+       "RUS": 0.03,
+       "HAM": 0.015
+      },
+      "300": {
+       "ANT": 0.83,
+       "NOR": 0.135,
+       "LEC": 0.01,
+       "RUS": 0.03,
+       "HAM": 0.015
+      },
+      "600": {
+       "ANT": 0.72,
+       "NOR": 0.275,
+       "LEC": 0.01,
+       "RUS": 0.03,
+       "HAM": 0.015
+      }
+     },
+     "max_abs_move": {
+      "60": 0.005,
+      "300": 0.015,
+      "600": 0.13
+     },
+     "pre_move": {
+      "60": 0.02,
+      "300": 0.05,
+      "600": 0.015
+     }
+    },
+    {
+     "anchor": "rain",
+     "t": "2026-08-23T14:07:04",
+     "fav": "ANT",
+     "path": {
+      "-600": {
+       "ANT": 0.81,
+       "NOR": 0.11,
+       "RUS": 0.015,
+       "HAM": 0.01,
+       "PIA": 0.06
+      },
+      "-300": {
+       "ANT": 0.83,
+       "NOR": 0.135,
+       "RUS": 0.025,
+       "HAM": 0.015,
+       "PIA": 0.015
+      },
+      "-60": {
+       "ANT": 0.855,
+       "NOR": 0.145,
+       "RUS": 0.03,
+       "HAM": 0.015,
+       "PIA": 0.015
+      },
+      "0": {
+       "ANT": 0.845,
+       "NOR": 0.14,
+       "RUS": 0.03,
+       "HAM": 0.015,
+       "PIA": 0.015
+      },
+      "60": {
+       "ANT": 0.84,
+       "NOR": 0.12,
+       "RUS": 0.03,
+       "HAM": 0.015,
+       "PIA": 0.015
+      },
+      "120": {
+       "ANT": 0.83,
+       "NOR": 0.135,
+       "RUS": 0.03,
+       "HAM": 0.015,
+       "PIA": 0.015
+      },
+      "300": {
+       "ANT": 0.76,
+       "NOR": 0.265,
+       "RUS": 0.035,
+       "HAM": 0.015,
+       "PIA": 0.015
+      },
+      "600": {
+       "ANT": 0.7,
+       "NOR": 0.28,
+       "RUS": 0.03,
+       "HAM": 0.015,
+       "PIA": 0.015
+      }
+     },
+     "max_abs_move": {
+      "60": 0.02,
+      "300": 0.125,
+      "600": 0.145
+     },
+     "pre_move": {
+      "60": 0.01,
+      "300": 0.015,
+      "600": 0.045
+     }
+    },
+    {
+     "anchor": "rain",
+     "t": "2026-08-23T14:12:04",
+     "fav": "ANT",
+     "path": {
+      "-600": {
+       "ANT": 0.83,
+       "NOR": 0.135,
+       "RUS": 0.025,
+       "HAM": 0.015,
+       "PIA": 0.015
+      },
+      "-300": {
+       "ANT": 0.845,
+       "NOR": 0.14,
+       "RUS": 0.03,
+       "HAM": 0.015,
+       "PIA": 0.015
+      },
+      "-60": {
+       "ANT": 0.745,
+       "NOR": 0.245,
+       "RUS": 0.03,
+       "HAM": 0.015,
+       "PIA": 0.015
+      },
+      "0": {
+       "ANT": 0.76,
+       "NOR": 0.265,
+       "RUS": 0.035,
+       "HAM": 0.015,
+       "PIA": 0.015
+      },
+      "60": {
+       "ANT": 0.77,
+       "NOR": 0.26,
+       "RUS": 0.03,
+       "HAM": 0.015,
+       "PIA": 0.015
+      },
+      "120": {
+       "ANT": 0.72,
+       "NOR": 0.275,
+       "RUS": 0.03,
+       "HAM": 0.015,
+       "PIA": 0.015
+      },
+      "300": {
+       "ANT": 0.7,
+       "NOR": 0.28,
+       "RUS": 0.03,
+       "HAM": 0.015,
+       "PIA": 0.015
+      },
+      "600": {
+       "ANT": 0.815,
+       "NOR": 0.155,
+       "RUS": 0.02,
+       "HAM": 0.02,
+       "PIA": 0.01
+      }
+     },
+     "max_abs_move": {
+      "60": 0.01,
+      "300": 0.06,
+      "600": 0.11
+     },
+     "pre_move": {
+      "60": 0.02,
+      "300": 0.125,
+      "600": 0.13
+     }
+    },
+    {
+     "anchor": "rain",
+     "t": "2026-08-23T14:19:04",
+     "fav": "ANT",
+     "path": {
+      "-600": {
+       "ANT": 0.83,
+       "NOR": 0.135,
+       "RUS": 0.03,
+       "LEC": 0.01,
+       "HAM": 0.015
+      },
+      "-300": {
+       "ANT": 0.72,
+       "NOR": 0.275,
+       "RUS": 0.03,
+       "LEC": 0.01,
+       "HAM": 0.015
+      },
+      "-60": {
+       "ANT": 0.705,
+       "NOR": 0.285,
+       "RUS": 0.025,
+       "LEC": 0.01,
+       "HAM": 0.015
+      },
+      "0": {
+       "ANT": 0.765,
+       "NOR": 0.2,
+       "RUS": 0.025,
+       "LEC": 0.02,
+       "HAM": 0.015
+      },
+      "60": {
+       "ANT": 0.765,
+       "NOR": 0.2,
+       "RUS": 0.025,
+       "LEC": 0.035,
+       "HAM": 0.015
+      },
+      "120": {
+       "ANT": 0.795,
+       "NOR": 0.195,
+       "RUS": 0.025,
+       "LEC": 0.035,
+       "HAM": 0.015
+      },
+      "300": {
+       "ANT": 0.685,
+       "NOR": 0.24,
+       "RUS": 0.02,
+       "LEC": 0.025,
+       "HAM": 0.025
+      },
+      "600": {
+       "ANT": 0.695,
+       "NOR": 0.26,
+       "RUS": 0.025,
+       "LEC": 0.02,
+       "HAM": 0.02
+      }
+     },
+     "max_abs_move": {
+      "60": 0.015,
+      "300": 0.08,
+      "600": 0.07
+     },
+     "pre_move": {
+      "60": 0.085,
+      "300": 0.075,
+      "600": 0.065
+     }
+    },
+    {
+     "anchor": "rain",
+     "t": "2026-08-23T14:40:04",
+     "fav": "NOR",
+     "path": {
+      "-600": {
+       "NOR": 0.28,
+       "ANT": 0.69,
+       "HAM": 0.02,
+       "LEC": 0.02,
+       "RUS": 0.02
+      },
+      "-300": {
+       "NOR": 0.48,
+       "ANT": 0.5,
+       "HAM": 0.045,
+       "LEC": 0.02,
+       "RUS": 0.015
+      },
+      "-60": {
+       "NOR": 0.59,
+       "ANT": 0.38,
+       "HAM": 0.035,
+       "LEC": 0.015,
+       "RUS": 0.015
+      },
+      "0": {
+       "NOR": 0.68,
+       "ANT": 0.27,
+       "HAM": 0.035,
+       "LEC": 0.015,
+       "RUS": 0.015
+      },
+      "60": {
+       "NOR": 0.725,
+       "ANT": 0.245,
+       "HAM": 0.06,
+       "LEC": 0.015,
+       "RUS": 0.01
+      },
+      "120": {
+       "NOR": 0.815,
+       "ANT": 0.175,
+       "HAM": 0.04,
+       "LEC": 0.015,
+       "RUS": 0.01
+      },
+      "300": {
+       "NOR": 0.925,
+       "ANT": 0.05,
+       "HAM": 0.02,
+       "LEC": 0.015,
+       "RUS": 0.01
+      },
+      "600": {
+       "NOR": 0.68,
+       "ANT": 0.255,
+       "HAM": 0.055,
+       "LEC": 0.01,
+       "RUS": 0.015
+      }
+     },
+     "max_abs_move": {
+      "60": 0.045,
+      "300": 0.245,
+      "600": 0.02
+     },
+     "pre_move": {
+      "60": 0.11,
+      "300": 0.23,
+      "600": 0.42
+     }
+    }
+   ]
+  },
+  {
+   "id": "2026_BAH",
+   "wet_share": 0.16494845360824742,
+   "wetstart": false,
+   "n_wet_stops": 6,
+   "rain_onsets": [],
+   "rain_at_T0": false,
+   "first_inter": "2026-10-04T08:35:39",
+   "third_inter": "2026-10-04T08:35:58",
+   "weather": true,
+   "no_pit": false,
+   "gamble_only": false,
+   "lead_rain_first_s": null,
+   "lead_rain_last_s": null,
+   "rain_flag_after_s": null,
+   "already_raining": false,
+   "lead_temp_s": null,
+   "lead_rc_grip_s": null,
+   "events_near": [],
+   "market": [
+    {
+     "anchor": "first_inter",
+     "t": "2026-10-04T08:35:39",
+     "fav": "VER",
+     "path": {
+      "-600": {
+       "VER": 0.59,
+       "ANT": 0.23,
+       "HAM": 0.13,
+       "NOR": 0.035,
+       "LEC": 0.035
+      },
+      "-300": {
+       "VER": 0.595,
+       "ANT": 0.235,
+       "HAM": 0.13,
+       "NOR": 0.035,
+       "LEC": 0.035
+      },
+      "-60": {
+       "VER": 0.485,
+       "ANT": 0.225,
+       "HAM": 0.235,
+       "NOR": 0.045,
+       "LEC": 0.035
+      },
+      "0": {
+       "VER": 0.515,
+       "ANT": 0.225,
+       "HAM": 0.16,
+       "NOR": 0.045,
+       "LEC": 0.04
+      },
+      "60": {
+       "VER": 0.52,
+       "ANT": 0.265,
+       "HAM": 0.14,
+       "NOR": 0.045,
+       "LEC": 0.04
+      },
+      "120": {
+       "VER": 0.58,
+       "ANT": 0.265,
+       "HAM": 0.125,
+       "NOR": 0.05,
+       "LEC": 0.045
+      },
+      "300": {
+       "VER": 0.275,
+       "ANT": 0.51,
+       "HAM": 0.09,
+       "NOR": 0.055,
+       "LEC": 0.035
+      },
+      "600": {
+       "VER": 0.425,
+       "ANT": 0.495,
+       "HAM": 0.015,
+       "NOR": 0.025,
+       "LEC": 0.01
+      }
+     },
+     "max_abs_move": {
+      "60": 0.04,
+      "300": 0.285,
+      "600": 0.27
+     },
+     "pre_move": {
+      "60": 0.075,
+      "300": 0.08,
+      "600": 0.075
+     }
+    }
+   ]
+  },
+  {
+   "id": "2026_BRAZ",
+   "wet_share": 0.525,
+   "wetstart": true,
+   "n_wet_stops": 20,
+   "rain_onsets": [
+    "2026-11-08T18:26:33"
+   ],
+   "rain_at_T0": false,
+   "first_inter": "2026-11-08T18:24:06",
+   "third_inter": "2026-11-08T18:24:36",
+   "weather": true,
+   "no_pit": false,
+   "gamble_only": false,
+   "lead_rain_first_s": null,
+   "lead_rain_last_s": null,
+   "rain_flag_after_s": 146.4009997844696,
+   "already_raining": false,
+   "lead_temp_s": 1173.7270002365112,
+   "lead_rc_grip_s": null,
+   "events_near": [],
+   "market": [
+    {
+     "anchor": "rain",
+     "t": "2026-11-08T18:26:33",
+     "fav": "NOR",
+     "path": {
+      "-600": {
+       "NOR": 0.835,
+       "VER": 0.125,
+       "ANT": 0.015,
+       "RUS": 0.01,
+       "ALB": 0.01
+      },
+      "-300": {
+       "NOR": 0.805,
+       "VER": 0.13,
+       "ANT": 0.055,
+       "RUS": 0.01,
+       "ALB": 0.01
+      },
+      "-60": {
+       "NOR": 0.75,
+       "VER": 0.155,
+       "ANT": 0.045,
+       "RUS": 0.01,
+       "ALB": 0.01
+      },
+      "0": {
+       "NOR": 0.81,
+       "VER": 0.11,
+       "ANT": 0.05,
+       "RUS": 0.02,
+       "ALB": 0.01
+      },
+      "60": {
+       "NOR": 0.82,
+       "VER": 0.125,
+       "ANT": 0.025,
+       "RUS": 0.02,
+       "ALB": 0.01
+      },
+      "120": {
+       "NOR": 0.865,
+       "VER": 0.115,
+       "ANT": 0.015,
+       "RUS": 0.02,
+       "ALB": 0.01
+      },
+      "300": {
+       "NOR": 0.945,
+       "VER": 0.075,
+       "ANT": 0.01,
+       "RUS": 0.015,
+       "ALB": 0.01
+      },
+      "600": {
+       "NOR": 0.985,
+       "VER": 0.01,
+       "ANT": 0.01,
+       "RUS": 0.01,
+       "ALB": 0.01
+      }
+     },
+     "max_abs_move": {
+      "60": 0.025,
+      "300": 0.135,
+      "600": 0.175
+     },
+     "pre_move": {
+      "60": 0.06,
+      "300": 0.02,
+      "600": 0.035
+     }
+    },
+    {
+     "anchor": "first_inter",
+     "t": "2026-11-08T18:24:06",
+     "fav": "NOR",
+     "path": {
+      "-600": {
+       "NOR": 0.8,
+       "VER": 0.115,
+       "ANT": 0.055,
+       "HAD": 0.02,
+       "ALB": 0.01
+      },
+      "-300": {
+       "NOR": 0.795,
+       "VER": 0.165,
+       "ANT": 0.015,
+       "HAD": 0.015,
+       "ALB": 0.01
+      },
+      "-60": {
+       "NOR": 0.745,
+       "VER": 0.165,
+       "ANT": 0.06,
+       "HAD": 0.015,
+       "ALB": 0.01
+      },
+      "0": {
+       "NOR": 0.725,
+       "VER": 0.175,
+       "ANT": 0.055,
+       "HAD": 0.015,
+       "ALB": 0.01
+      },
+      "60": {
+       "NOR": 0.8,
+       "VER": 0.155,
+       "ANT": 0.05,
+       "HAD": 0.015,
+       "ALB": 0.01
+      },
+      "120": {
+       "NOR": 0.79,
+       "VER": 0.125,
+       "ANT": 0.06,
+       "HAD": 0.01,
+       "ALB": 0.01
+      },
+      "300": {
+       "NOR": 0.915,
+       "VER": 0.095,
+       "ANT": 0.015,
+       "HAD": 0.01,
+       "ALB": 0.01
+      },
+      "600": {
+       "NOR": 0.96,
+       "VER": 0.035,
+       "ANT": 0.01,
+       "HAD": 0.01,
+       "ALB": 0.01
+      }
+     },
+     "max_abs_move": {
+      "60": 0.075,
+      "300": 0.19,
+      "600": 0.235
+     },
+     "pre_move": {
+      "60": 0.02,
+      "300": 0.07,
+      "600": 0.075
+     }
+    }
+   ]
+  }
+ ],
+ "fa": {
+  "dry_race_hours": 127.62488666666879,
+  "rain_onsets_in_dry_races": 15,
+  "temp_drops_in_dry_races": 91,
+  "rain_fa_per_hour": 0.11753193590821406,
+  "temp_fa_per_hour": 0.7130270778431653,
+  "rain_onsets": 38,
+  "rain_precision_15min": 0.18421052631578946,
+  "temp_drops": 107,
+  "temp_precision_15min": 0.04672897196261682,
+  "races_with_weather": 92
+ },
+ "summary": {
+  "rain_races": 16,
+  "dry_to_wet_first_inter": 7,
+  "with_rain_lead": 1,
+  "lead_first_onset_med_iqr": [
+   169.0,
+   169.0,
+   169.0
+  ],
+  "lead_last_onset_med_iqr": [
+   169.0,
+   169.0,
+   169.0
+  ],
+  "rain_flag_after_stop": 5,
+  "already_raining": 0,
+  "with_temp_lead": 3,
+  "temp_lead_med_iqr": [
+   1174.0,
+   1124.0,
+   1362.0
+  ],
+  "with_rc_grip": 3,
+  "rc_lead_med_iqr": [
+   1178.0,
+   633.0,
+   1332.0
+  ]
+ }
+}

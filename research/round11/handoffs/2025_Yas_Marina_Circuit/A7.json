@@ -1,0 +1,37 @@
+{
+ "run_id": "R11-2025_Yas_Marina_Circuit-A7",
+ "event_id": "2025_Yas_Marina_Circuit",
+ "agent": "A7 Manager",
+ "mode": "REPLAY_FROM_CACHE",
+ "forecast_cutoff_utc": "2025-12-06T16:00:00+00:00",
+ "analysis_run_utc": "2026-12-04T01:05:57+00:00",
+ "sources": [],
+ "target_post_race_data_used_for_pre_race": false,
+ "status": "READY",
+ "release": true,
+ "prerace_orders": [],
+ "inrace_rule_params": {
+  "delta": 0.03,
+  "fmin": 0.0,
+  "side": "BOTH"
+ },
+ "inrace_orders": [
+  {
+   "lap": 1,
+   "side": "YES",
+   "leader_price": 0.758,
+   "model": 0.922,
+   "fill": 0.78,
+   "result_pnl_usd": 2.63
+  },
+  {
+   "lap": 24,
+   "side": "NO",
+   "leader_price": 0.201,
+   "model": 0.108,
+   "fill": 0.79,
+   "result_pnl_usd": 2.47
+  }
+ ],
+ "winner": "VER"
+}

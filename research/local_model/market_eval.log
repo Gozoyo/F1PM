@@ -1,0 +1,120 @@
+             grid    type       subset    n  races  LL_model  Br_model  LL_market  Br_market  LL_pool  Br_pool  d_model  d_model_se  d_pool  d_pool_se
+0      qualifying  winner   all quotes  283     13    0.0807    0.0228     0.0867     0.0252   0.0804   0.0229  -0.0059      0.0066 -0.0063     0.0032
+1      qualifying  winner  spread<=10c  283     13    0.0807    0.0228     0.0867     0.0252   0.0804   0.0229  -0.0059      0.0066 -0.0063     0.0032
+2      qualifying  podium   all quotes  283     13    0.2012    0.0635     0.1921     0.0584   0.1853   0.0577   0.0096      0.0123 -0.0065     0.0062
+3      qualifying  podium  spread<=10c  245     13    0.1897    0.0588     0.1844     0.0570   0.1787   0.0555   0.0060      0.0105 -0.0053     0.0051
+4      qualifying    top5   all quotes  280     13    0.2970    0.0900     0.3145     0.0971   0.2725   0.0858  -0.0152      0.0302 -0.0406     0.0186
+5      qualifying    top5  spread<=10c  146     13    0.2414    0.0731     0.2247     0.0679   0.2214   0.0689   0.0307      0.0292  0.0034     0.0144
+6      qualifying   top10   all quotes  283     13    0.5286    0.1439     0.4761     0.1512   0.4596   0.1379   0.0518      0.0505 -0.0166     0.0270
+7      qualifying   top10  spread<=10c  170     12    0.4479    0.1265     0.4293     0.1317   0.4125   0.1240  -0.0143      0.0387 -0.0361     0.0217
+8      qualifying     h2h   all quotes   17      2    0.4124    0.1256     0.4957     0.1634   0.3942   0.1225   0.0361      0.1846 -0.0608     0.0630
+9      qualifying     h2h  spread<=10c    7      1    0.3860    0.1249     0.3754     0.1110   0.3603   0.1092   0.0106         NaN -0.0151        NaN
+10  starting_grid  winner   all quotes  283     13    0.0840    0.0225     0.0867     0.0252   0.0822   0.0228  -0.0023      0.0102 -0.0044     0.0048
+11  starting_grid  winner  spread<=10c  283     13    0.0840    0.0225     0.0867     0.0252   0.0822   0.0228  -0.0023      0.0102 -0.0044     0.0048
+12  starting_grid  podium   all quotes  283     13    0.2011    0.0624     0.1921     0.0584   0.1855   0.0577   0.0097      0.0157 -0.0062     0.0075
+13  starting_grid  podium  spread<=10c  245     13    0.1891    0.0574     0.1844     0.0570   0.1787   0.0554   0.0055      0.0118 -0.0052     0.0056
+14  starting_grid    top5   all quotes  280     13    0.3040    0.0918     0.3145     0.0971   0.2762   0.0870  -0.0074      0.0390 -0.0366     0.0227
+15  starting_grid    top5  spread<=10c  146     13    0.2630    0.0811     0.2247     0.0679   0.2325   0.0730   0.0410      0.0356  0.0091     0.0173
+16  starting_grid   top10   all quotes  283     13    0.5556    0.1469     0.4761     0.1512   0.4721   0.1398   0.0789      0.0525 -0.0042     0.0281
+17  starting_grid   top10  spread<=10c  170     12    0.4771    0.1307     0.4293     0.1317   0.4264   0.1263   0.0101      0.0414 -0.0229     0.0224
+18  starting_grid     h2h   all quotes   17      2    0.3843    0.1176     0.4957     0.1634   0.3755   0.1159   0.0191      0.2017 -0.0721     0.0744
+19  starting_grid     h2h  spread<=10c    7      1    0.3373    0.1100     0.3754     0.1110   0.3369   0.1025  -0.0381         NaN -0.0385        NaN
+              grid    type      p   thr bucket  pnl_lo95  pnl_hi95  bets  staked    pnl    ros worst_race  worst_pnl
+0       qualifying  winner   pool  0.00    all   -14.050    28.261    50  120.65   8.35  0.069        SIN      -5.72
+4       qualifying  winner   pool  0.02    all   -15.052    27.793    23   85.11   7.89  0.093        SIN      -5.54
+8       qualifying  winner   pool  0.05    all   -17.252    19.320    14   62.74   2.26  0.036        SIN      -4.98
+12      qualifying  winner  model  0.00    all   -21.733    53.304    77  171.82  16.18  0.094        SIN      -8.34
+16      qualifying  winner  model  0.02    all   -19.604    55.191    47  154.92  18.08  0.117        SIN      -8.47
+20      qualifying  winner  model  0.05    all   -16.190    54.761    26   97.30  19.70  0.202        SIN      -7.33
+24      qualifying  podium   pool  0.00    all   -36.351    39.163    74  210.91   2.09  0.010        BRI     -11.60
+28      qualifying  podium   pool  0.02    all   -37.121    39.161    57  199.72   1.28  0.006        BRI     -11.26
+32      qualifying  podium   pool  0.05    all   -42.851    36.522    36  156.21  -4.21 -0.027        BRI      -9.80
+36      qualifying  podium  model  0.00    all   -52.442    75.320    81  257.85   7.15  0.028        BRI     -12.00
+40      qualifying  podium  model  0.02    all   -51.860    76.064    72  249.09   7.91  0.032        BRI     -12.00
+44      qualifying  podium  model  0.05    all   -53.340    78.932    59  233.42   8.58  0.037        BRI     -11.89
+48      qualifying    top5   pool  0.00    all   -52.424    34.523    51  162.94  -8.94 -0.055        SIN     -12.01
+52      qualifying    top5   pool  0.02    all   -51.332    34.137    41  147.37  -8.37 -0.057        SIN     -12.10
+56      qualifying    top5   pool  0.05    all   -58.157    42.514    27  109.80  -8.80 -0.080        SIN     -12.10
+60      qualifying    top5  model  0.00    all   -69.678   140.116    70  242.66  20.34  0.084        ITA     -13.97
+64      qualifying    top5  model  0.02    all   -69.880   139.643    60  217.12  19.88  0.092        ITA     -13.97
+68      qualifying    top5  model  0.05    all   -73.351   139.700    50  193.22  18.78  0.097        ITA     -13.97
+72      qualifying   top10   pool  0.00    all   -15.771    56.840    72  245.60  18.40  0.075        ITA      -4.47
+76      qualifying   top10   pool  0.02    all   -18.221    54.912    65  240.98  16.02  0.066        ITA      -4.47
+80      qualifying   top10   pool  0.05    all   -14.162    45.202    52  205.95  14.05  0.068        MON      -3.63
+84      qualifying   top10  model  0.00    all   -41.380   142.506    74  257.17  36.83  0.143        BRI     -12.38
+88      qualifying   top10  model  0.02    all   -40.962   142.646    69  255.79  37.21  0.145        BRI     -12.38
+92      qualifying   top10  model  0.05    all   -44.091   138.925    66  250.01  33.99  0.136        BRI     -12.38
+96      qualifying     h2h   pool  0.00    all     0.000    18.130     8   29.56   7.44  0.252        SIN       3.25
+100     qualifying     h2h   pool  0.02    all     0.000    18.130     8   29.56   7.44  0.252        SIN       3.25
+104     qualifying     h2h   pool  0.05    all     0.000    18.040     5   23.59   7.41  0.314        SIN       3.22
+108     qualifying     h2h  model  0.00    all    -8.490    12.570     8   29.64   1.36  0.046        SIN      -2.83
+112     qualifying     h2h  model  0.02    all    -7.950    12.570     7   29.46   1.54  0.052        SIN      -2.65
+116     qualifying     h2h  model  0.05    all    -7.950    12.570     7   29.46   1.54  0.052        SIN      -2.65
+120  starting_grid  winner   pool  0.00    all   -18.943    29.970    46  116.83   6.17  0.053        SIN      -5.28
+124  starting_grid  winner   pool  0.02    all   -21.010    28.281    22   79.96   4.04  0.051        SIN      -5.19
+128  starting_grid  winner   pool  0.05    all   -15.083    24.870    14   60.55   5.45  0.090        SPA      -4.94
+132  starting_grid  winner  model  0.00    all   -24.000    60.681    74  170.30  17.70  0.104        SIN      -8.07
+136  starting_grid  winner  model  0.02    all   -22.390    61.967    43  146.83  19.17  0.131        SIN      -8.09
+140  starting_grid  winner  model  0.05    all   -15.110    63.521    23   93.51  23.49  0.251        SIN      -7.47
+144  starting_grid  podium   pool  0.00    all   -41.121    34.300    75  210.33  -3.33 -0.016        BRI     -11.60
+148  starting_grid  podium   pool  0.02    all   -41.672    33.480    56  195.23  -4.23 -0.022        BRI     -11.26
+152  starting_grid  podium   pool  0.05    all   -47.122    29.400    37  155.27 -11.27 -0.073        BRI      -9.80
+156  starting_grid  podium  model  0.00    all   -38.923    93.670    79  255.92  27.08  0.106        BRI     -12.00
+160  starting_grid  podium  model  0.02    all   -38.361    93.593    74  250.73  27.27  0.109        BRI     -12.00
+164  starting_grid  podium  model  0.05    all   -41.841    95.650    60  228.85  26.15  0.114        BRI     -11.89
+168  starting_grid    top5   pool  0.00    all   -84.561    19.692    46  152.94 -30.94 -0.202        ITA     -19.95
+172  starting_grid    top5   pool  0.02    all   -86.572    17.462    38  137.91 -32.91 -0.239        ITA     -19.95
+176  starting_grid    top5   pool  0.05    all   -84.281    28.688    25  102.72 -27.72 -0.270        ITA     -19.25
+180  starting_grid    top5  model  0.00    all   -86.345   130.347    72  236.67   7.33  0.031        ITA     -19.96
+184  starting_grid    top5  model  0.02    all   -87.321   131.073    57  201.87   7.13  0.035        ITA     -19.96
+188  starting_grid    top5  model  0.05    all   -87.481   131.582    45  175.59   7.41  0.042        ITA     -19.96
+192  starting_grid   top10   pool  0.00    all   -38.223    69.693    75  247.08  10.92  0.044        ITA      -9.96
+196  starting_grid   top10   pool  0.02    all   -39.392    67.522    66  238.22   8.78  0.037        ITA      -9.96
+200  starting_grid   top10   pool  0.05    all   -44.390    29.635    53  209.98  -8.98 -0.043        ITA      -9.96
+204  starting_grid   top10  model  0.00    all   -67.872   121.305    73  257.91  13.09  0.051        BRI     -12.43
+208  starting_grid   top10  model  0.02    all   -67.299   121.871    69  256.17  13.83  0.054        BRI     -12.43
+212  starting_grid   top10  model  0.05    all   -70.165   117.406    66  251.10   9.90  0.039        BRI     -12.43
+216  starting_grid     h2h   pool  0.00    all     0.000    17.010     8   29.03   6.97  0.240        SIN       3.07
+220  starting_grid     h2h   pool  0.02    all     0.000    19.020     7   28.36   7.64  0.269        SIN       3.74
+224  starting_grid     h2h   pool  0.05    all     0.000    17.460     5   22.88   7.12  0.311        SIN       3.22
+228  starting_grid     h2h  model  0.00    all     0.000    14.910     7   29.64   5.36  0.181        SIN       1.17
+232  starting_grid     h2h  model  0.02    all     0.000    14.910     7   29.64   5.36  0.181        SIN       1.17
+236  starting_grid     h2h  model  0.05    all     0.000    14.910     7   29.64   5.36  0.181        SIN       1.17
+                                 bets  staked    pnl    ros
+grid          p     thr  bucket                            
+qualifying    model 0.00 10-50c    97  339.48  37.52  0.111
+                         <10c      71   54.54  19.46  0.357
+                         >50c     142  565.12  24.88  0.044
+                    0.02 10-50c    95  338.76  35.24  0.104
+                         <10c      35   48.58  25.42  0.523
+                         >50c     125  519.04  23.96  0.046
+                    0.05 10-50c    89  332.76  38.24  0.115
+                         <10c      18   40.22  29.78  0.740
+                         >50c     101  430.43  14.57  0.034
+              pool  0.00 10-50c    80  223.58   2.42  0.011
+                         <10c      34    8.08   5.92  0.733
+                         >50c     141  538.00  19.00  0.035
+                    0.02 10-50c    71  220.89   1.11  0.005
+                         <10c       5    3.83   8.17  2.133
+                         >50c     118  478.02  14.98  0.031
+                    0.05 10-50c    53  199.91  -3.91 -0.020
+                         <10c       0    0.00   0.00    NaN
+                         >50c      81  358.38  14.62  0.041
+starting_grid model 0.00 10-50c    94  336.87  14.13  0.042
+                         <10c      65   48.72  24.28  0.498
+                         >50c     146  564.85  32.15  0.057
+                    0.02 10-50c    92  336.00  13.00  0.039
+                         <10c      32   42.66  30.34  0.711
+                         >50c     126  506.58  29.42  0.058
+                    0.05 10-50c    83  324.43  13.57  0.042
+                         <10c      15   33.94  35.06  1.033
+                         >50c     103  420.32  23.68  0.056
+              pool  0.00 10-50c    79  218.78 -27.78 -0.127
+                         <10c      30    8.44  16.56  1.962
+                         >50c     141  528.99   1.01  0.002
+                    0.02 10-50c    68  215.59 -31.59 -0.147
+                         <10c       6    5.00  18.00  3.600
+                         >50c     115  459.09  -3.09 -0.007
+                    0.05 10-50c    51  197.43 -37.43 -0.190
+                         <10c       0    0.00   0.00    NaN
+                         >50c      83  353.97   2.03  0.006

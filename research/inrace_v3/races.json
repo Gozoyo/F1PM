@@ -1,0 +1,324 @@
+{
+ "eval": [
+  "AUS",
+  "CHI",
+  "JAP",
+  "MIA",
+  "MON",
+  "BAR",
+  "AUT",
+  "BRI",
+  "BEL",
+  "HUN",
+  "DUT",
+  "ITA",
+  "SPA",
+  "AZE",
+  "SIN",
+  "MEX",
+  "LASV",
+  "QATA"
+ ],
+ "detail": {
+  "AUS": {
+   "minutes": 83,
+   "quoted": 22,
+   "drivers": 22,
+   "miss_top3": 0.0,
+   "win": "RUS",
+   "of_win": "RUS",
+   "maxlap": 57,
+   "NL": 58,
+   "over": 1.145,
+   "stat": {
+    "GREEN": 75,
+    "VSC": 8
+   },
+   "hours": 1.37
+  },
+  "CHI": {
+   "minutes": 94,
+   "quoted": 22,
+   "drivers": 22,
+   "miss_top3": 0.0,
+   "win": "ANT",
+   "of_win": "ANT",
+   "maxlap": 55,
+   "NL": 56,
+   "over": 1.109,
+   "stat": {
+    "GREEN": 87,
+    "SC": 7
+   },
+   "hours": 1.55
+  },
+  "JAP": {
+   "minutes": 88,
+   "quoted": 22,
+   "drivers": 22,
+   "miss_top3": 0.0,
+   "win": "ANT",
+   "of_win": "ANT",
+   "maxlap": 52,
+   "NL": 53,
+   "over": 1.098,
+   "stat": {
+    "GREEN": 75,
+    "SC": 13
+   },
+   "hours": 1.45
+  },
+  "MIA": {
+   "minutes": 93,
+   "quoted": 22,
+   "drivers": 22,
+   "miss_top3": 0.0,
+   "win": "ANT",
+   "of_win": "ANT",
+   "maxlap": 56,
+   "NL": 57,
+   "over": 1.092,
+   "stat": {
+    "GREEN": 80,
+    "SC": 13
+   },
+   "hours": 1.53
+  },
+  "CAN": "excluded: wet (12% INTERMEDIATE/WET stints)",
+  "MON": {
+   "minutes": 143,
+   "quoted": 22,
+   "drivers": 22,
+   "miss_top3": 0.0,
+   "win": "ANT",
+   "of_win": "ANT",
+   "maxlap": 77,
+   "NL": 78,
+   "over": 1.097,
+   "stat": {
+    "RED": 41,
+    "GREEN": 88,
+    "SC": 14
+   },
+   "hours": 2.37
+  },
+  "BAR": {
+   "minutes": 92,
+   "quoted": 22,
+   "drivers": 22,
+   "miss_top3": 0.0,
+   "win": "HAM",
+   "of_win": "HAM",
+   "maxlap": 65,
+   "NL": 66,
+   "over": 1.102,
+   "stat": {
+    "GREEN": 86,
+    "VSC": 6
+   },
+   "hours": 1.52
+  },
+  "AUT": {
+   "minutes": 86,
+   "quoted": 22,
+   "drivers": 22,
+   "miss_top3": 0.0,
+   "win": "RUS",
+   "of_win": "RUS",
+   "maxlap": 70,
+   "NL": 71,
+   "over": 1.097,
+   "stat": {
+    "GREEN": 83,
+    "VSC": 3
+   },
+   "hours": 1.42
+  },
+  "BRI": {
+   "minutes": 88,
+   "quoted": 22,
+   "drivers": 22,
+   "miss_top3": 0.0,
+   "win": "LEC",
+   "of_win": "LEC",
+   "maxlap": 51,
+   "NL": 52,
+   "over": 1.127,
+   "stat": {
+    "GREEN": 73,
+    "SC": 13,
+    "VSC": 2
+   },
+   "hours": 1.45
+  },
+  "BEL": {
+   "minutes": 85,
+   "quoted": 22,
+   "drivers": 22,
+   "miss_top3": 0.0,
+   "win": "ANT",
+   "of_win": "ANT",
+   "maxlap": 43,
+   "NL": 44,
+   "over": 1.107,
+   "stat": {
+    "GREEN": 75,
+    "SC": 8,
+    "VSC": 2
+   },
+   "hours": 1.4
+  },
+  "HUN": {
+   "minutes": 100,
+   "quoted": 22,
+   "drivers": 22,
+   "miss_top3": 0.0,
+   "win": "NOR",
+   "of_win": "NOR",
+   "maxlap": 69,
+   "NL": 70,
+   "over": 1.101,
+   "stat": {
+    "GREEN": 98,
+    "VSC": 2
+   },
+   "hours": 1.65
+  },
+  "DUT": {
+   "minutes": 125,
+   "quoted": 21,
+   "drivers": 22,
+   "miss_top3": 0.0,
+   "win": "NOR",
+   "of_win": "NOR",
+   "maxlap": 71,
+   "NL": 72,
+   "over": 1.108,
+   "stat": {
+    "RED": 35,
+    "GREEN": 85,
+    "VSC": 5
+   },
+   "hours": 2.07
+  },
+  "ITA": {
+   "minutes": 111,
+   "quoted": 21,
+   "drivers": 22,
+   "miss_top3": 0.0,
+   "win": "ANT",
+   "of_win": "ANT",
+   "maxlap": 52,
+   "NL": 53,
+   "over": 1.105,
+   "stat": {
+    "RED": 39,
+    "GREEN": 69,
+    "SC": 1,
+    "VSC": 2
+   },
+   "hours": 1.83
+  },
+  "SPA": {
+   "minutes": 94,
+   "quoted": 21,
+   "drivers": 22,
+   "miss_top3": 0.0,
+   "win": "ANT",
+   "of_win": "ANT",
+   "maxlap": 56,
+   "NL": 57,
+   "over": 1.098,
+   "stat": {
+    "GREEN": 92,
+    "VSC": 2
+   },
+   "hours": 1.55
+  },
+  "AZE": {
+   "minutes": 98,
+   "quoted": 22,
+   "drivers": 22,
+   "miss_top3": 0.0,
+   "win": "RUS",
+   "of_win": "RUS",
+   "maxlap": 50,
+   "NL": 51,
+   "over": 1.102,
+   "stat": {
+    "GREEN": 79,
+    "SC": 19
+   },
+   "hours": 1.62
+  },
+  "BAH": "excluded: wet (16% INTERMEDIATE/WET stints)",
+  "SIN": {
+   "minutes": 102,
+   "quoted": 22,
+   "drivers": 22,
+   "miss_top3": 0.0,
+   "win": "VER",
+   "of_win": "VER",
+   "maxlap": 61,
+   "NL": 62,
+   "over": 1.095,
+   "stat": {
+    "GREEN": 99,
+    "VSC": 3
+   },
+   "hours": 1.68
+  },
+  "UNIS": "HOLD-OUT",
+  "MEX": {
+   "minutes": 140,
+   "quoted": 22,
+   "drivers": 22,
+   "miss_top3": 0.0,
+   "win": "VER",
+   "of_win": "VER",
+   "maxlap": 70,
+   "NL": 71,
+   "over": 1.105,
+   "stat": {
+    "RED": 43,
+    "GREEN": 87,
+    "SC": 8,
+    "VSC": 2
+   },
+   "hours": 2.32
+  },
+  "BRAZ": "excluded: wet (52% INTERMEDIATE/WET stints)",
+  "LASV": {
+   "minutes": 88,
+   "quoted": 22,
+   "drivers": 22,
+   "miss_top3": 0.0,
+   "win": "VER",
+   "of_win": "VER",
+   "maxlap": 49,
+   "NL": 50,
+   "over": 1.102,
+   "stat": {
+    "GREEN": 72,
+    "SC": 16
+   },
+   "hours": 1.45
+  },
+  "QATA": {
+   "minutes": 84,
+   "quoted": 22,
+   "drivers": 22,
+   "miss_top3": 0.0,
+   "win": "ANT",
+   "of_win": "ANT",
+   "maxlap": 56,
+   "NL": 57,
+   "over": 1.102,
+   "stat": {
+    "GREEN": 83,
+    "VSC": 1
+   },
+   "hours": 1.38
+  }
+ }
+}

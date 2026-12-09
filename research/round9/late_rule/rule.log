@@ -1,0 +1,28 @@
+2026 selection {0: 22.56, 0.01: 20.6, 0.02: 20.6, 0.03: 24.51, 0.05: 22.53, 0.08: 18.87, 0.1: 12.9} chosen 0.03
+== K25_dry 20
+  i_next_ask    $/race +0.27 [-0.94, +1.01] weak (Holm 1.000) bets 17 wins 16 hit 0.9411764705882353 $/$1 0.032206176440248514 worst -10.00 cp [0.7131106033327793, 0.9985118256087334] be 0.9055244117647059 filled None
+  ii_ask+1c     $/race +0.18 [-1.01, +0.90] weak (Holm 1.000) bets 17 wins 16 hit 0.9411764705882353 $/$1 0.021620098902590573 worst -10.00 cp [0.7131106033327793, 0.9985118256087334] be 0.9149582352941177 filled None
+  ii_ask+2c     $/race +0.10 [-1.08, +0.80] weak (Holm 1.000) bets 17 wins 16 hit 0.9411764705882353 $/$1 0.011264796794007909 worst -10.00 cp [0.7131106033327793, 0.9985118256087334] be 0.9243780588235294 filled None
+  iii_size_cap  $/race +0.08 [-1.11, +0.81] weak (Holm 1.000) bets 15 wins 14 hit 0.9333333333333333 $/$1 0.011439313539362972 worst -10.00 cp [0.6805154334216966, 0.9983135697586473] be 0.9098435999999999 filled 0.9393753333333332
+== K_all 26
+  i_next_ask    $/race +0.41 [-0.56, +1.00] weak (Holm 1.000) bets 22 wins 21 hit 0.9545454545454546 $/$1 0.048724508746908875 worst -10.00 cp [0.7715556023323665, 0.9988498524734264] be 0.906083 filled None
+  ii_ask+1c     $/race +0.32 [-0.64, +0.90] weak (Holm 1.000) bets 22 wins 21 hit 0.9545454545454546 $/$1 0.03794438484336132 worst -10.00 cp [0.7715556023323665, 0.9988498524734264] be 0.9155160000000001 filled None
+  ii_ask+2c     $/race +0.23 [-0.71, +0.80] weak (Holm 1.000) bets 22 wins 21 hit 0.9545454545454546 $/$1 0.027399830130188027 worst -10.00 cp [0.7715556023323665, 0.9988498524734264] be 0.9249350000000001 filled None
+  iii_size_cap  $/race +0.26 [-0.69, +0.85] weak (Holm 1.000) bets 20 wins 19 hit 0.95 $/$1 0.035914023135167596 worst -10.00 cp [0.7512672372279723, 0.9987349105020502] be 0.9093782499999999 filled 0.9545315
+  bet 2025_Yas Marina Circuit VER 0.78 p 0.994 ask 0.96 fill 0.96 win 1.0 pnl 0.39
+  bet 2025_Spielberg NOR 0.83 p 0.988 ask 0.93 fill 0.85 win 1.0 pnl 1.64
+  bet 2025_Baku VER 0.76 p 0.994 ask 0.96 fill 0.96 win 1.0 pnl 0.39
+  bet 2025_Sakhir PIA 0.75 p 0.978 ask 0.93 fill 0.95 win 1.0 pnl 0.49
+  bet 2025_Montreal RUS 0.76 p 0.965 ask 0.89 fill 0.89 win 1.0 pnl 1.15
+  bet 2025_Zandvoort PIA 0.75 p 0.932 ask 0.89 fill 0.85 win 1.0 pnl 1.64
+  bet 2025_Imola VER 0.76 p 0.972 ask 0.85 fill 0.87 win 1.0 pnl 1.39
+  bet 2025_Hungaroring PIA 0.76 p 0.891 ask 0.75 fill 0.76 win 0.0 pnl -10.0
+  bet 2025_Monza VER 0.75 p 0.974 ask 0.89 fill 0.89 win 1.0 pnl 1.15
+  bet 2025_Suzuka VER 0.76 p 0.971 ask 0.84 fill 0.84 win 1.0 pnl 1.77
+  bet 2025_Monte Carlo NOR 0.76 p 0.978 ask 0.89 fill 0.85 win 1.0 pnl 1.64
+  bet 2025_Lusail VER 0.76 p 0.968 ask 0.9 fill 0.91 win 1.0 pnl 0.92
+  bet 2025_Jeddah PIA 0.76 p 0.992 ask 0.89 fill 0.9 win 1.0 pnl 1.03
+  bet 2025_Interlagos NOR 0.76 p 0.935 ask 0.78 fill 0.95 win 1.0 pnl 0.49
+  bet 2025_Catalunya PIA 0.77 p 0.99 ask 0.93 fill 0.97 win 1.0 pnl 0.29
+  bet 2025_Singapore RUS 0.76 p 0.988 ask 0.92 fill 0.93 win 1.0 pnl 0.7
+  bet 2025_Austin VER 0.79 p 0.995 ask 0.96 fill 0.96 win 1.0 pnl 0.39

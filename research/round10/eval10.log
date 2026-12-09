@@ -1,0 +1,111 @@
+== scores design A: races 20 rows 1204
+   p    ll 0.3225 [0.2184, 0.4578] brier 0.0961 [0.0533, 0.1533]
+   Pr   ll 0.4134 [0.2982, 0.5550] brier 0.1285 [0.0860, 0.1785]  -mkt +0.0908 [-0.0423, +0.1972] holm 0.635 weak
+   Pm   ll 0.3123 [0.2017, 0.4599] brier 0.0994 [0.0573, 0.1577]  -mkt -0.0102 [-0.0276, +0.0062] holm 0.701 weak
+   Pf   ll 0.3156 [0.2124, 0.4511] brier 0.0992 [0.0599, 0.1519]  -mkt -0.0069 [-0.0222, +0.0070] holm 0.701 weak
+   Pf0  ll 0.3379 [0.2482, 0.4493] brier 0.1013 [0.0663, 0.1453]  -mkt +0.0154 [-0.0147, +0.0387] holm 0.701 weak
+   Prc  ll 0.2729 [0.1595, 0.4226] brier 0.0858 [0.0423, 0.1435]  -mkt -0.0496 [-0.0711, -0.0182] holm 0.027 strong
+      0-10% {'Pr': '-0.010 [-0.172, +0.146]', 'Pm': '+0.184 [+0.085, +0.264]', 'Pf': '+0.186 [+0.080, +0.271]', 'Prc': '+0.034 [+0.003, +0.058]'}
+      10-25% {'Pr': '+0.108 [-0.017, +0.213]', 'Pm': '+0.083 [+0.035, +0.128]', 'Pf': '+0.093 [+0.048, +0.133]', 'Prc': '-0.015 [-0.038, +0.007]'}
+      25-50% {'Pr': '+0.206 [+0.042, +0.374]', 'Pm': '-0.003 [-0.042, +0.060]', 'Pf': '+0.005 [-0.031, +0.068]', 'Prc': '-0.048 [-0.081, +0.008]'}
+      50-75% {'Pr': '+0.093 [-0.068, +0.254]', 'Pm': '-0.078 [-0.094, -0.062]', 'Pf': '-0.076 [-0.090, -0.062]', 'Prc': '-0.093 [-0.114, -0.069]'}
+      75-90% {'Pr': '+0.009 [-0.149, +0.144]', 'Pm': '-0.089 [-0.113, -0.067]', 'Pf': '-0.091 [-0.122, -0.063]', 'Prc': '-0.075 [-0.112, -0.033]'}
+      90-100% {'Pr': '-0.036 [-0.179, +0.056]', 'Pm': '-0.064 [-0.094, -0.038]', 'Pf': '-0.071 [-0.113, -0.036]', 'Prc': '-0.031 [-0.083, +0.039]'}
+== scores design B: races 18 rows 1051
+   p    ll 0.3963 [0.3026, 0.5010] brier 0.1288 [0.0881, 0.1745]
+   Pr   ll 0.5517 [0.3527, 0.7881] brier 0.1763 [0.1061, 0.2578]  -mkt +0.1554 [-0.0387, +0.3777] holm 0.255 weak
+   Pm   ll 0.5455 [0.3430, 0.7831] brier 0.1719 [0.1100, 0.2404]  -mkt +0.1492 [+0.0006, +0.3133] holm 0.241 weak
+   Pf   ll 0.5442 [0.3423, 0.7805] brier 0.1717 [0.1095, 0.2403]  -mkt +0.1479 [+0.0008, +0.3096] holm 0.241 weak
+   Pf0  ll 0.4942 [0.3539, 0.6453] brier 0.1693 [0.1152, 0.2274]  -mkt +0.0979 [-0.0045, +0.2012] holm 0.241 weak
+   Prc  ll 0.4156 [0.2572, 0.6020] brier 0.1367 [0.0795, 0.2033]  -mkt +0.0193 [-0.0632, +0.1142] holm 0.685 weak
+      0-10% {'Pr': '+0.094 [-0.109, +0.310]', 'Pm': '+0.177 [-0.095, +0.472]', 'Pf': '+0.161 [-0.099, +0.444]', 'Prc': '+0.086 [-0.080, +0.274]'}
+      10-25% {'Pr': '+0.162 [-0.130, +0.455]', 'Pm': '+0.348 [+0.015, +0.714]', 'Pf': '+0.335 [+0.010, +0.692]', 'Prc': '+0.139 [-0.046, +0.356]'}
+      25-50% {'Pr': '+0.250 [-0.029, +0.536]', 'Pm': '+0.347 [+0.017, +0.713]', 'Pf': '+0.346 [+0.017, +0.713]', 'Prc': '+0.079 [-0.075, +0.260]'}
+      50-75% {'Pr': '+0.189 [-0.101, +0.578]', 'Pm': '+0.042 [-0.119, +0.229]', 'Pf': '+0.050 [-0.116, +0.241]', 'Prc': '-0.054 [-0.110, +0.013]'}
+      75-90% {'Pr': '+0.030 [-0.087, +0.211]', 'Pm': '-0.098 [-0.166, -0.010]', 'Pf': '-0.096 [-0.167, +0.001]', 'Prc': '-0.079 [-0.108, -0.044]'}
+      90-100% {'Pr': '+0.027 [-0.036, +0.109]', 'Pm': '-0.052 [-0.091, -0.023]', 'Pf': '-0.051 [-0.091, -0.021]', 'Prc': '-0.041 [-0.059, -0.026]'}
+== scores design C: races 18 rows 1051
+   p    ll 0.3963 [0.3026, 0.5010] brier 0.1288 [0.0881, 0.1745]
+   Pr   ll 0.5229 [0.3415, 0.7309] brier 0.1726 [0.1047, 0.2499]  -mkt +0.1265 [-0.0495, +0.3193] holm 0.678 weak
+   Pm   ll 0.4625 [0.3047, 0.6460] brier 0.1522 [0.0983, 0.2128]  -mkt +0.0662 [-0.0305, +0.1774] holm 0.678 weak
+   Pf   ll 0.4607 [0.3094, 0.6311] brier 0.1541 [0.0998, 0.2139]  -mkt +0.0644 [-0.0276, +0.1687] holm 0.678 weak
+   Pf0  ll 0.4541 [0.3373, 0.5797] brier 0.1546 [0.1068, 0.2059]  -mkt +0.0578 [-0.0126, +0.1323] holm 0.563 weak
+   Prc  ll 0.3924 [0.2545, 0.5537] brier 0.1314 [0.0781, 0.1933]  -mkt -0.0040 [-0.0611, +0.0615] holm 0.883 weak
+      0-10% {'Pr': '+0.059 [-0.122, +0.245]', 'Pm': '+0.074 [-0.084, +0.268]', 'Pf': '+0.073 [-0.079, +0.257]', 'Prc': '+0.030 [-0.041, +0.115]'}
+      10-25% {'Pr': '+0.115 [-0.148, +0.378]', 'Pm': '+0.169 [-0.025, +0.383]', 'Pf': '+0.140 [-0.032, +0.319]', 'Prc': '+0.064 [-0.033, +0.177]'}
+      25-50% {'Pr': '+0.215 [-0.058, +0.500]', 'Pm': '+0.223 [-0.012, +0.497]', 'Pf': '+0.220 [-0.008, +0.485]', 'Prc': '+0.057 [-0.064, +0.200]'}
+      50-75% {'Pr': '+0.156 [-0.099, +0.477]', 'Pm': '-0.015 [-0.132, +0.121]', 'Pf': '-0.008 [-0.129, +0.130]', 'Prc': '-0.053 [-0.107, +0.011]'}
+      75-90% {'Pr': '+0.027 [-0.080, +0.178]', 'Pm': '-0.096 [-0.149, -0.028]', 'Pf': '-0.090 [-0.147, -0.013]', 'Prc': '-0.084 [-0.119, -0.045]'}
+      90-100% {'Pr': '+0.030 [-0.025, +0.103]', 'Pm': '-0.049 [-0.083, -0.024]', 'Pf': '-0.045 [-0.080, -0.020]', 'Prc': '-0.046 [-0.069, -0.027]'}
+ablation A {'Pr_nostr': '+0.0368 [-0.0042, +0.0761]', 'Pr_notrack': '-0.0145 [-0.0354, +0.0096]'}
+ablation B {'Pr_nostr': '+0.0900 [-0.0261, +0.1832]', 'Pr_notrack': '-0.0131 [-0.0759, +0.0432]'}
+== heat (pooled) cells with |dis| >= .10:
+   50-75%|30-50c {'n': 36, 'races': 10, 'price': 0.391, 'win': 0.444, 'race': 0.768, 'fused': 0.663, 'dis': 0.376, 'absdis': 0.376, 'y_minus_p': 0.053, 'y_minus_race': -0.323, 'brier_gain_race': -0.122, 'brier_gain_fused': -0.028}
+   50-75%|<30c {'n': 161, 'races': 22, 'price': 0.125, 'win': 0.174, 'race': 0.468, 'fused': 0.165, 'dis': 0.343, 'absdis': 0.362, 'y_minus_p': 0.049, 'y_minus_race': -0.294, 'brier_gain_race': -0.134, 'brier_gain_fused': 0.009}
+   25-50%|<30c {'n': 148, 'races': 25, 'price': 0.129, 'win': 0.155, 'race': 0.421, 'fused': 0.149, 'dis': 0.292, 'absdis': 0.335, 'y_minus_p': 0.027, 'y_minus_race': -0.265, 'brier_gain_race': -0.18, 'brier_gain_fused': -0.024}
+   75-90%|<30c {'n': 44, 'races': 9, 'price': 0.133, 'win': 0.295, 'race': 0.438, 'fused': 0.16, 'dis': 0.305, 'absdis': 0.312, 'y_minus_p': 0.163, 'y_minus_race': -0.142, 'brier_gain_race': 0.0, 'brier_gain_fused': 0.022}
+   10-25%|<30c {'n': 65, 'races': 13, 'price': 0.208, 'win': 0.185, 'race': 0.473, 'fused': 0.279, 'dis': 0.265, 'absdis': 0.281, 'y_minus_p': -0.023, 'y_minus_race': -0.289, 'brier_gain_race': -0.147, 'brier_gain_fused': -0.054}
+   25-50%|50-70c {'n': 93, 'races': 17, 'price': 0.605, 'win': 0.72, 'race': 0.652, 'fused': 0.783, 'dis': 0.047, 'absdis': 0.247, 'y_minus_p': 0.116, 'y_minus_race': 0.069, 'brier_gain_race': 0.063, 'brier_gain_fused': -0.053}
+   25-50%|30-50c {'n': 71, 'races': 17, 'price': 0.408, 'win': 0.296, 'race': 0.564, 'fused': 0.557, 'dis': 0.156, 'absdis': 0.235, 'y_minus_p': -0.112, 'y_minus_race': -0.268, 'brier_gain_race': -0.232, 'brier_gain_fused': -0.075}
+   50-75%|50-70c {'n': 72, 'races': 16, 'price': 0.606, 'win': 0.75, 'race': 0.742, 'fused': 0.81, 'dis': 0.137, 'absdis': 0.176, 'y_minus_p': 0.144, 'y_minus_race': 0.008, 'brier_gain_race': 0.046, 'brier_gain_fused': 0.005}
+   0-10%|<30c {'n': 45, 'races': 14, 'price': 0.214, 'win': 0.356, 'race': 0.341, 'fused': 0.244, 'dis': 0.127, 'absdis': 0.172, 'y_minus_p': 0.142, 'y_minus_race': 0.014, 'brier_gain_race': 0.012, 'brier_gain_fused': -0.034}
+   0-10%|30-50c {'n': 45, 'races': 14, 'price': 0.406, 'win': 0.622, 'race': 0.502, 'fused': 0.439, 'dis': 0.096, 'absdis': 0.172, 'y_minus_p': 0.217, 'y_minus_race': 0.12, 'brier_gain_race': 0.043, 'brier_gain_fused': -0.057}
+   10-25%|30-50c {'n': 57, 'races': 12, 'price': 0.399, 'win': 0.439, 'race': 0.48, 'fused': 0.445, 'dis': 0.081, 'absdis': 0.161, 'y_minus_p': 0.04, 'y_minus_race': -0.041, 'brier_gain_race': 0.012, 'brier_gain_fused': -0.002}
+   10-25%|50-70c {'n': 87, 'races': 17, 'price': 0.597, 'win': 0.839, 'race': 0.606, 'fused': 0.617, 'dis': 0.009, 'absdis': 0.156, 'y_minus_p': 0.242, 'y_minus_race': 0.233, 'brier_gain_race': -0.033, 'brier_gain_fused': -0.062}
+   0-10%|50-70c {'n': 63, 'races': 24, 'price': 0.618, 'win': 0.794, 'race': 0.592, 'fused': 0.562, 'dis': -0.027, 'absdis': 0.143, 'y_minus_p': 0.175, 'y_minus_race': 0.202, 'brier_gain_race': -0.055, 'brier_gain_fused': -0.099}
+   0-10%|70-85c {'n': 58, 'races': 16, 'price': 0.75, 'win': 0.828, 'race': 0.69, 'fused': 0.7, 'dis': -0.06, 'absdis': 0.122, 'y_minus_p': 0.078, 'y_minus_race': 0.138, 'brier_gain_race': -0.013, 'brier_gain_fused': -0.04}
+   25-50%|70-85c {'n': 170, 'races': 25, 'price': 0.794, 'win': 0.835, 'race': 0.767, 'fused': 0.864, 'dis': -0.028, 'absdis': 0.114, 'y_minus_p': 0.041, 'y_minus_race': 0.069, 'brier_gain_race': -0.009, 'brier_gain_fused': -0.033}
+   75-90%|70-85c {'n': 73, 'races': 17, 'price': 0.797, 'win': 1.0, 'race': 0.84, 'fused': 0.955, 'dis': 0.043, 'absdis': 0.113, 'y_minus_p': 0.203, 'y_minus_race': 0.16, 'brier_gain_race': 0.001, 'brier_gain_fused': 0.04}
+   10-25%|70-85c {'n': 116, 'races': 20, 'price': 0.783, 'win': 0.793, 'race': 0.715, 'fused': 0.799, 'dis': -0.068, 'absdis': 0.113, 'y_minus_p': 0.011, 'y_minus_race': 0.078, 'brier_gain_race': 0.006, 'brier_gain_fused': -0.047}
+   50-75%|70-85c {'n': 111, 'races': 23, 'price': 0.784, 'win': 0.982, 'race': 0.801, 'fused': 0.915, 'dis': 0.018, 'absdis': 0.113, 'y_minus_p': 0.198, 'y_minus_race': 0.181, 'brier_gain_race': 0.003, 'brier_gain_fused': 0.033}
+== decision design A
+   Pf   sel {'prm': {'delta': 0.06, 'fmin': 0.25, 'side': 'BOTH', 'gate': 'agree'}, 'train_pnl': np.float64(77.96202837612499), 'train_bets': 22}
+        slip0 bets 11 wins 10 yes/no 9/2 $/race +1.27 [+0.31, +2.30] per$1 0.23027596462560887 worst -10.00 strong 0.0376
+        slip1 bets 11 wins 10 yes/no 9/2 $/race +1.18 [+0.23, +2.18] per$1 0.2140405512091221 worst -10.00 strong 0.0376
+        slip2 bets 11 wins 10 yes/no 9/2 $/race +1.09 [+0.15, +2.05] per$1 0.19826016109803615 worst -10.00 strong 0.0376
+   Prc  sel {'prm': {'delta': 0.04, 'fmin': 0.0, 'side': 'BOTH', 'gate': 'agree'}, 'train_pnl': np.float64(52.03480334483825), 'train_bets': 32}
+        slip0 bets 29 wins 19 yes/no 15/14 $/race -0.90 [-5.08, +4.16] per$1 -0.06183899022343851 worst -10.00 weak 1.0
+        slip1 bets 28 wins 18 yes/no 15/13 $/race -1.13 [-5.21, +3.74] per$1 -0.08038473723576635 worst -10.00 weak 1.0
+        slip2 bets 27 wins 17 yes/no 15/12 $/race -1.34 [-5.34, +3.37] per$1 -0.09920809085990051 worst -10.00 weak 1.0
+   Pm   sel {'prm': {'delta': 0.04, 'fmin': 0.0, 'side': 'BOTH', 'gate': 'agree'}, 'train_pnl': np.float64(65.18749671433199), 'train_bets': 40}
+        slip0 bets 28 wins 16 yes/no 12/16 $/race -1.65 [-6.15, +4.38] per$1 -0.11772960296048271 worst -10.00 weak 1.0
+        slip1 bets 28 wins 16 yes/no 12/16 $/race -1.89 [-6.23, +3.88] per$1 -0.13505063244492846 worst -10.00 weak 1.0
+        slip2 bets 27 wins 15 yes/no 12/15 $/race -2.12 [-6.33, +3.45] per$1 -0.15702477062076003 worst -10.00 weak 1.0
+   Pr   sel {'prm': {'delta': 0.08, 'fmin': 0.0, 'side': 'BOTH', 'gate': 'agree'}, 'train_pnl': np.float64(57.93592477316561), 'train_bets': 32}
+        slip0 bets 22 wins 11 yes/no 7/15 $/race -1.64 [-5.99, +4.13] per$1 -0.14889568435227724 worst -10.00 weak 1.0
+        slip1 bets 22 wins 11 yes/no 7/15 $/race -1.84 [-6.07, +3.72] per$1 -0.16770156631343697 worst -10.00 weak 1.0
+        slip2 bets 22 wins 11 yes/no 7/15 $/race -2.04 [-6.14, +3.30] per$1 -0.18537813850582902 worst -10.00 weak 1.0
+== decision design B
+   Pf   sel {'prm': {'delta': 0.04, 'fmin': 0.0, 'side': 'BOTH', 'gate': 'none'}, 'train_pnl': np.float64(97.46460888315133), 'train_bets': 32}
+        slip0 bets 45 wins 20 yes/no 43/2 $/race -5.30 [-10.60, +1.44] per$1 -0.21209685186150276 worst -10.00 weak 0.4
+        slip1 bets 45 wins 20 yes/no 43/2 $/race -5.76 [-10.88, +0.59] per$1 -0.23039944018271624 worst -10.00 weak 0.4
+        slip2 bets 45 wins 20 yes/no 43/2 $/race -6.19 [-11.14, -0.13] per$1 -0.2474668354868838 worst -10.00 weak 0.4
+   Prc  sel {'prm': {'delta': 0.08, 'fmin': 0.0, 'side': 'BOTH', 'gate': 'none'}, 'train_pnl': np.float64(69.84485909809436), 'train_bets': 28}
+        slip0 bets 36 wins 26 yes/no 27/9 $/race -0.31 [-3.02, +2.34] per$1 -0.015647839344102885 worst -10.00 weak 0.8124
+        slip1 bets 36 wins 26 yes/no 27/9 $/race -0.58 [-3.27, +2.04] per$1 -0.029064516016403162 worst -10.00 weak 0.8124
+        slip2 bets 36 wins 26 yes/no 27/9 $/race -0.84 [-3.50, +1.76] per$1 -0.04208215840304747 worst -10.00 weak 0.8124
+   Pm   sel {'prm': {'delta': 0.02, 'fmin': 0.0, 'side': 'BOTH', 'gate': 'none'}, 'train_pnl': np.float64(84.49802590952868), 'train_bets': 38}
+        slip0 bets 50 wins 24 yes/no 44/6 $/race -5.77 [-11.43, +1.14] per$1 -0.20757388465959845 worst -10.00 weak 0.4
+        slip1 bets 50 wins 24 yes/no 44/6 $/race -6.25 [-11.72, +0.27] per$1 -0.22484996308146613 worst -10.00 weak 0.4
+        slip2 bets 50 wins 24 yes/no 44/6 $/race -6.69 [-12.02, -0.48] per$1 -0.24099783681934828 worst -10.00 weak 0.4
+   Pr   sel {'prm': {'delta': 0.04, 'fmin': 0.0, 'side': 'BOTH', 'gate': 'agree'}, 'train_pnl': np.float64(82.77919734412347), 'train_bets': 33}
+        slip0 bets 39 wins 19 yes/no 38/1 $/race -4.14 [-8.75, +0.76] per$1 -0.19118067651965712 worst -10.00 weak 0.4
+        slip1 bets 39 wins 19 yes/no 38/1 $/race -4.46 [-9.02, +0.39] per$1 -0.20567615180269688 worst -10.00 weak 0.4
+        slip2 bets 39 wins 19 yes/no 38/1 $/race -4.76 [-9.29, +0.04] per$1 -0.21958261855430414 worst -10.00 weak 0.4
+== decision design C
+   Pf   sel (per race)
+        slip0 bets 24 wins 16 yes/no 23/1 $/race +0.28 [-5.16, +6.99] per$1 0.021352575358462644 worst -10.00 weak 1.0
+        slip1 bets 24 wins 16 yes/no 23/1 $/race -0.02 [-5.31, +6.34] per$1 -0.0013383566725051848 worst -10.00 weak 1.0
+        slip2 bets 24 wins 16 yes/no 23/1 $/race -0.30 [-5.49, +5.77] per$1 -0.022408517709245273 worst -10.00 weak 1.0
+   Prc  sel (per race)
+        slip0 bets 26 wins 20 yes/no 22/4 $/race +0.72 [-1.13, +2.40] per$1 0.04979180314097567 worst -10.00 weak 1.0
+        slip1 bets 26 wins 20 yes/no 22/4 $/race +0.51 [-1.37, +2.21] per$1 0.03539732310486693 worst -10.00 weak 1.0
+        slip2 bets 26 wins 20 yes/no 22/4 $/race +0.31 [-1.60, +2.02] per$1 0.021434892812486315 worst -10.00 weak 1.0
+   Pm   sel (per race)
+        slip0 bets 21 wins 17 yes/no 21/0 $/race -0.42 [-2.32, +1.21] per$1 -0.03589244228910399 worst -10.00 weak 1.0
+        slip1 bets 21 wins 17 yes/no 21/0 $/race -0.55 [-2.44, +1.06] per$1 -0.047361534982757164 worst -10.00 weak 1.0
+        slip2 bets 20 wins 16 yes/no 20/0 $/race -0.68 [-2.56, +0.93] per$1 -0.06144623315496332 worst -10.00 weak 1.0
+   Pr   sel (per race)
+        slip0 bets 29 wins 18 yes/no 27/2 $/race -0.83 [-4.09, +2.60] per$1 -0.051767662466157514 worst -10.00 weak 1.0
+        slip1 bets 29 wins 18 yes/no 27/2 $/race -1.10 [-4.30, +2.23] per$1 -0.06847666322066727 worst -10.00 weak 1.0
+        slip2 bets 29 wins 18 yes/no 27/2 $/race -1.36 [-4.51, +1.87] per$1 -0.08444155053221851 worst -10.00 weak 1.0

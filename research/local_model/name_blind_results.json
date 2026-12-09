@@ -1,0 +1,324 @@
+{
+ "a_starting_grid": {
+  "n_forecasts": 13,
+  "drivers": 23,
+  "teams": 11,
+  "max_abs_change_win": 0.0,
+  "max_abs_change_topk": 0.0,
+  "max_abs_change_h2h": 0.0
+ },
+ "a_qualifying": {
+  "n_forecasts": 13,
+  "drivers": 23,
+  "teams": 11,
+  "max_abs_change_win": 0.0,
+  "max_abs_change_topk": 0.0,
+  "max_abs_change_h2h": 0.0
+ },
+ "b_starting_grid": [
+  {
+   "swap": "GAS<->ANT",
+   "driver": "GAS",
+   "slot_before": 1.0,
+   "slot_after": 18.999999999999996,
+   "gap_before": 0.0,
+   "gap_after": 0.307,
+   "constructor": 0.4753401360544217,
+   "p_before": 0.4925851541961151,
+   "p_after": 0.007597508698701526,
+   "p_of_swapped_partner_before": 0.007758237154745295,
+   "p_after_if_constructor_also_moves": 0.007758237154745295
+  },
+  {
+   "swap": "GAS<->ANT",
+   "driver": "ANT",
+   "slot_before": 18.999999999999996,
+   "slot_after": 1.0,
+   "gap_before": 0.307,
+   "gap_after": 0.0,
+   "constructor": 0.24404761904761904,
+   "p_before": 0.007758237154745295,
+   "p_after": 0.49615849176264093,
+   "p_of_swapped_partner_before": 0.4925851541961151,
+   "p_after_if_constructor_also_moves": 0.4925851541961151
+  },
+  {
+   "swap": "RUS<->NOR",
+   "driver": "RUS",
+   "slot_before": 2.0,
+   "slot_after": 7.999999999999998,
+   "gap_before": 0.06,
+   "gap_after": 0.47,
+   "constructor": 0.24404761904761904,
+   "p_before": 0.19159817217081723,
+   "p_after": 0.016728885120901857,
+   "p_of_swapped_partner_before": 0.0165709807442632,
+   "p_after_if_constructor_also_moves": 0.0165709807442632
+  },
+  {
+   "swap": "RUS<->NOR",
+   "driver": "NOR",
+   "slot_before": 7.999999999999998,
+   "slot_after": 2.0,
+   "gap_before": 0.47,
+   "gap_after": 0.06,
+   "constructor": 0.37670068027210885,
+   "p_before": 0.0165709807442632,
+   "p_after": 0.19032477950985027,
+   "p_of_swapped_partner_before": 0.19159817217081723,
+   "p_after_if_constructor_also_moves": 0.19159817217081723
+  },
+  {
+   "swap": "both",
+   "driver": "GAS",
+   "slot_before": 1.0,
+   "slot_after": 18.999999999999996,
+   "gap_before": 0.0,
+   "gap_after": 0.307,
+   "constructor": 0.4753401360544217,
+   "p_before": 0.4925851541961151,
+   "p_after": 0.007608138453751809,
+   "p_of_swapped_partner_before": 0.007758237154745295,
+   "p_after_if_constructor_also_moves": 0.007758237154745295
+  },
+  {
+   "swap": "both",
+   "driver": "ANT",
+   "slot_before": 18.999999999999996,
+   "slot_after": 1.0,
+   "gap_before": 0.307,
+   "gap_after": 0.0,
+   "constructor": 0.24404761904761904,
+   "p_before": 0.007758237154745295,
+   "p_after": 0.49685267237403746,
+   "p_of_swapped_partner_before": 0.4925851541961151,
+   "p_after_if_constructor_also_moves": 0.4925851541961151
+  },
+  {
+   "swap": "both",
+   "driver": "RUS",
+   "slot_before": 2.0,
+   "slot_after": 7.999999999999998,
+   "gap_before": 0.06,
+   "gap_after": 0.47,
+   "constructor": 0.24404761904761904,
+   "p_before": 0.19159817217081723,
+   "p_after": 0.016614468501944157,
+   "p_of_swapped_partner_before": 0.0165709807442632,
+   "p_after_if_constructor_also_moves": 0.0165709807442632
+  },
+  {
+   "swap": "both",
+   "driver": "NOR",
+   "slot_before": 7.999999999999998,
+   "slot_after": 2.0,
+   "gap_before": 0.47,
+   "gap_after": 0.06,
+   "constructor": 0.37670068027210885,
+   "p_before": 0.0165709807442632,
+   "p_after": 0.18902305990223706,
+   "p_of_swapped_partner_before": 0.19159817217081723,
+   "p_after_if_constructor_also_moves": 0.19159817217081723
+  }
+ ],
+ "b_qualifying": [
+  {
+   "swap": "GAS<->ANT",
+   "driver": "GAS",
+   "slot_before": 1.0,
+   "slot_after": 6.999999999999999,
+   "gap_before": 0.0,
+   "gap_after": 0.307,
+   "constructor": 0.4753401360544217,
+   "p_before": 0.4786911923697289,
+   "p_after": 0.025477201557537514,
+   "p_of_swapped_partner_before": 0.026613451995608942,
+   "p_after_if_constructor_also_moves": 0.026613451995608942
+  },
+  {
+   "swap": "GAS<->ANT",
+   "driver": "ANT",
+   "slot_before": 6.999999999999999,
+   "slot_after": 1.0,
+   "gap_before": 0.307,
+   "gap_after": 0.0,
+   "constructor": 0.24404761904761904,
+   "p_before": 0.026613451995608942,
+   "p_after": 0.48654738363170374,
+   "p_of_swapped_partner_before": 0.4786911923697289,
+   "p_after_if_constructor_also_moves": 0.4786911923697289
+  },
+  {
+   "swap": "RUS<->NOR",
+   "driver": "RUS",
+   "slot_before": 2.0,
+   "slot_after": 9.000000000000002,
+   "gap_before": 0.06,
+   "gap_after": 0.47,
+   "constructor": 0.24404761904761904,
+   "p_before": 0.18968534694595118,
+   "p_after": 0.014828636008820648,
+   "p_of_swapped_partner_before": 0.014532623796562161,
+   "p_after_if_constructor_also_moves": 0.014532623796562161
+  },
+  {
+   "swap": "RUS<->NOR",
+   "driver": "NOR",
+   "slot_before": 9.000000000000002,
+   "slot_after": 2.0,
+   "gap_before": 0.47,
+   "gap_after": 0.06,
+   "constructor": 0.37670068027210885,
+   "p_before": 0.014532623796562161,
+   "p_after": 0.18701144468774597,
+   "p_of_swapped_partner_before": 0.18968534694595118,
+   "p_after_if_constructor_also_moves": 0.18968534694595118
+  },
+  {
+   "swap": "both",
+   "driver": "GAS",
+   "slot_before": 1.0,
+   "slot_after": 6.999999999999999,
+   "gap_before": 0.0,
+   "gap_after": 0.307,
+   "constructor": 0.4753401360544217,
+   "p_before": 0.4786911923697289,
+   "p_after": 0.025552293241777536,
+   "p_of_swapped_partner_before": 0.026613451995608942,
+   "p_after_if_constructor_also_moves": 0.026613451995608942
+  },
+  {
+   "swap": "both",
+   "driver": "ANT",
+   "slot_before": 6.999999999999999,
+   "slot_after": 1.0,
+   "gap_before": 0.307,
+   "gap_after": 0.0,
+   "constructor": 0.24404761904761904,
+   "p_before": 0.026613451995608942,
+   "p_after": 0.4879814368347986,
+   "p_of_swapped_partner_before": 0.4786911923697289,
+   "p_after_if_constructor_also_moves": 0.4786911923697289
+  },
+  {
+   "swap": "both",
+   "driver": "RUS",
+   "slot_before": 2.0,
+   "slot_after": 9.000000000000002,
+   "gap_before": 0.06,
+   "gap_after": 0.47,
+   "constructor": 0.24404761904761904,
+   "p_before": 0.18968534694595118,
+   "p_after": 0.014626610141276981,
+   "p_of_swapped_partner_before": 0.014532623796562161,
+   "p_after_if_constructor_also_moves": 0.014532623796562161
+  },
+  {
+   "swap": "both",
+   "driver": "NOR",
+   "slot_before": 9.000000000000002,
+   "slot_after": 2.0,
+   "gap_before": 0.47,
+   "gap_after": 0.06,
+   "constructor": 0.37670068027210885,
+   "p_before": 0.014532623796562161,
+   "p_after": 0.1844635940741654,
+   "p_of_swapped_partner_before": 0.18968534694595118,
+   "p_after_if_constructor_also_moves": 0.18968534694595118
+  }
+ ],
+ "c_starting_grid": {
+  "base": {
+   "races6_12": 0.9438498688633083,
+   "monza": 4.8590001413744455,
+   "after_monza_to_austin": 0.7519535732305727,
+   "all13": 1.1712090068900358,
+   "diff_all": 0.0,
+   "se_diff": 0.0,
+   "races_better": 0
+  },
+  "driver_FE_ridge1": {
+   "races6_12": 0.9422809480675768,
+   "monza": 4.196935302432056,
+   "after_monza_to_austin": 0.582041135321722,
+   "all13": 1.0540852011933617,
+   "diff_all": -0.11712380569667422,
+   "se_diff": 0.10880854963455033,
+   "races_better": 10
+  },
+  "driver_FE_ridge4": {
+   "races6_12": 0.9296122501524805,
+   "monza": 4.525483941809579,
+   "after_monza_to_austin": 0.6271539333247176,
+   "all13": 1.0898876430385025,
+   "diff_all": -0.08132136385153356,
+   "se_diff": 0.0591079012473076,
+   "races_better": 10
+  },
+  "driver_past_finish_instead_of_constructor": {
+   "races6_12": 0.9334068665992993,
+   "monza": 4.953232768527542,
+   "after_monza_to_austin": 0.7357834058943851,
+   "all13": 1.1666152203226587,
+   "diff_all": -0.004593786567377318,
+   "se_diff": 0.012877840804402864,
+   "races_better": 8
+  },
+  "plus_driver_past_finish": {
+   "races6_12": 0.963834915503985,
+   "monza": 4.924005241723643,
+   "after_monza_to_austin": 0.7500798638665834,
+   "all13": 1.1862499207372657,
+   "diff_all": 0.015040913847229867,
+   "se_diff": 0.015018781259096866,
+   "races_better": 5
+  }
+ },
+ "c_qualifying": {
+  "base": {
+   "races6_12": 0.9656926973491756,
+   "monza": 3.6263384769041376,
+   "after_monza_to_austin": 0.7601957467007396,
+   "all13": 1.0913204686040052,
+   "diff_all": 0.0,
+   "se_diff": 0.0,
+   "races_better": 0
+  },
+  "driver_FE_ridge1": {
+   "races6_12": 1.0029602981717214,
+   "monza": 2.852306036750844,
+   "after_monza_to_austin": 0.5812141794428239,
+   "all13": 0.9830076170128469,
+   "diff_all": -0.10831285159115786,
+   "se_diff": 0.11521247535334941,
+   "races_better": 8
+  },
+  "driver_FE_ridge4": {
+   "races6_12": 0.9716139581853539,
+   "monza": 3.2218339765413417,
+   "after_monza_to_austin": 0.6301101907193888,
+   "all13": 1.0133602028796742,
+   "diff_all": -0.07796026572433078,
+   "se_diff": 0.06263044639052855,
+   "races_better": 9
+  },
+  "driver_past_finish_instead_of_constructor": {
+   "races6_12": 0.9499996258382452,
+   "monza": 3.7962580598299778,
+   "after_monza_to_austin": 0.7458754701333242,
+   "all13": 1.090433291643409,
+   "diff_all": -0.0008871769605961904,
+   "se_diff": 0.018348856608037294,
+   "races_better": 7
+  },
+  "plus_driver_past_finish": {
+   "races6_12": 0.980266715496273,
+   "monza": 3.7788036719560543,
+   "after_monza_to_austin": 0.764930290888495,
+   "all13": 1.1127170872978798,
+   "diff_all": 0.021396618693874905,
+   "se_diff": 0.019130497811132987,
+   "races_better": 6
+  }
+ }
+}

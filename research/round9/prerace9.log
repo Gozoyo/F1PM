@@ -1,0 +1,24 @@
+46 races
+DF4            ll 1.053 [0.868, 1.246] brier 0.521 [0.419, 0.626] | slope 1.49 [1.20,2.04] int +0.62 | -K -0.016 [-0.159, +0.120] holm 1.000 weak within on average (not shown)
+ridge_logit    ll 1.027 [0.839, 1.225] brier 0.536 [0.426, 0.652] | slope 1.30 [1.03,1.76] int +0.34 | -K -0.042 [-0.164, +0.083] holm 1.000 weak within on average (not shown)
+RF_4f          ll 1.001 [0.765, 1.255] brier 0.513 [0.384, 0.649] | slope 1.08 [0.85,1.48] int +0.08 | -K -0.068 [-0.236, +0.107] holm 1.000 weak outside (better)
+XGB_4f         ll 1.082 [0.803, 1.390] brier 0.528 [0.393, 0.671] | slope 0.99 [0.79,1.37] int -0.01 | -K +0.013 [-0.193, +0.233] holm 1.000 weak within on average (not shown)
+grid_softmax   ll 1.115 [0.831, 1.422] brier 0.529 [0.384, 0.681] | slope 1.11 [0.92,1.41] int +0.15 | -K +0.046 [-0.177, +0.268] holm 1.000 weak within on average (not shown)
+pool_DF4_mkt   ll 1.006 [0.842, 1.184] brier 0.515 [0.421, 0.612] | slope 1.55 [1.23,2.12] int +0.60 | -K -0.063 [-0.139, +0.009] holm 0.530 weak outside (better)
+kalshi_add     ll 1.069 [0.892, 1.252] brier 0.551 [0.456, 0.651] | slope 1.40 [1.10,1.86] int +0.44 
+pm_vs_kalshi_common {'n': 30, 'll_pm': '+0.981 [+0.797, +1.177]', 'll_k': '+1.052 [+0.846, +1.267]', 'pm_minus_k': '-0.072 [-0.155, -0.004]', 'brier_pm_minus_k': '-0.028 [-0.060, -0.002]'}
+agreement {'mean_abs_diff': '+0.008 [+0.005, +0.013]', 'logit_corr': '+0.973 [+0.949, +0.990]', 'top1_agree': '+0.967 [+0.900, +1.000]', 'max_abs_diff': 0.25129294620828924}
+  vsPM DF4 +0.059 [-0.115, +0.231] weak outside (worse)
+  vsPM ridge_logit +0.078 [-0.066, +0.226] weak outside (worse)
+  vsPM RF_4f +0.076 [-0.120, +0.285] weak outside (worse)
+  vsPM XGB_4f +0.131 [-0.104, +0.377] weak outside (worse)
+  vsPM grid_softmax +0.171 [-0.098, +0.431] weak outside (worse)
+  vsPM pool_DF4_mkt +0.007 [-0.085, +0.097] weak within on average (not shown)
+  vsPM kalshi_add +0.072 [+0.004, +0.155] weak outside (worse)
+PM all 41 1.289 [0.957, 1.729]
+   DF4 -0.108 [-0.481, +0.147] weak outside (better)
+   ridge_logit -0.031 [-0.409, +0.252] weak within on average (not shown)
+   RF_4f -0.029 [-0.367, +0.239] weak within on average (not shown)
+   XGB_4f +0.019 [-0.369, +0.336] weak within on average (not shown)
+   grid_softmax +0.007 [-0.417, +0.347] weak within on average (not shown)
+   pool_DF4_pm -0.110 [-0.313, +0.025] weak outside (better)

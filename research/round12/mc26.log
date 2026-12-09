@@ -1,0 +1,20 @@
+jobs 18 SH 56
+CHI {'hist_id': 'CHI', 'n_train_2025': 1, 'sec': 49.206547260284424}
+BRI {'hist_id': 'BRI', 'n_train_2025': 7, 'sec': 53.43480944633484}
+JAP {'hist_id': 'JAP', 'n_train_2025': 2, 'sec': 54.558571338653564}
+AUS {'hist_id': 'AUS', 'n_train_2025': 0, 'sec': 54.94781303405762}
+MIA {'hist_id': 'MIA', 'n_train_2025': 3, 'sec': 54.930484771728516}
+BAR {'hist_id': 'BAR', 'n_train_2025': 5, 'sec': 78.0211021900177}
+BEL {'hist_id': 'BEL', 'n_train_2025': 8, 'sec': 33.4525728225708}
+AUT {'hist_id': 'AUT', 'n_train_2025': 6, 'sec': 85.99755501747131}
+MON {'hist_id': 'MON', 'n_train_2025': 4, 'sec': 103.68310213088989}
+ITA {'hist_id': 'ITA', 'n_train_2025': 11, 'sec': 49.03496336936951}
+SPA {'hist_id': 'SPA', 'n_train_2025': 12, 'sec': 54.732019662857056}
+AZE {'hist_id': 'AZE', 'n_train_2025': 13, 'sec': 45.090209007263184}
+DUT {'hist_id': 'DUT', 'n_train_2025': 10, 'sec': 80.34584879875183}
+HUN {'hist_id': 'HUN', 'n_train_2025': 9, 'sec': 82.92712354660034}
+LASV {'hist_id': 'LASV', 'n_train_2025': 16, 'sec': 39.41906690597534}
+SIN {'hist_id': 'SIN', 'n_train_2025': 14, 'sec': 62.18943524360657}
+QATA {'hist_id': 'QATA', 'n_train_2025': 17, 'sec': 49.330556869506836}
+MEX {'hist_id': 'MEX', 'n_train_2025': 15, 'sec': 71.02661871910095}
+DONE

@@ -1,0 +1,8 @@
+races 41 2024 11 {'2024_Silverstone': 14, '2024_Zandvoort': 13, '2024_Monza': 12, '2024_Baku': 12, '2024_Singapore': 10, '2024_Austin': 12, '2024_Mexico City': 12, '2024_Interlagos': 12, '2024_Las Vegas': 12, '2024_Lusail': 12, '2024_Yas Marina Circuit': 12}
+pm round9 1.289 [0.957, 1.729] spread 1.307 [0.963, 1.768] diff +0.017 [+0.003, +0.042]
+  DF4 -0.126 [-0.522, +0.139] weak outside (better)
+  ridge_logit -0.049 [-0.448, +0.242] weak within on average (not shown)
+  RF_4f -0.046 [-0.404, +0.229] weak within on average (not shown)
+  XGB_4f +0.001 [-0.406, +0.325] weak within on average (not shown)
+  grid_softmax -0.011 [-0.454, +0.338] weak within on average (not shown)
+cal slope {'mean': 1.1249784531606932, 'lo': 0.8191785548705085, 'hi': 1.7599370114144492} int {'mean': 0.1548720712497056, 'lo': -0.2739648080911677, 'hi': 0.765438103889638}

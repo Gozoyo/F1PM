@@ -1,0 +1,9 @@
+market      LL 0.4035 vs add +0.0873 first5 +0.104 rest +0.086 pnl +0.00 (0)
+mkt_add     LL 0.3162 vs add +0.0000 first5 +0.000 rest +0.000 pnl +0.00 (0)
+benter_add  LL 0.1374 vs add -0.1789 first5 -0.188 rest -0.178 pnl +5.57 (2)
+C1now       LL 0.1863 vs add -0.1300 first5 -0.157 rest -0.128 pnl +5.83 (3)
+GBR         LL 0.2482 vs add -0.0680 first5 -0.230 rest -0.059 pnl +5.74 (3)
+GBR_noA3    LL 0.3162 vs add +0.0000 first5 +0.000 rest +0.000 pnl +0.00 (0)
+GBR_pre     LL 0.2649 vs add -0.0513 first5 -0.271 rest -0.039 pnl +0.00 (0)
+A3          LL 0.4205 vs add +0.1043 first5 +0.103 rest +0.104 pnl +2.12 (1)
+{"pole|GBR": {"driver": "ANT", "ask": 0.46, "win": 1.0, "hold": 5.22, "hedge": 2.7299999999999995, "trig_min": 1}, "pole|C1now": {"driver": "ANT", "ask": 0.46, "win": 1.0, "hold": 5.22, "hedge": 2.7299999999999995, "trig_min": 1}, "pole|market_only": {"driver": "ANT", "ask": 0.46, "win": 1.0, "hold": 5.22, "hedge": 2.7299999999999995, "trig_min": 1}, "fav|GBR": {"driver": "ANT", "ask": 0.46, "win": 1.0, "hold": 5.22, "hedge": 2.7299999999999995, "trig_min": 1}, "fav|C1now": {"driver": "ANT", "ask": 0.46, "win": 1.0, "hold": 5.22, "hedge": 2.7299999999999995, "trig_min": 1}, "fav|market_only": {"driver": "ANT", "ask": 0.46, "win": 1.0, "hold": 5.22, "hedge": 2.7299999999999995, "trig_min": 1}}

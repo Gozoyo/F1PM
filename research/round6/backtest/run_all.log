@@ -1,0 +1,74 @@
+PART 1
+pre_T0_model                       n 22   -7.39 [-22.55,+12.42] bets 104 hit 0.4423076923076923 2025 - verdict weak
+pre_T0_pool                        n 22   +7.50 [-6.04,+25.08] bets 48 hit 0.5625 2025 - verdict weak
+pre_T0_market                      n 22   +0.00 [+0.00,+0.00] bets 0 hit None 2025 - verdict none
+pre_T1_model                       n 46   -2.57 [-8.73,+4.26] bets 123 hit 0.5121951219512195 2025 -1.2729166666666665 verdict weak
+pre_T1_pool                        n 46   +3.20 [-1.66,+8.86] bets 67 hit 0.6417910447761194 2025 3.2312499999999993 verdict weak
+pre_T1_market                      n 46   +0.00 [+0.00,+0.00] bets 0 hit None 2025 0.0 verdict none
+pre_T12_model                      n 46   -3.13 [-9.10,+3.22] bets 135 hit 0.5333333333333333 2025 -3.4345833333333324 verdict weak
+pre_T12_pool                       n 46   +2.78 [-2.46,+8.67] bets 80 hit 0.625 2025 1.9720833333333332 verdict weak
+pre_T12_market                     n 46   +0.01 [+0.00,+0.03] bets 1 hit 1.0 2025 0.01916666666666667 verdict weak
+pre_H1_model                       n 46   -2.14 [-7.90,+4.23] bets 135 hit 0.562962962962963 2025 -2.651666666666666 verdict weak
+pre_H1_pool                        n 46   +4.56 [-0.25,+10.08] bets 72 hit 0.7083333333333334 2025 3.4812499999999997 verdict weak
+pre_H1_market                      n 46   +0.04 [+0.00,+0.12] bets 2 hit 1.0 2025 0.0745833333333334 verdict weak
+pre_LO_model                       n 46   -1.17 [-7.08,+5.15] bets 130 hit 0.5692307692307692 2025 -2.2391666666666667 verdict weak
+pre_LO_pool                        n 46   +4.41 [-0.68,+10.07] bets 76 hit 0.6710526315789473 2025 2.202083333333333 verdict weak
+pre_LO_market                      n 46   -0.13 [-0.40,+0.00] bets 2 hit 0.5 2025 -0.25500000000000006 verdict weak
+in_exp_min0-3_model                n 13  -20.57 [-33.81,-2.41] bets 65 hit 0.3230769230769231 2025 - verdict strong
+in_exp_min0-3_pool                 n 13   -2.65 [-16.77,+14.65] bets 48 hit 0.5625 2025 - verdict weak
+in_exp_min0-3_market               n 13   +0.00 [+0.00,+0.00] bets 0 hit None 2025 - verdict none
+in_exp_anymin_model                n 13  -20.57 [-33.81,-2.41] bets 65 hit 0.3230769230769231 2025 - verdict strong
+in_exp_anymin_pool                 n 13   +5.63 [-13.99,+28.26] bets 61 hit 0.6065573770491803 2025 - verdict weak
+in_exp_anymin_market               n 13   +0.00 [+0.00,+0.00] bets 0 hit None 2025 - verdict none
+in_loro_min0-3_model               n 18  -17.90 [-27.84,-7.12] bets 88 hit 0.3977272727272727 2025 - verdict strong
+in_loro_min0-3_pool                n 18  +15.61 [-0.44,+39.00] bets 59 hit 0.8305084745762712 2025 - verdict weak
+in_loro_min0-3_market              n 18   -0.43 [-1.61,+0.33] bets 4 hit 0.75 2025 - verdict weak
+in_loro_anymin_model               n 18  -19.01 [-28.19,-9.45] bets 90 hit 0.3888888888888889 2025 - verdict strong
+in_loro_anymin_pool                n 18  +22.57 [+2.86,+48.32] bets 82 hit 0.8414634146341463 2025 - verdict strong
+in_loro_anymin_market              n 18   -0.41 [-1.56,+0.33] bets 5 hit 0.8 2025 - verdict weak
+pre_T0_pool_on13inrace             n 13  +11.55 [-9.27,+38.97] bets - hit None 2025 - verdict weak
+pre_T0_pool_on18inrace             n 18   +8.50 [-8.17,+29.08] bets - hit None 2025 - verdict weak
+pre_T1_pool_on13inrace             n 13   -1.42 [-7.44,+4.99] bets - hit None 2025 - verdict weak
+pre_T1_pool_on18inrace             n 18   +1.80 [-4.34,+8.39] bets - hit None 2025 - verdict weak
+pre_LO_pool_on13inrace             n 13   +5.76 [-4.79,+17.88] bets - hit None 2025 - verdict weak
+pre_LO_pool_on18inrace             n 18   +7.70 [-0.95,+17.05] bets - hit None 2025 - verdict weak
+rolling_window_choice              n 46   +3.83 [-1.09,+9.41] bets - hit None 2025 2.5991666666666657 verdict weak
+rolling choices {'H1': np.int64(35), 'LO': np.int64(11)}
+PART 2
+flat10_nocap       term    1270.5 logg +0.0052 dd 0.078 sh 0.27828736750579497 Ploss50 0.0000 Pdd50 0.0000 end25 1053
+flat10_cap5        term    1270.5 logg +0.0052 dd 0.078 sh 0.27828736750579497 Ploss50 0.0000 Pdd50 0.0000 end25 1053
+flat1pct_nocap     term    1294.7 logg +0.0056 dd 0.077 sh 0.28130295634591396 Ploss50 0.0000 Pdd50 0.0000 end25 1050
+flat1pct_cap5      term    1294.7 logg +0.0056 dd 0.077 sh 0.28130295634591396 Ploss50 0.0000 Pdd50 0.0000 end25 1050
+kelly_1_nocap      term   20427.8 logg +0.0656 dd 0.748 sh 0.3234188117978422 Ploss50 0.0182 Pdd50 0.7725 end25 938
+kelly_1_cap5       term    1386.8 logg +0.0071 dd 0.218 sh 0.1997537994617315 Ploss50 0.0000 Pdd50 0.0001 end25 1014
+kelly_1/2_nocap    term    7912.2 logg +0.0450 dd 0.461 sh 0.3334852339479922 Ploss50 0.0014 Pdd50 0.1213 end25 1116
+kelly_1/2_cap5     term    1448.4 logg +0.0081 dd 0.200 sh 0.22930585326766212 Ploss50 0.0000 Pdd50 0.0000 end25 1038
+kelly_1/4_nocap    term    3227.5 logg +0.0255 dd 0.255 sh 0.3331861865156598 Ploss50 0.0001 Pdd50 0.0005 end25 1093
+kelly_1/4_cap5     term    1451.7 logg +0.0081 dd 0.176 sh 0.24501862171116034 Ploss50 0.0000 Pdd50 0.0000 end25 1045
+kelly_1/8_nocap    term    1866.5 logg +0.0136 dd 0.134 sh 0.33309569816050816 Ploss50 0.0000 Pdd50 0.0000 end25 1054
+kelly_1/8_cap5     term    1421.7 logg +0.0076 dd 0.130 sh 0.27969407354399156 Ploss50 0.0000 Pdd50 0.0000 end25 1038
+EDGE {'all': {'n': 80, 'races': 37, 'mean_pred': 0.06734720469013758, 'mean_real': 0.12297102500000001, 'ratio': 1.8259261919746475, 'ratio_lo': -0.15230160327718711, 'ratio_hi': 3.4558372773666193, 'ols_slope': 2.945889883983777, 'hit': 0.6875, 'mean_p': 0.6318761796901375}, 'model': {'n': 76, 'races': 37, 'mean_pred': 0.05890311193027897, 'mean_real': 0.09646619736842106, 'ratio': 1.6377096932094837, 'ratio_lo': -0.565972097793362, 'ratio_hi': 3.6344985476344727, 'ols_slope': 2.803729446288892, 'hit': 0.6710526315789473, 'mean_p': 0.6334895461408053}, 'pole': {'n': 4, 'races': 4, 'mean_pred': 0.22778496712745094, 'mean_real': 0.6265627500000001, 'ratio': 2.750676473085354, 'ratio_lo': 2.4761386293093066, 'ratio_hi': 2.9693571134719683, 'ols_slope': 1.1333372066503036, 'hit': 1.0, 'mean_p': 0.6012222171274509}, 'model_2025': {'n': 35, 'races': 19, 'mean_pred': 0.05793736785298335, 'mean_real': 0.032195314285714295, 'ratio': 0.5556916974103869, 'ratio_lo': -2.7594615007352576, 'ratio_hi': 3.749632200581319, 'ols_slope': 1.7256520551810755, 'hit': 0.6, 'mean_p': 0.625742053567269}, 'model_2026': {'n': 41, 'races': 18, 'mean_pred': 0.05972752760601915, 'mean_real': 0.1513315853658537, 'ratio': 2.533699140605361, 'ratio_lo': -0.1328065854051616, 'ratio_hi': 4.952537490069972, 'ols_slope': 3.349984422489123, 'hit': 0.7317073170731707, 'mean_p': 0.6401032593133361}}
+PART 3
+full                     +5.71 [-1.64,+13.47] 25 +2.04 26 +9.71 term   1262.5 dd 0.055 P50 0.0000 bets 67 in 21 hedge 31 kinds {'model': 213.4, 'pole': 141.91, 'inrace': -44.49999999999999}
+no_race_cap              +5.71 [-2.82,+14.78] 25 +1.81 26 +9.97 term   1262.7 dd 0.060 P50 0.0000 bets 78 in 32 hedge 38 kinds {'model': 208.38000000000002, 'pole': 141.89999999999998, 'inrace': -35.77000000000007} | full-: -0.01 [-2.52,+2.10] weak same=False
+no_contract_cap          +8.86 [-0.46,+19.03] 25 +2.19 26 +16.13 term   1407.5 dd 0.074 P50 0.0000 bets 60 in 14 hedge 27 kinds {'model': 264.71000000000004, 'pole': 309.01, 'inrace': -129.10999999999999} | full-: -3.15 [-8.26,+1.55] weak same=False
+no_pole_stop             +5.71 [-1.64,+13.47] 25 +2.04 26 +9.71 term   1262.5 dd 0.055 P50 0.0000 bets 67 in 21 hedge 31 kinds {'model': 213.4, 'pole': 141.91, 'inrace': -44.49999999999999} | full-: +0.00 [+0.00,+0.00] none same=True
+no_researcher_veto       +6.70 [-1.67,+15.62] 25 +2.75 26 +11.01 term   1308.1 dd 0.132 P50 0.0000 bets 101 in 21 hedge 32 kinds {'model': 227.06999999999996, 'pole': 114.46, 'inrace': 71.60000000000002} | full-: -0.99 [-5.46,+3.06] weak same=False
+no_event_freeze          +6.57 [-0.98,+14.57] 25 +2.04 26 +11.51 term   1302.2 dd 0.055 P50 0.0000 bets 72 in 26 hedge 36 kinds {'model': 214.27, 'pole': 144.3, 'inrace': 31.130000000000056} | full-: -0.86 [-2.70,+0.31] weak same=False
+no_hedge                 +6.94 [-3.51,+18.11] 25 +2.04 26 +12.29 term   1319.2 dd 0.093 P50 0.0000 bets 67 in 21 hedge 0 kinds {'model': 217.85000000000002, 'pole': 151.48, 'inrace': -50.129999999999995} | full-: -1.23 [-5.70,+3.13] weak same=False
+no_last10                +5.71 [-1.64,+13.47] 25 +2.04 26 +9.71 term   1262.5 dd 0.055 P50 0.0000 bets 67 in 21 hedge 31 kinds {'model': 213.4, 'pole': 141.91, 'inrace': -44.49999999999999} | full-: +0.00 [+0.00,+0.00] none same=True
+no_inrace_component      +5.74 [-0.49,+12.62] 25 +2.04 26 +9.79 term   1264.3 dd 0.055 P50 0.0000 bets 46 in 0 hedge 22 kinds {'model': 215.16, 'pole': 139.51999999999998, 'inrace': 0.0} | full-: -0.04 [-3.55,+4.10] weak same=False
+full_loro_inrace         +8.23 [+0.71,+16.47] 25 +2.04 26 +14.98 term   1378.4 dd 0.055 P50 0.0000 bets 76 in 30 hedge 40 kinds {'model': 229.37, 'pole': 151.6, 'inrace': 47.28999999999999} | full-: -2.52 [-7.89,+2.34] weak same=False
+no_gates                +48.42 [+8.38,+95.53] 25 +3.87 26 +97.03 term   3227.5 dd 0.255 P50 0.0001 bets 80 in 0 hedge 0 kinds {'model': 1104.82, 'pole': 1122.6799999999998, 'inrace': 0.0} | full-: -42.72 [-85.78,-6.59] strong same=False
+market_only              -0.09 [-0.28,+0.00] 25 -0.18 26 +0.00 term    995.8 dd 0.004 P50 0.0000 bets 2 in 0 hedge 0 kinds {'model': -4.2500000000000036, 'pole': 0.0, 'inrace': 0.0} | full-: +5.80 [-1.54,+13.53] weak same=False
+PART 5
+delta_0              +3.37 [-2.82,+10.19] 25 +1.27 26 +5.67 term 1155 dd 0.065 bets 109
+delta_.02 (base)     +5.71 [-1.64,+13.47] 25 +2.04 26 +9.71 term 1262 dd 0.055 bets 67
+delta_.05            +4.07 [-1.69,+10.22] 25 +0.73 26 +7.71 term 1187 dd 0.050 bets 43
+spread_5c            +5.70 [-1.61,+13.46] 25 +2.04 26 +9.71 term 1262 dd 0.055 bets 67
+spread_10c (base)    +5.71 [-1.64,+13.47] 25 +2.04 26 +9.71 term 1262 dd 0.055 bets 67
+spread_none          +5.71 [-1.64,+13.47] 25 +2.04 26 +9.71 term 1262 dd 0.055 bets 67
+gap_.10s             +5.22 [-2.06,+12.91] 25 +1.18 26 +9.62 term 1240 dd 0.074 bets 70
+gap_.15s (base)      +5.71 [-1.64,+13.47] 25 +2.04 26 +9.71 term 1262 dd 0.055 bets 67
+gap_.20s             +4.92 [-2.34,+12.56] 25 +2.04 26 +8.07 term 1226 dd 0.055 bets 66
+saved
