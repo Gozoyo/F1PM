@@ -10,8 +10,7 @@ Course policy (HW2 brief): *"Announce and attach AI dialogues/links if you are u
 | *(earlier homework, for completeness)* Google Antigravity Agent | Used in HW1; see the HW1 report, §7. Not used for this paper |
 
 **Dialogue links / transcripts:**
-- [ADD: shared link(s) to the Claude project thread(s)]
-- [ADD: exported transcript file(s)]
+- Claude project thread: https://claude.ai/code/project/chan_01Lwd8jKMxSeXb1ZDjZVfpQ8?thread=cmsg_01Lwd8jKMxSeXb1ZDjZVfpQ81nMCVfKMjfncuf8osnEkBM (private to the author's account; a shared copy or an exported transcript can be provided on request)
 
 The conversation ran in early December 2026 (the round-5 protocol is dated 2026-12-02; the last figure revision was on 2026-12-08). It spans research rounds 2–12, then the paper and figure revisions.
 
@@ -42,6 +41,7 @@ The conversation ran in early December 2026 (the round-5 protocol is dated 2026-
   - liquidity gate;
   - the one-SE rule for λ.
 - Reported negative results alongside positive ones. Examples: race survival and MC alone are worse than the market; learning the pool weights from data does worse than a fixed prior; the rate features add nothing.
+- Searched the literature and official documentation (for example, the Kalshi fee schedule and the 2026 F1 regulations) and offered methodological suggestions.
 - Drafted the Chinese round reports and the English paper text.
 
 ## 3. Safeguards against AI errors
@@ -55,9 +55,9 @@ The conversation ran in early December 2026 (the round-5 protocol is dated 2026-
 - **Write guards.** Each script can only write inside its own folder. HW files were never modified by the AI.
 - **Untraceable inputs excluded.** HW2 Stage 100.5 agent hand-offs that were free-text LLM prose with untraceable numbers were not used as model inputs.
 
-## 4. Student verification
+## 4. Author's statement
 
-[ADD: one paragraph in your own words on what you personally checked and re-ran, and what you changed. HW1 §7.2 is an example.]
+Author's statement (Zhengyue Guo): I provided the thinking, guidance and ideas behind the project: what to ask, which models to combine, and how to judge them. The AI processed the data, ran the experiments, searched the literature and offered suggestions. I reviewed its results, questioned choices I found unconvincing, and decided what went into the final model and the report.
 
 ## 5. Where the AI-generated material is
 

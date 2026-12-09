@@ -7,9 +7,9 @@
 \setlist{itemsep=1pt,topsep=3pt}
 \newcommand{\pp}{\,\mathrm{pp}}
 \title{Racing the Market: Local Forecasting and Decision Models\\for Formula~1 Winner Contracts on Kalshi}
-\author{[MISSING: author names] \\ \small IDS598 Final Project, December 2026 \\[2pt]
+\author{Zhengyue Guo \\ \small IDS598 Final Project, December 2026 \\[2pt]
 \small Code, data and one-command reproduction: \url{https://github.com/Gozoyo/F1PM} \\
-\small AI conversation link: [ADD LINK] \quad (AI use is disclosed in Appendix~\ref{app:ai})}
+\small AI conversation: \href{https://claude.ai/code/project/chan_01Lwd8jKMxSeXb1ZDjZVfpQ8?thread=cmsg_01Lwd8jKMxSeXb1ZDjZVfpQ81nMCVfKMjfncuf8osnEkBM}{Claude project thread} (full link and disclosure in Appendix~\ref{app:ai})}
 \date{}
 \begin{document}
 \maketitle
@@ -635,7 +635,7 @@ A claim ledger is in \texttt{paper/CLAIMS.md}.
 \label{app:ai}
 \paragraph{Tool and conversation.} We used Claude (Anthropic) in the Claude desktop app, working in a project thread on the student's own computer.
 \begin{itemize}
-\item \textbf{Conversation link:} [ADD LINK].
+\item \textbf{Conversation link:} \url{https://claude.ai/code/project/chan_01Lwd8jKMxSeXb1ZDjZVfpQ8?thread=cmsg_01Lwd8jKMxSeXb1ZDjZVfpQ81nMCVfKMjfncuf8osnEkBM}. The thread is private to the author's account; a shared copy or an exported transcript can be provided on request.
 \item \textbf{Period:} early December 2026, covering research rounds 2--12, the paper and the repository.
 \end{itemize}
 Assignment~2 had used LLM specialist agents to write evidence hand-offs. In this project the AI did not produce model inputs; it acted as programmer and analyst under our direction.
@@ -652,6 +652,7 @@ We questioned the logistic recalibration as the final in-race forecast, which le
 \begin{itemize}
 \item wrote and ran all code: data pulls from public endpoints, models, bootstrap evaluation, experiments, figures and the reproduction script;
 \item proposed technical options for us to review: additive de-vig, race-block bootstrap with Holm correction, the landmark hazard, cloglog fusion, exponential-weights experts, the liquidity gate and the one-SE rule;
+\item searched the literature and official documentation (for example, the Kalshi fee schedule and the 2026 F1 regulations) and offered methodological suggestions;
 \item drafted the round reports and this paper.
 \end{itemize}
 
@@ -664,5 +665,5 @@ We questioned the logistic recalibration as the final in-race forecast, which le
 \item \texttt{run\_final.py} reruns the whole chain and reproduces the headline numbers exactly.
 \end{itemize}
 
-\paragraph{Student verification.} [ADD: in your own words, what you checked, re-ran and changed.]
+\paragraph{Author's statement.} I provided the thinking, guidance and ideas behind the project: what to ask, which models to combine, and how to judge them. The AI processed the data, ran the experiments, searched the literature and offered suggestions. I reviewed its results, questioned choices I found unconvincing, and decided what went into the final model and this report.
 \end{document}
